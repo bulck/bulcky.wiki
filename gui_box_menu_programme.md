@@ -8,7 +8,7 @@ Le menu programme permet de visualiser le programme définit pour chaque prise.
 # Description de l'interface graphique #
 Lorsque l'utilisateur entre dans le menu, la fenêtre suivante s'affiche:
 
-![http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_programme_1.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_programme_1.png)
+![img/lcd_menu_programme_1.png](img/lcd_menu_programme_1.png)
 
 La barre noire à gauche représente la position du curseur
 La barre en pointillé représente l'heure actuelle

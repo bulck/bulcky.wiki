@@ -5,7 +5,7 @@
 L'onglet coût permet d'estimer puis de calculer le coût de reviens de votre installation. Il agit comme un conso-mètre théorique puis pratique.
 Pour calculer le coût de votre installation, cliquez sur l'onglet **Coût** du menu principal:
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_cost.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_cost.png)
+![img/gui_soft_menu_cost.png](img/gui_soft_menu_cost.png)
 
 Pour un bon fonctionnement de l'algorithme, il est nécessaire de bien configurer vos prises (notamment de renseigner la puissance de l'équipement branché sur la/les prise(s))
 
@@ -22,11 +22,11 @@ Vous pouvez à partir de cette page:
 
 Une fois cela réalisé, cliquez sur le bouton **Afficher** pour que le logiciel calcul le coût théorique et réel de la consommation de votre installation.
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cost_param.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cost_param.png)
+![img/gui_soft_cost_param.png](img/gui_soft_cost_param.png)
 
 Il est à noter que la configuration utilisée pour calculer le graphique en cours est visualisable en passant simplement la souris sur le pingouin à côté du graphique:
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cost_resume.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cost_resume.png)
+![img/gui_soft_cost_resume.png](img/gui_soft_cost_resume.png)
 
 # Remarque sur le calcul du coût #
 

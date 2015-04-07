@@ -11,7 +11,7 @@ Une fois la carte SD branchée, pour accéder à cette partie, vous avez deux po
 ## Configuration de la première prise ##
 
 Lors du lancement de l'assistant, celui-ci va vous guider afin de configurer la première prise. Par défaut, la première prise étant la plus puissante, elle sera configurée comme une lampe:
-![http://cultibox.googlecode.com/svn/wiki/img/wizard1.png](http://cultibox.googlecode.com/svn/wiki/img/wizard1.png)
+![img/wizard1.png](img/wizard1.png)
 
 Une fois les horaires rentrés, vous avez plusieurs possibilités:
   * Enregistrer la configuration de la prise 1 et fermer l'assistant pour commencer à utiliser le logiciel en mode **Avancé** en cliquant sur le bouton **Enregistrer et fermer l'assistant**
@@ -26,12 +26,12 @@ Il est à noter qu'à tout moment vous pouvez revenir sur une étape précédent
 Si vous décidez de configurer une autre prise après cela, les étapes vont changer:
 A l'étape 1, il vous sera demandé de choisir le type d'équipement de la prise:
 
-![http://cultibox.googlecode.com/svn/wiki/img/wizard4.png](http://cultibox.googlecode.com/svn/wiki/img/wizard4.png)
+![img/wizard4.png](img/wizard4.png)
 
 
 Puis à l'étape 2, en fonction du type choisit (pour les ventilateurs, humidificateurs, déshumidificateurs et chauffages), il vous faudra rentrer la valeur de fonctionnement de l'équipement et ses heures de mise en marche/arrêt. Cette valeur servira à déclencher automatiquement l'équipement. Par exemple, si vous choisissez de configurer la deuxième prise comme un ventilateur, vous pourrez choisir à partir de quelle température il se mettra en route. Si vous choisissez 22° C, votre prise se mettre en marche dès que la température dépassera cette valeur et s'arrêtera si elle descend en dessous.
 
-![http://cultibox.googlecode.com/svn/wiki/img/wizard5.png](http://cultibox.googlecode.com/svn/wiki/img/wizard5.png)
+![img/wizard5.png](img/wizard5.png)
 
 
 Vous pourrez recommencer l'opération pour toutes vos prises et ainsi visualiser les courbes de fonctionnement de vos programmes en vous rendant dans l'onglet **Programme** du menu principal.

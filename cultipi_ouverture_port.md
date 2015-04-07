@@ -32,18 +32,18 @@ En fonction de l'opérateur, la procédure change. Mais on peut résumer cette p
 
   * Dans un navigateur web, entrer l'adresse suivante : http://192.168.1.1
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_Orange_Inventel_interface_admin_1.png](http://cultibox.googlecode.com/svn/wiki/img/routage_Orange_Inventel_interface_admin_1.png)
+![img/routage_Orange_Inventel_interface_admin_1.png](img/routage_Orange_Inventel_interface_admin_1.png)
 
   * Entrer les informations suivantes pour vous connecter :
     * Utilisateur : admin
     * Mot de passe : admin
   * Dans le menu à gauche, sélectionnez le menu « Configuration » puis « Avancée ». Vous trouverez alors dans ce menu l'onglet « Routeur » comme dans l'image ci-dessous :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_Orange_Inventel_interface_admin_2.png](http://cultibox.googlecode.com/svn/wiki/img/routage_Orange_Inventel_interface_admin_2.png)
+![img/routage_Orange_Inventel_interface_admin_2.png](img/routage_Orange_Inventel_interface_admin_2.png)
 
   * Cliquez sur « Ajouter » :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_Orange_Inventel_interface_admin_3.png](http://cultibox.googlecode.com/svn/wiki/img/routage_Orange_Inventel_interface_admin_3.png)
+![img/routage_Orange_Inventel_interface_admin_3.png](img/routage_Orange_Inventel_interface_admin_3.png)
 
   * Entrer les informations suivantes dans la fenêtre :
     * Sélectionnez "Service personnalisé"
@@ -61,11 +61,11 @@ En fonction de l'opérateur, la procédure change. Mais on peut résumer cette p
     * Mot de passe : admin
   * Cliquez ensuite sur "Serveur LAN" . Si le menu n'est pas disponible, cliquez d'abord sur "Menu Basic" :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_Orange_Sagem_interface_admin_1.png](http://cultibox.googlecode.com/svn/wiki/img/routage_Orange_Sagem_interface_admin_1.png)
+![img/routage_Orange_Sagem_interface_admin_1.png](img/routage_Orange_Sagem_interface_admin_1.png)
 
   * Cliquez sur "Ajouter" :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_Orange_Sagem_interface_admin_2.png](http://cultibox.googlecode.com/svn/wiki/img/routage_Orange_Sagem_interface_admin_2.png)
+![img/routage_Orange_Sagem_interface_admin_2.png](img/routage_Orange_Sagem_interface_admin_2.png)
 
   * Entrer les informations suivantes dans la fenêtre :
     * Nom du serveur : Cultibox
@@ -77,11 +77,11 @@ En fonction de l'opérateur, la procédure change. Mais on peut résumer cette p
   * Cliquer sur "Appliquer"
   * Puis sur "Maintenant" :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_Orange_Sagem_interface_admin_3.png](http://cultibox.googlecode.com/svn/wiki/img/routage_Orange_Sagem_interface_admin_3.png)
+![img/routage_Orange_Sagem_interface_admin_3.png](img/routage_Orange_Sagem_interface_admin_3.png)
 
   * Puis sur "Sauver" et enfin "Redémarrer" :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_Orange_Sagem_interface_admin_4.png](http://cultibox.googlecode.com/svn/wiki/img/routage_Orange_Sagem_interface_admin_4.png)
+![img/routage_Orange_Sagem_interface_admin_4.png](img/routage_Orange_Sagem_interface_admin_4.png)
 
 ### Livebox Orange ###
 
@@ -90,15 +90,15 @@ En fonction de l'opérateur, la procédure change. Mais on peut résumer cette p
     * Utilisateur : admin
     * Mot de passe : admin
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_Orange_Livebox_interface_admin_1.png](http://cultibox.googlecode.com/svn/wiki/img/routage_Orange_Livebox_interface_admin_1.png)
+![img/routage_Orange_Livebox_interface_admin_1.png](img/routage_Orange_Livebox_interface_admin_1.png)
 
   * Cliquez ensuite sur "Configuration" puis "Livebox" puis "Paramètres avancés" :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_Orange_Livebox_interface_admin_2.png](http://cultibox.googlecode.com/svn/wiki/img/routage_Orange_Livebox_interface_admin_2.png)
+![img/routage_Orange_Livebox_interface_admin_2.png](img/routage_Orange_Livebox_interface_admin_2.png)
 
   * Cliquer ensuite sur "Ajouter une nouvelle règle" :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_Orange_Livebox_interface_admin_3.png](http://cultibox.googlecode.com/svn/wiki/img/routage_Orange_Livebox_interface_admin_3.png)
+![img/routage_Orange_Livebox_interface_admin_3.png](img/routage_Orange_Livebox_interface_admin_3.png)
 
   * Entrer les informations suivantes dans la fenêtre :
     * Application / Service : Cultibox
@@ -109,7 +109,7 @@ En fonction de l'opérateur, la procédure change. Mais on peut résumer cette p
     * Activer : Oui
   * Puis cliquer sur "Sauver" :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_Orange_Livebox_interface_admin_4.png](http://cultibox.googlecode.com/svn/wiki/img/routage_Orange_Livebox_interface_admin_4.png)
+![img/routage_Orange_Livebox_interface_admin_4.png](img/routage_Orange_Livebox_interface_admin_4.png)
 
 ## Free ##
 
@@ -118,19 +118,19 @@ En fonction de l'opérateur, la procédure change. Mais on peut résumer cette p
   * Dans un navigateur web, entrer l'adresse suivante :  http://www.free.fr/
   * Dans la barre en haut , vous pouvez trouver votre compte : « Mon Compte » :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_Free_V5_interface_admin_1.png](http://cultibox.googlecode.com/svn/wiki/img/routage_Free_V5_interface_admin_1.png)
+![img/routage_Free_V5_interface_admin_1.png](img/routage_Free_V5_interface_admin_1.png)
 
   * Cliquez dessus pour accéder à votre page de login :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_Free_V5_interface_admin_2.png](http://cultibox.googlecode.com/svn/wiki/img/routage_Free_V5_interface_admin_2.png)
+![img/routage_Free_V5_interface_admin_2.png](img/routage_Free_V5_interface_admin_2.png)
 
   * Entrez vos identifiants pour vous connecter. Vous arriverez alors sur la page principale de configuration :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_Free_V5_interface_admin_3.png](http://cultibox.googlecode.com/svn/wiki/img/routage_Free_V5_interface_admin_3.png)
+![img/routage_Free_V5_interface_admin_3.png](img/routage_Free_V5_interface_admin_3.png)
 
   * Cliquez alors sur l'onglet « Internet » pour obtenir cet écran :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_Free_V5_interface_admin_4.png](http://cultibox.googlecode.com/svn/wiki/img/routage_Free_V5_interface_admin_4.png)
+![img/routage_Free_V5_interface_admin_4.png](img/routage_Free_V5_interface_admin_4.png)
 
   * Dans cette page, vous trouverez en bas à gauche le lien « Configurer mon routeur Freebox (en savoir plus) ». Cliquez dessus.
   * Dans la section "Redirection de port", entrez les informations suivantes :
@@ -140,17 +140,17 @@ En fonction de l'opérateur, la procédure change. Mais on peut résumer cette p
     * Port : 80
   * Puis cliquer sur "Ajouter"
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_Free_V5_interface_admin_5.png](http://cultibox.googlecode.com/svn/wiki/img/routage_Free_V5_interface_admin_5.png)
+![img/routage_Free_V5_interface_admin_5.png](img/routage_Free_V5_interface_admin_5.png)
 
 ### Freebox Révolution ###
 
   * Dans un navigateur web, entrer l'adresse suivante :  http://mafreebox.freebox.fr/
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_Free_revolution_interface_admin_1.png](http://cultibox.googlecode.com/svn/wiki/img/routage_Free_revolution_interface_admin_1.png)
+![img/routage_Free_revolution_interface_admin_1.png](img/routage_Free_revolution_interface_admin_1.png)
 
   * Une fois votre mot de passe entré, vous devez avoir la page suivante :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_Free_revolution_interface_admin_2.png](http://cultibox.googlecode.com/svn/wiki/img/routage_Free_revolution_interface_admin_2.png)
+![img/routage_Free_revolution_interface_admin_2.png](img/routage_Free_revolution_interface_admin_2.png)
 
   * Rendez-vous dans le menu « Réseau local » puis dans l'onglet « Redirection de port ».
   * Entrez les informations suivantes :
@@ -159,7 +159,7 @@ En fonction de l'opérateur, la procédure change. Mais on peut résumer cette p
     * IP : Adresse IP du module WiFi
     * Port interne : 80
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_Free_revolution_interface_admin_3.png](http://cultibox.googlecode.com/svn/wiki/img/routage_Free_revolution_interface_admin_3.png)
+![img/routage_Free_revolution_interface_admin_3.png](img/routage_Free_revolution_interface_admin_3.png)
 
 
 ### AliceBox ###
@@ -169,19 +169,19 @@ En fonction de l'opérateur, la procédure change. Mais on peut résumer cette p
     * Utilisateur : alice
     * Mot de passe : alice
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_Free_alicebox_interface_admin_1.png](http://cultibox.googlecode.com/svn/wiki/img/routage_Free_alicebox_interface_admin_1.png)
+![img/routage_Free_alicebox_interface_admin_1.png](img/routage_Free_alicebox_interface_admin_1.png)
 
   * Cliquez sur « Configuration avancée » dans le menu à gauche pour accéder à celui-ci :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_Free_alicebox_interface_admin_2.png](http://cultibox.googlecode.com/svn/wiki/img/routage_Free_alicebox_interface_admin_2.png)
+![img/routage_Free_alicebox_interface_admin_2.png](img/routage_Free_alicebox_interface_admin_2.png)
 
   * Accédez alors au sous-menu « Serveur virtuels (NAT) » pour obtenir l'écran de configuration des ports :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_Free_alicebox_interface_admin_3.png](http://cultibox.googlecode.com/svn/wiki/img/routage_Free_alicebox_interface_admin_3.png)
+![img/routage_Free_alicebox_interface_admin_3.png](img/routage_Free_alicebox_interface_admin_3.png)
 
   * Cliquez sur « Ajouter » pour configurer l'ouverture d'un port.
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_Free_alicebox_interface_admin_4.png](http://cultibox.googlecode.com/svn/wiki/img/routage_Free_alicebox_interface_admin_4.png)
+![img/routage_Free_alicebox_interface_admin_4.png](img/routage_Free_alicebox_interface_admin_4.png)
 
   * Sélectionnez « Autre service » et entrez le nom "Cultibox"
   * Adresse IP du poste serveur :  Adresse IP du module WiFi
@@ -190,7 +190,7 @@ En fonction de l'opérateur, la procédure change. Mais on peut résumer cette p
 
   * Une fois fait, vous n'avez plus qu'à « Sauvegarder / Appliquer » pour valider votre configuration.
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_Free_alicebox_interface_admin_5.png](http://cultibox.googlecode.com/svn/wiki/img/routage_Free_alicebox_interface_admin_5.png)
+![img/routage_Free_alicebox_interface_admin_5.png](img/routage_Free_alicebox_interface_admin_5.png)
 
 
 ## Neufbox et SFRBox ##
@@ -200,11 +200,11 @@ En fonction de l'opérateur, la procédure change. Mais on peut résumer cette p
     * Utilisateur : admin
     * Mot de passe : admin (ou la clé WPA inscrite sous la box)
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_neuf_neufbox_interface_admin_1.png](http://cultibox.googlecode.com/svn/wiki/img/routage_neuf_neufbox_interface_admin_1.png)
+![img/routage_neuf_neufbox_interface_admin_1.png](img/routage_neuf_neufbox_interface_admin_1.png)
 
   * Une fois connecté, rendez-vous dans l'onglet « Réseau ». Dans le nouveau sous-menu qui apparait, rendez-vous dans « NAT » comme sur l'image ci-dessous :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_neuf_neufbox_interface_admin_2.png](http://cultibox.googlecode.com/svn/wiki/img/routage_neuf_neufbox_interface_admin_2.png)
+![img/routage_neuf_neufbox_interface_admin_2.png](img/routage_neuf_neufbox_interface_admin_2.png)
 
   * Entrez les informations suivantes :
     * Nom : Cultibox
@@ -216,7 +216,7 @@ En fonction de l'opérateur, la procédure change. Mais on peut résumer cette p
     * Activer : Oui
     * Cliquer ensuite sur le petit "+" en fin de ligne
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_neuf_neufbox_interface_admin_3.png](http://cultibox.googlecode.com/svn/wiki/img/routage_neuf_neufbox_interface_admin_3.png)
+![img/routage_neuf_neufbox_interface_admin_3.png](img/routage_neuf_neufbox_interface_admin_3.png)
 
 ## Darty ##
 
@@ -227,11 +227,11 @@ En fonction de l'opérateur, la procédure change. Mais on peut résumer cette p
     * Utilisateur : DBAdmin
     * Mot de passe : dbox1234
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_darty_sagem_interface_admin_1.png](http://cultibox.googlecode.com/svn/wiki/img/routage_darty_sagem_interface_admin_1.png)
+![img/routage_darty_sagem_interface_admin_1.png](img/routage_darty_sagem_interface_admin_1.png)
 
   * Cliquez sur « Redirection de port & DMZ » dans le menu « Configuration » :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_darty_sagem_interface_admin_2.png](http://cultibox.googlecode.com/svn/wiki/img/routage_darty_sagem_interface_admin_2.png)
+![img/routage_darty_sagem_interface_admin_2.png](img/routage_darty_sagem_interface_admin_2.png)
 
   * Cliquez sur « Ajouter » pour commencer à ouvrir un port de la box.
   * Entrez les informations suivantes :
@@ -242,7 +242,7 @@ En fonction de l'opérateur, la procédure change. Mais on peut résumer cette p
     * Au port : 80
     * Adresse IP Locale : Adresse IP du module WiFi
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_darty_sagem_interface_admin_3.png](http://cultibox.googlecode.com/svn/wiki/img/routage_darty_sagem_interface_admin_3.png)
+![img/routage_darty_sagem_interface_admin_3.png](img/routage_darty_sagem_interface_admin_3.png)
 
   * Une fois toutes ces informations entrées, valider l'ouverture de votre port en cliquant sur « Appliquer ».
 
@@ -253,16 +253,16 @@ En fonction de l'opérateur, la procédure change. Mais on peut résumer cette p
     * Utilisateur : DartyBox
     * Mot de passe : 1234
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_darty_bewan_interface_admin_1.png](http://cultibox.googlecode.com/svn/wiki/img/routage_darty_bewan_interface_admin_1.png)
+![img/routage_darty_bewan_interface_admin_1.png](img/routage_darty_bewan_interface_admin_1.png)
 
   * Dans le menu à gauche, vous trouverez l'onglet « Routeur ». Cliquez dessus pour accéder à la configuration des ports.
   * Dans le sous-menu, vous trouverez « Nat et DMZ » comme sur l'image ci-dessous :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_darty_bewan_interface_admin_2.png](http://cultibox.googlecode.com/svn/wiki/img/routage_darty_bewan_interface_admin_2.png)
+![img/routage_darty_bewan_interface_admin_2.png](img/routage_darty_bewan_interface_admin_2.png)
 
   * Cliquez sur « Modifier » pour commencer à ouvrir un port :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_darty_bewan_interface_admin_3.png](http://cultibox.googlecode.com/svn/wiki/img/routage_darty_bewan_interface_admin_3.png)
+![img/routage_darty_bewan_interface_admin_3.png](img/routage_darty_bewan_interface_admin_3.png)
 
   * Entrez les informations suivantes :
     * Nom : Cultibox
@@ -279,12 +279,12 @@ En fonction de l'opérateur, la procédure change. Mais on peut résumer cette p
     * Utilisateur : admin
     * Mot de passe : DartyBox ou 1234
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_darty_thd_interface_admin_1.png](http://cultibox.googlecode.com/svn/wiki/img/routage_darty_thd_interface_admin_1.png)
+![img/routage_darty_thd_interface_admin_1.png](img/routage_darty_thd_interface_admin_1.png)
 
   * Si le sous-menu du « Paramètres avancés » n'est pas visible, cliquez sur le petit « - » à droite de celui-ci pour afficher le menu comme sur l'image ci-dessus.
   * Dans le sous-menu, vous trouverez « Ouverture de Port ». Cliquez dessus pour accéder à la page de configuration :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_darty_thd_interface_admin_2.png](http://cultibox.googlecode.com/svn/wiki/img/routage_darty_thd_interface_admin_2.png)
+![img/routage_darty_thd_interface_admin_2.png](img/routage_darty_thd_interface_admin_2.png)
 
   * Entrez les informations suivantes :
     * Nom : Cultibox
@@ -299,18 +299,18 @@ En fonction de l'opérateur, la procédure change. Mais on peut résumer cette p
   * Dans un navigateur web, entrer l'adresse suivante : http://192.168.1.254
   * Par défaut, vous arrivez sur la page d'administration de la BBox :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_bouygues_bbox_interface_admin_1.png](http://cultibox.googlecode.com/svn/wiki/img/routage_bouygues_bbox_interface_admin_1.png)
+![img/routage_bouygues_bbox_interface_admin_1.png](img/routage_bouygues_bbox_interface_admin_1.png)
 
   * A droite, vous trouverez dans le menu « Configuration du routeur ». Cliquez dessus :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_bouygues_bbox_interface_admin_2.png](http://cultibox.googlecode.com/svn/wiki/img/routage_bouygues_bbox_interface_admin_2.png)
+![img/routage_bouygues_bbox_interface_admin_2.png](img/routage_bouygues_bbox_interface_admin_2.png)
 
   * Les logins par défaut sont :
     * Identifiant : « admin »
     * Mot de passe : « admin »
   * Une fois connecté, cliquez en haut dans la barre de menu sur « NAT/PAT ». Vous devriez obtenir cet écran :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_bouygues_bbox_interface_admin_3.png](http://cultibox.googlecode.com/svn/wiki/img/routage_bouygues_bbox_interface_admin_3.png)
+![img/routage_bouygues_bbox_interface_admin_3.png](img/routage_bouygues_bbox_interface_admin_3.png)
 
   * Entrez les informations suivantes :
     * Nom de la règle : Cultibox
@@ -321,7 +321,7 @@ En fonction de l'opérateur, la procédure change. Mais on peut résumer cette p
     * Port de destination : 80
   * Puis cliquer sur "Valider"
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_bouygues_bbox_interface_admin_4.png](http://cultibox.googlecode.com/svn/wiki/img/routage_bouygues_bbox_interface_admin_4.png)
+![img/routage_bouygues_bbox_interface_admin_4.png](img/routage_bouygues_bbox_interface_admin_4.png)
 
 
 ## Numéricable ##
@@ -333,15 +333,15 @@ En fonction de l'opérateur, la procédure change. Mais on peut résumer cette p
     * Mot de passe : password
   * Une fois connecté, vous arriverez sur la page d'accueil :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_numericable_DG834_interface_admin_1.png](http://cultibox.googlecode.com/svn/wiki/img/routage_numericable_DG834_interface_admin_1.png)
+![img/routage_numericable_DG834_interface_admin_1.png](img/routage_numericable_DG834_interface_admin_1.png)
 
   * Dans le menu à gauche, vous trouverez le menu « Services ». Cliquez dessus pour accéder à la page de configuration des ports :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_numericable_DG834_interface_admin_2.png](http://cultibox.googlecode.com/svn/wiki/img/routage_numericable_DG834_interface_admin_2.png)
+![img/routage_numericable_DG834_interface_admin_2.png](img/routage_numericable_DG834_interface_admin_2.png)
 
   * Sur cette page, cliquez sur « Ajouter Service Personnalisé » pour ouvrir un nouveau port :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_numericable_DG834_interface_admin_3.png](http://cultibox.googlecode.com/svn/wiki/img/routage_numericable_DG834_interface_admin_3.png)
+![img/routage_numericable_DG834_interface_admin_3.png](img/routage_numericable_DG834_interface_admin_3.png)
 
   * Entrez les informations suivantes :
     * Nom : Cultibox
@@ -349,7 +349,7 @@ En fonction de l'opérateur, la procédure change. Mais on peut résumer cette p
     * Port de début : entrez le port extérieur à utiliser. Par exemple 6891.
     * Port de fin : 80
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_numericable_DG834_interface_admin_4.png](http://cultibox.googlecode.com/svn/wiki/img/routage_numericable_DG834_interface_admin_4.png)
+![img/routage_numericable_DG834_interface_admin_4.png](img/routage_numericable_DG834_interface_admin_4.png)
 
   * Rendez-vous dans le menu « Règles Pare-feu ».
   * Cliquez sur « Ajouter » pour configurer votre nouveau service.
@@ -360,7 +360,7 @@ En fonction de l'opérateur, la procédure change. Mais on peut résumer cette p
     * Utilisateur WAN : Tous
     * Journal : Jamais
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_numericable_DG834_interface_admin_5.png](http://cultibox.googlecode.com/svn/wiki/img/routage_numericable_DG834_interface_admin_5.png)
+![img/routage_numericable_DG834_interface_admin_5.png](img/routage_numericable_DG834_interface_admin_5.png)
 
 ### NetGear CVG834G ###
 
@@ -370,7 +370,7 @@ En fonction de l'opérateur, la procédure change. Mais on peut résumer cette p
     * Mot de passe : password
   * Cliquez sur « Transfert de Port » :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_numericable_CVG834G_interface_admin_1.png](http://cultibox.googlecode.com/svn/wiki/img/routage_numericable_CVG834G_interface_admin_1.png)
+![img/routage_numericable_CVG834G_interface_admin_1.png](img/routage_numericable_CVG834G_interface_admin_1.png)
 
   * Entrez les informations suivantes :
     * Nom : Cultibox
@@ -388,15 +388,15 @@ En fonction de l'opérateur, la procédure change. Mais on peut résumer cette p
     * Mot de passe : password
   * Une fois connecté sur votre box, vous arriverez sur la page d'accueil :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_numericable_WGR614V7_interface_admin_1.png](http://cultibox.googlecode.com/svn/wiki/img/routage_numericable_WGR614V7_interface_admin_1.png)
+![img/routage_numericable_WGR614V7_interface_admin_1.png](img/routage_numericable_WGR614V7_interface_admin_1.png)
 
   * Dans le menu à gauche, vous trouverez « Port Forwarding/Port Triggering », cliquez dessus pour accéder à la page de configuration des ports.
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_numericable_WGR614V7_interface_admin_2.png](http://cultibox.googlecode.com/svn/wiki/img/routage_numericable_WGR614V7_interface_admin_2.png)
+![img/routage_numericable_WGR614V7_interface_admin_2.png](img/routage_numericable_WGR614V7_interface_admin_2.png)
 
   * En bas de cette nouvelle page se trouve un bouton « Add Custom Services ». Cliquez dessus pour commencer à ouvrir un port.
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_numericable_WGR614V7_interface_admin_3.png](http://cultibox.googlecode.com/svn/wiki/img/routage_numericable_WGR614V7_interface_admin_3.png)
+![img/routage_numericable_WGR614V7_interface_admin_3.png](img/routage_numericable_WGR614V7_interface_admin_3.png)
 
   * Entrez les informations suivantes :
     * Service name : Cultibox
@@ -414,7 +414,7 @@ En fonction de l'opérateur, la procédure change. Mais on peut résumer cette p
   * Dans un navigateur web, entrer l'adresse suivante : http://192.168.192.1
   * Vous entrez dans l'interface d'administration de votre réseau :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_UPC_horizon_interface_admin.png](http://cultibox.googlecode.com/svn/wiki/img/routage_UPC_horizon_interface_admin.png)
+![img/routage_UPC_horizon_interface_admin.png](img/routage_UPC_horizon_interface_admin.png)
 
   * Entrer les informations suivantes pour vous connecter :
     * Utilisateur : admin
@@ -437,15 +437,15 @@ En fonction de l'opérateur, la procédure change. Mais on peut résumer cette p
   * Dans un navigateur web, entrer l'adresse suivante : http://192.168.192.1
   * Vous devriez arriver sur la page d'accueil de votre Bbox-2 :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_belgacom_bbox_interface_admin_1.png](http://cultibox.googlecode.com/svn/wiki/img/routage_belgacom_bbox_interface_admin_1.png)
+![img/routage_belgacom_bbox_interface_admin_1.png](img/routage_belgacom_bbox_interface_admin_1.png)
 
   * Dans la barre de menu à gauche, vous devriez trouver dans « Advanced Settings » le sous-menu « LAN servers ». Cliquez dessus pour vous rendre sur la page de configuration des ports :
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_belgacom_bbox_interface_admin_2.png](http://cultibox.googlecode.com/svn/wiki/img/routage_belgacom_bbox_interface_admin_2.png)
+![img/routage_belgacom_bbox_interface_admin_2.png](img/routage_belgacom_bbox_interface_admin_2.png)
 
   * Cliquez sur la dernière ligne du tableau
 
-![http://cultibox.googlecode.com/svn/wiki/img/routage_belgacom_bbox_interface_admin_3.png](http://cultibox.googlecode.com/svn/wiki/img/routage_belgacom_bbox_interface_admin_3.png)
+![img/routage_belgacom_bbox_interface_admin_3.png](img/routage_belgacom_bbox_interface_admin_3.png)
 
   * Entrez les informations suivantes :
     * Service name : Cultibox

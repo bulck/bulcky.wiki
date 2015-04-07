@@ -11,14 +11,14 @@ Les différents paramètres sont disponibles dans quatre onglets:
 
 Pour accéder à la partie configuration, il vous suffit de cliquer sur l'onglet **Configuration** du menu principal:
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_conf.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_conf.png)
+![img/gui_soft_menu_conf.png](img/gui_soft_menu_conf.png)
 
 Il est à noter que vous pouvez passer d'un onglet à un autre sans perdre vos modifications. Le logiciel sauvegarde vos modifications temporairement le temps que vous ayez fini. Cela permet donc de faire plusieurs changements sans appuyer à chaque fois sur le bouton **Enregistrer la configuration**. Cependant, ces changements ne seront réellement enregistré qu'à partir du moment où vous cliquez sur le bouton **Enregistrer la configuration**. Si vous réalisez des changements et que vous changez de page sans avoir au préalable appuyé sur le bouton d'enregistrement, vos modifications seront perdues.
 
 ## Configuration de l'interface ##
 La section **Interface** permet de modifier les différents paramètres du site web.
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_conf_interface.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_conf_interface.png)
+![img/gui_soft_conf_interface.png](img/gui_soft_conf_interface.png)
 
 Dans cette section vous pouvez:
   * Définir si vous désirez nous envoyer des informations pour aider au développement, les informations envoyées se basent sur l'utilisation de l'interface Web: la version et le nom de votre navigateur, les versions du logiciel et du firmware de votre Cultibox... ceci afin de définir quelles technologies nous devons privilégier lors de notre développement et de facilement déboguer les erreurs découvertes
@@ -29,7 +29,7 @@ Dans cette section vous pouvez:
 
 En cliquant sur **Cultibox**, l'onglet change:
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_conf_cultibox.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_conf_cultibox.png)
+![img/gui_soft_conf_cultibox.png](img/gui_soft_conf_cultibox.png)
 
 Dans cette section vous pouvez:
   * Indiquer le nombre de prises de votre système. Vous pouvez aussi modifier le nombre de prise de votre système dans les paramètres de la page programme.
@@ -66,7 +66,7 @@ Valeur pour l'exemple :
 
 En cliquant sur **Alarme**, l'onglet change:
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_conf_alarme.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_conf_alarme.png)
+![img/gui_soft_conf_alarme.png](img/gui_soft_conf_alarme.png)
 
 L'alarme de la Cultibox peut être configurée dans cette section. Pour plus de détail, reportez vous à la section [Configuration de l'alarme](gui_soft_conf_alarme)
 
@@ -75,7 +75,7 @@ L'alarme de la Cultibox peut être configurée dans cette section. Pour plus de 
 
 En cliquant sur **Carte SD**, l'onglet change:
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_conf_SD.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_conf_SD.png)
+![img/gui_soft_conf_SD.png](img/gui_soft_conf_SD.png)
 
 Afin de formater une carte SD pour la rendre compatible Cultibox, vous devez sélectionner la carte dans la liste et cliquer sur le bouton **Formater la carte**. Il est conseillé de conserver la carte SD fourni avec le pack de départ.
 Si vous perdez votre carte, vous pouvez en acheter une. La carte SD doit être d'une capacité de 2Go au maximum (La Cultibox ne reconnaît pas les cartes SD Haute Capacité SDHC) et elle doit être formatée en FAT16. Il est possible d'utiliser une carte SD de plus grande capacité, mais il vous faudra:

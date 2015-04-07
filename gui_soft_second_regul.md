@@ -11,11 +11,11 @@ Par exemple: Un ventilateur est branché sur une prise. La régulation classique
 
 Par défaut la régulation secondaire n'est pas activée. Afin de l’activer vous devrez vous rendre dans l'onglet **Configuration** du menu principal:
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_conf.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_conf.png)
+![img/gui_soft_menu_conf.png](img/gui_soft_menu_conf.png)
 
 Puis dans le premier onglet nommé **Interface** vous trouverez une ligne nommée: **Autoriser la modification des options avancées de régulation**. Il vous suffit de mettre cette ligne à **Oui** et de cliquer sur le bouton **Enregistrer la configuration** pour activer la régulation secondaire:
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programm_water_level_6.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programm_water_level_6.png)
+![img/gui_soft_programm_water_level_6.png](img/gui_soft_programm_water_level_6.png)
 
 ## Donnée climatique ##
 La régulation classique, gère la prise en fonction du type d'élément branché dessus. La régulation secondaire va jouer sur l'autre condition climatique.
@@ -38,7 +38,7 @@ Pour chaque type d'élément, retrouvez dans le tableau ci-dessous, la donnée c
 Il n'est pas possible de définir un intervalle de temps pour l'activation de la régulation secondaire. A partir du moment ou l'utilisateur l'active et que la régulation primaire est activée, elle restera activée en permanence.
 Une fois activée la régulation secondaire est disponible dans l'onglet **Prises** du menu principal:
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_plugs.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_plugs.png)
+![img/gui_soft_menu_plugs.png](img/gui_soft_menu_plugs.png)
 
 Pour configurer la régulation secondaire:
   * Dans l'onglet **Prises**, choisissez le type de votre prise. La régulation secondaire n'est pas disponible pour les types **Lampe** et **Autre**
@@ -48,20 +48,20 @@ Pour configurer la régulation secondaire:
     * **Déclenchement si la mesure est en**: permet de définir si la prise doit se déclencher si on dépasse la valeur ou si l'on est en dessous de la valeur du seuil
     * **Seuil de déclenchement**: la valeur qui définit quand votre prise doit se déclencher
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programmation_5.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programmation_5.png)
+![img/gui_soft_programmation_5.png](img/gui_soft_programmation_5.png)
 
 # Options avancées de régulation #
 ## Activation de la modification des options avancées de régulation ##
 Par défaut la modification des options avancées de régulation n'est pas activée. Afin de l’activer vous devrez vous rendre dans l'onglet **Configuration** du menu principal:
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_conf.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_conf.png)
+![img/gui_soft_menu_conf.png](img/gui_soft_menu_conf.png)
 
 Puis dans le premier onglet nommé **Interface** vous trouverez une ligne nommée: **Autoriser la modification des options avancées de régulation**. Il vous suffit de mettre cette ligne à **Oui** et de cliquer sur le bouton **Enregistrer la configuration** pour activer les options avancées de régulation.
 
 ## Paramétrage des options avancées de régulation ##
 Une fois activée les options avancées de régulation sont disponibles dans l'onglet **Prises** du menu principal:
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_advanced_options_regul.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_advanced_options_regul.png)
+![img/gui_soft_advanced_options_regul.png](img/gui_soft_advanced_options_regul.png)
 
 Les options avancées vous permettent:
   * De choisir le ou les capteurs qui seront utilisés pour réguler votre environnement

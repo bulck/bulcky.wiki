@@ -7,7 +7,7 @@ L'interface graphique des Logs permet de sélectionner et d'afficher dans un gra
 Elle permet aussi de gérer (exporter ou importer) vos logs enregistrés par la Cultibox sur la carte SD pour les stocker dans le logiciel.
 Cliquez sur l'onglet **Logs** du menu principal afin d'accéder à ces fonctionnalités:
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_logs.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_logs.png)
+![img/gui_soft_menu_logs.png](img/gui_soft_menu_logs.png)
 
 # Affichage des graphiques de Logs #
 
@@ -22,19 +22,19 @@ L'affichage d'un jour permet de visualiser l'évolution des courbes de façon pr
   * Le programme d'une prise
   * La puissance consommée des prises sélectionnées (il est à noter qu'il vous faudra configurer la puissance correspondante à l'équipement branché pour que cette courbe soit significative. Se référer à la partie [Configuration des prises](gui_soft_plugs) pour plus d'informations)
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_logs_timeselection_day.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_logs_timeselection_day.png)
+![img/gui_soft_logs_timeselection_day.png](img/gui_soft_logs_timeselection_day.png)
 
 La date rentrée doit être au format AAAA-MM-JJ. Pour vous aider dans le choix de la date, un calendrier est à votre disposition. Cliquez sur l'icône de l'horloge à côté du champ de sélection du jour à afficher ou sur le champ pour le faire apparaître. Puis choisissez la date que vous voulez afficher dans le calendrier en cliquant simplement dessus. Le champ de sélection du jour à afficher est maintenant rempli et le graphique correspondant s'affiche automatiquement:
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_log_timepicker.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_log_timepicker.png)
+![img/gui_soft_log_timepicker.png](img/gui_soft_log_timepicker.png)
 
 Voici un exemple d'affichage des différentes informations enregistrées par la Cultibox pour une journée:
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_graphic_log_day.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_graphic_log_day.png)
+![img/gui_soft_graphic_log_day.png](img/gui_soft_graphic_log_day.png)
 
 ## Affichage d'un mois ##
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_logs_timeselection_month.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_logs_timeselection_month.png)
+![img/gui_soft_logs_timeselection_month.png](img/gui_soft_logs_timeselection_month.png)
 
 Les champs de sélection vous permettent de choisir:
   * le mois à afficher
@@ -43,7 +43,7 @@ Les champs de sélection vous permettent de choisir:
 
 Voici un exemple de rendu d'affichage pour un mois de données enregistrées par une Cultibox:
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_graphic_log_month.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_graphic_log_month.png)
+![img/gui_soft_graphic_log_month.png](img/gui_soft_graphic_log_month.png)
 
 
 ## Fonctionnalités des graphiques du menu Logs ##
@@ -51,24 +51,24 @@ Voici un exemple de rendu d'affichage pour un mois de données enregistrées par
 Les graphiques de logs offrent de nombreuses fonctionnalités vous permettant d'accèder rapidement aux données qui vous intérèssent:
   * **Désactivation/Activation des courbes**: si vous voulez cacher ou faire appraître certaines courbes, il vous suffira de cocher/décocher la case se trouvant en face du nom de la courbe, dans la légende, en bas du graphique
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_log_fonction_hide.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_log_fonction_hide.png)
+![img/gui_soft_log_fonction_hide.png](img/gui_soft_log_fonction_hide.png)
 
   * **Zoom**: il est possible de zoomer sur une partie du graphique pour n'afficher que cette partie si l'on veut par exemple mieux se rendre compte des variations pendant cette période. Pour cela selectionnez simplement la zone qui vous intérèsse et le graphique fera le reste. Une fois qu'un zoom est réalisé, un bouton apparaîtra en bas du graphique nommé **Annuler le zoom**. Cliquez dessus afin de revenir au format d'origine du graphique
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_log_fonction_zoomx.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_log_fonction_zoomx.png)
+![img/gui_soft_log_fonction_zoomx.png](img/gui_soft_log_fonction_zoomx.png)
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_log_fonction_cancelx.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_log_fonction_cancelx.png)
+![img/gui_soft_log_fonction_cancelx.png](img/gui_soft_log_fonction_cancelx.png)
 
 
   * **Export du graphique dans un fichier/Mode impression**: en haut à droite du graphique se trouve un menu vous permettant diverses actions. Une fois que vous avez cliqué sur ce menu, il vous est possible d'exporter votre graphique dans de nombreux formats (PDF, JPG...). Il est aussi possible d'afficher le mode impréssion du graphique. Votre graphique sera alors affiché sans le reste de la page.
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_log_fonction_print.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_log_fonction_print.png)
+![img/gui_soft_log_fonction_print.png](img/gui_soft_log_fonction_print.png)
 
 **Note:** l'export de vos graphes en image passe directement par les serveurs du logiciel Highchart pour réaliser le traitement de transformation. Si vous n'avez pas d'accès à internet, cet export ne fonctionnera donc pas.
 
   * **Passage au jour/mois suivant/précédent**: il est possible, une fois un graphique affiché, de passer au jour ou mois suivant ou précédent (en fonction du type d'affichage choisi) rapidement en utilisant les flèches se trouvant à gauche et à droite du graphique
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_log_fonction_next_previous.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_log_fonction_next_previous.png)
+![img/gui_soft_log_fonction_next_previous.png](img/gui_soft_log_fonction_next_previous.png)
 
 ## Interpolation ##
 Il arrive que la Cultibox n'enregistre pas une ou plusieurs données climatiques. Le Logiciel Cultibox interpole les points manquants en fonction des derniers points enregistrés par la Cultibox. Cette interpolation est limitée à une période de 20 minutes, cela signifie que si la Cultibox n'enregistre pas de points pendant une période dépassant 20 minutes, le graphique climatique n'affichera rien et vous pourrez voir appraitre des espaces vides dans vos graphiques.
@@ -77,7 +77,7 @@ Il arrive que la Cultibox n'enregistre pas une ou plusieurs données climatiques
 
 En haut à gauche de la page, se trouve trois boutons permettant de configurer la page logs :
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_graphic_menu.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_graphic_menu.png)
+![img/gui_soft_graphic_menu.png](img/gui_soft_graphic_menu.png)
 
 En cliquant dessus, vous avez accès aux paramètres suivants :
   * Paramètres d'affichage
@@ -88,7 +88,7 @@ En cliquant dessus, vous avez accès aux paramètres suivants :
 
 En cliquant sur le bouton, une fenêtre s'ouvre vous permettant de gérer les données :
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_graphic_ui_donnees_climatiques.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_graphic_ui_donnees_climatiques.png)
+![img/gui_soft_graphic_ui_donnees_climatiques.png](img/gui_soft_graphic_ui_donnees_climatiques.png)
 
 ### Importer les logs ###
 Pour des questions de rapidité, lorsque vous chargez la page des logs et qu'une carte SD est branchée, le logiciel chargera les données enregistrées sur les deux derniers mois. Une fois ces données enregistrées, le logiciel n'enregistrera plus rien automatiquement pendant une période de 30 minutes. Si vous voulez enregistrer des données sur une période plus ancienne ou que vous voulez recharger les données avant la fin  des 30 minutes, il vous faudra utiliser la fonction d'import. En cliquant sur le bouton **Importer les logs**, le logiciel chargera les données présentes sur la carte SD en fonction du nombre de mois que vous lui avez demandé de rechercher (valeurs possibles de : 2, 3, 6 et 12 mois).
@@ -105,7 +105,7 @@ Il est possible d'exporter les logs enregistrés dans votre base (puissance, hum
 
 En cliquant sur le bouton, une fenêtre s'ouvre vous permettant de sélectionner les courbes à afficher :
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_graphic_ui_courbes_a_afficher.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_graphic_ui_courbes_a_afficher.png)
+![img/gui_soft_graphic_ui_courbes_a_afficher.png](img/gui_soft_graphic_ui_courbes_a_afficher.png)
 
 Vous pouvez afficher les programmes de chaque prise ainsi que la la puissance consommée de chaque prise.
 
@@ -115,4 +115,4 @@ Concernant la puissance consommée : il existe une limitation de la Cultibox. Si
 
 En cliquant sur le bouton, une fenêtre s'ouvre vous permettant de sélectionner les couleur des courbes :
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_graphic_ui_courbes_couleur.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_graphic_ui_courbes_couleur.png)
+![img/gui_soft_graphic_ui_courbes_couleur.png](img/gui_soft_graphic_ui_courbes_couleur.png)

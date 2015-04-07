@@ -19,7 +19,7 @@ Ouvrez une invite de commande (windows) ou un terminal (Linux et Mac). Puis entr
 
 Dans la fenêtre, l'adresse IP du module WIFi apparaît :
 
-![http://cultibox.googlecode.com/svn/wiki/img/cultipi_ip_ping.png](http://cultibox.googlecode.com/svn/wiki/img/cultipi_ip_ping.png)
+![img/cultipi_ip_ping.png](img/cultipi_ip_ping.png)
 
 # Solution Serveur DHCP #
 

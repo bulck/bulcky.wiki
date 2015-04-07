@@ -7,11 +7,11 @@ Ces informations sont ensuite disponibles sur l'écran LCD de la Cultibox si vou
 
 Pour accéder à l'onglet, cliquez sur l'onglet **Calendrier** du menu principal :
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_calendar.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_calendar.png)
+![img/gui_soft_menu_calendar.png](img/gui_soft_menu_calendar.png)
 
 Une fenêtre avec le mois en cours s'affiche à l'écran:
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cal_main.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cal_main.png)
+![img/gui_soft_cal_main.png](img/gui_soft_cal_main.png)
 
 On retrouve sur cette fenêtre l'ensemble des annotations que vous avez crées et les annotations définies par l'utilisation avancée de fichiers xml (pour plus d’informations voir [Utilisation avancée](advance))
 
@@ -25,7 +25,7 @@ Une fenêtre s'affiche alors vous permettant de configurer votre annotation et d
   * Une remarque servant à ajouter des informations. Attention, la Cultibox ne peut afficher que 500 caractère par jour. C'est à dire que si l'ensemble des événements d'une journée contient plus de 500 caractères, le message sera tronqué
   * Un marquage de l'événement comme important pour avoir un rappel qui s'affiche lors de l'ouverture du calendrier
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cal_add.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cal_add.png)
+![img/gui_soft_cal_add.png](img/gui_soft_cal_add.png)
 
 Il est à noter que dans la Cultibox, seul les champs **Sujet** et **Remarque** seront visibles.
 
@@ -33,7 +33,7 @@ Il est à noter que dans la Cultibox, seul les champs **Sujet** et **Remarque** 
 
 Pour modifier ou supprimer une annotation, il vous suffit de cliquer dessus. Une fenêtre va alors apparaître avec deux boutons: un bouton **Editer l'annotation** (pour modifier une annotation) et un bouton **Supprimer l'annotation** (pour supprimer définitivement l'annotation).
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cal_edit.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cal_edit.png)
+![img/gui_soft_cal_edit.png](img/gui_soft_cal_edit.png)
 
 Si vous:
   * Éditez une annotation: une autre fenêtre s'ouvrira ressemblant exactement à la fenêtre de création mais contenant les informations déjà enregistrées, vous permettant ainsi de les modifier
@@ -54,17 +54,17 @@ Deux actions sont encore possibles sur les annotations déjà créées:
 
 En haut à gauche de la page du calendrier se trouve un bouton nommé **Supprimer toutes les annotations enregistrées**. En cliquant dessus et après confirmation, vous effacerez de façon définitive toutes les annotations que vous avez rentré manuellement. Les annotations définies dans les fichiers XML (comme le calendrier lunaire) ne seront pas supprimées.
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cal_del.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cal_del.png)
+![img/gui_soft_cal_del.png](img/gui_soft_cal_del.png)
 
 # Appliquer un programme d'engrais prédéfini #
 
 En haut à gauche de la page du calendrier se trouve un bouton nommé **Planification d'engrais** :
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cal_engrais_button.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cal_engrais_button.png)
+![img/gui_soft_cal_engrais_button.png](img/gui_soft_cal_engrais_button.png)
 
 Une fois que vous avez cliqué sur le bouton, la fenêtre suivante s'ouvre :
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cal_engrais.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cal_engrais.png)
+![img/gui_soft_cal_engrais.png](img/gui_soft_cal_engrais.png)
 
 En fonction de votre substrat et du type d'engrais voulu, plusieurs choix s'offre à vous:
 
@@ -78,7 +78,7 @@ Afin d'appliquer ce programme au calendrier il faut donc:
 
 Une fois cela fait, le programme apparaît dans le calendrier:
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cal_view_engrais.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cal_view_engrais.png)
+![img/gui_soft_cal_view_engrais.png](img/gui_soft_cal_view_engrais.png)
 
 Certains programmes d'engrais ont été développé par des utilisateurs qui ont donné leur travail à la communauté en nous les faisant parvenir. Si vous souhaitez plus d'informations concernant la construction d'un programme d’engrais et la gestion des fichiers XML, reportez-vous à la section [Utilisation avancée](advance).
 
@@ -88,11 +88,11 @@ Pour chaque programme d'engrais, nous avons indiqué dans la documentation le pr
 
 Par défaut les fichiers présents dans votre logiciel seront affichés dans le calendrier (par exemple le calendrier lunaire). Il est possible de désactiver/activer l'affichage de ces fichiers s'ils ne vous intéresse pas. Pour cela, cliquez sur le bouton **Gestion des fichiers XML externes**:
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cal_manage_external.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cal_manage_external.png)
+![img/gui_soft_cal_manage_external.png](img/gui_soft_cal_manage_external.png)
 
 Un panneau de configuration s'ouvre où il est possible de désactiver ou d'activer chaque fichier XML indépendamment:
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cal_external_xml.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cal_external_xml.png)
+![img/gui_soft_cal_external_xml.png](img/gui_soft_cal_external_xml.png)
 
 Une fois votre configuration faites, il suffit de cliquer sur le bouton **Enregistrer**. Le bouton annuler fermera le panneau sans prendre en compte vos modifications.
 
@@ -111,11 +111,11 @@ Attention : disponible uniquement si vous avez créé un deuxième programme.
 
 En haut à gauche de la page du calendrier se trouve un bouton nommé **Programme journalier** :
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cal_manage_daily_program.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cal_manage_daily_program.png)
+![img/gui_soft_cal_manage_daily_program.png](img/gui_soft_cal_manage_daily_program.png)
 
 Après un clique sur ce bouton, la fenêtre suivante s'ouvre :
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cal_view_daily_program.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cal_view_daily_program.png)
+![img/gui_soft_cal_view_daily_program.png](img/gui_soft_cal_view_daily_program.png)
 
 Vous pouvez ensuite prendre des programmes de cette journée et les appliquer sur le calendrier en "glissant-déposant".
 
@@ -123,6 +123,6 @@ Vous pouvez ensuite prendre des programmes de cette journée et les appliquer su
 
 Lorsque vous ouvrez le calendrier, un rappel contenant les derniers événements importants peut s'afficher:
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cal_important.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cal_important.png)
+![img/gui_soft_cal_important.png](img/gui_soft_cal_important.png)
 
 Ce rappel fait état des événements notés comme importants sur la semaine précédent et suivant le jour actuel. Ce rappel de deux semaines s'affiche donc si des événements importants ont été détecté durant ce laps de temps.

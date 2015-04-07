@@ -6,29 +6,29 @@
 La configuration des prises de définir les informations relatives (type, tolérance...) de chaque prises. Ces informations influencent la façon dont la Cultibox gère les programmes.
 Pour accéder à la configuration des prises, cliquez sur l'onglet **Prises** du menu principal :
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_plugs.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_plugs.png)
+![img/gui_soft_menu_plugs.png](img/gui_soft_menu_plugs.png)
 
 
 # Fonctionnement de la page #
 
 Pour configurer une prise il vous faudra d'abord choisir le numéro de la prise à configurer en utilisant la lite déroulante à côté du titre : **Configurer la prise numéro**. Vous pouvez sélectionner une seule prise ou afficher toutes les prises d'un coup en sélectionnant l'entrée : **Toutes les prises** :
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_plugs_main.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_plugs_main.png)
+![img/gui_soft_plugs_main.png](img/gui_soft_plugs_main.png)
 
 Vous pouvez réaliser plusieurs modifications, changez de numéro de prises (etc...) mais vos changements ne seront effectifs que si vous cliquez sur le bouton **Enregistrer la configuration** en bas de la page :
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_plugs_record.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_plugs_record.png)
+![img/gui_soft_plugs_record.png](img/gui_soft_plugs_record.png)
 
 Vous pouvez aussi enregistrer vos changements et directement passer au programme associé de la prise en cliquant sur le bouton **Sauvegarder les changements et configurer le programme de la prise**, présent à côté de chaque prises :
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_plugs_jump.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_plugs_jump.png)
+![img/gui_soft_plugs_jump.png](img/gui_soft_plugs_jump.png)
 
 
 Pour finir il est à noter que vos modifications ne seront pris en compte que si vous avez branché votre carte SD avant de réaliser ces changements. Vous pouvez brancher une carte SD après avoir enregistré vos changements mais pour en voir les effets dans la Cultibox, il faudra rafraîchir la page (cliquez sur l’onglet prise) pour que le logiciel écrive ces changements sur la carte.
 
 # Configuration des prises #
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_plugs_main.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_plugs_main.png)
+![img/gui_soft_plugs_main.png](img/gui_soft_plugs_main.png)
 
 De base, la configuration de la prise consiste à rentrer les informations suivantes :
   * **Nom de la prise** : le nom de votre prise afin que vous puissiez l'identifier facilement dans le logiciel.
@@ -46,7 +46,7 @@ Cliquer sur **Enregistrer la configuration** pour sauvegarder vos modifications.
 # Utilisation de l'assistant #
 Vous pouvez facilement utiliser l'assistant de la prise en vours de visualisation en cliquant sur le bouton **Utiliser l'assistant pour configurer cette prise** :
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_plugs_wizard.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_plugs_wizard.png)
+![img/gui_soft_plugs_wizard.png](img/gui_soft_plugs_wizard.png)
 
 Pour plus d'informations sur **l'assistant** se reporter à la section correspondante : [Assistant](gui_soft_wizard)
 

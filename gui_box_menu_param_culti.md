@@ -4,13 +4,13 @@ Le menu paramètre de la Cultibox permet l'accès aux menus suivants:
 
 
 
-![http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox.png)
+![img/lcd_menu_param_cultibox.png](img/lcd_menu_param_cultibox.png)
 
 # Horloge #
 Ce menu permet de changer l'heure de la Cultibox.
 Il est à noter que la Cultibox ne change pas d'heure toute seule pour le passage de l'heure d'été à l'heure d'hiver.
 
-![http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_hour.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_hour.png)
+![img/lcd_menu_param_cultibox_hour.png](img/lcd_menu_param_cultibox_hour.png)
 
 Pour changer un chiffre : appuyez sur haut ou bas.
 Pour changer de chiffre à modifier : appuyez sur gauche ou droite.
@@ -24,7 +24,7 @@ Format de l'heure : Heure : Minute
 Ce menu permet de consulter et modifier des paramètres de la Cultibox.
 Il est à noter que hormis le "Contraste", la plus part de ces paramètres et informations ne sont pas prévus pour les utilisateurs.
 
-![http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_reg.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_reg.png)
+![img/lcd_menu_param_cultibox_reg.png](img/lcd_menu_param_cultibox_reg.png)
 
 **Attention : Si d'autres paramètres que le contraste sont modifiés, les informations relevées par la Cultibox peuvent être altérées!**
 
@@ -66,7 +66,7 @@ Cette valeur indique, un décalage "artificiel" créé entre la Cultibox et l'he
 
 Cette fenêtre permet de visualiser l'état des paramètres de l'alarme.
 
-![http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_alarme.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_alarme.png)
+![img/lcd_menu_param_cultibox_alarme.png](img/lcd_menu_param_cultibox_alarme.png)
 
 **Active:**
 
@@ -88,11 +88,11 @@ Indique dans quel sens le seuil doit être dépassé pour activer l'alarme.
 # Prise #
 Cette fenêtre permet de visualiser l'état des paramètres de chaque prise.
 
-![http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_prise.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_prise.png)
+![img/lcd_menu_param_cultibox_prise.png](img/lcd_menu_param_cultibox_prise.png)
 
 En cliquant sur une prise, on atteint un sous menu qui donne le descriptif complet:
 
-![http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_prise_1.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_prise_1.png)
+![img/lcd_menu_param_cultibox_prise_1.png](img/lcd_menu_param_cultibox_prise_1.png)
 
 La première série d'informations indique les données utilisées pour la régulation principale.
 
@@ -111,7 +111,7 @@ Indique dans quel sens le seuil doit être dépassé pour activer la prise.
 
 Indique la tolérance pour cette régulation.
 
-![http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_prise_2.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_prise_2.png)
+![img/lcd_menu_param_cultibox_prise_2.png](img/lcd_menu_param_cultibox_prise_2.png)
 
 La deuxième série d'informations indique les données utilisées pour la régulation secondaire.
 
@@ -135,7 +135,7 @@ Indique dans quel sens le seuil doit être dépassé pour activer la prise.
 
 Valeur utilisée pour la régulation
 
-![http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_prise_3.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_prise_3.png)
+![img/lcd_menu_param_cultibox_prise_3.png](img/lcd_menu_param_cultibox_prise_3.png)
 
 **Tol:**
 
@@ -166,7 +166,7 @@ Indique si le capteur n°3 est utilisé pour la régulation
 
 Indique si le capteur n°4 est utilisé pour la régulation
 
-![http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_prise_5.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_prise_5.png)
+![img/lcd_menu_param_cultibox_prise_5.png](img/lcd_menu_param_cultibox_prise_5.png)
 
 **Val Pri:**
 

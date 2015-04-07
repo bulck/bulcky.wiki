@@ -5,7 +5,7 @@ Cette section de l'aide décrit le fonctionnement du boitier Cultibox.
 L'interface graphique de la Cultibox est accessible directement sur la Cultibox.
 Les informations sont lisibles sur l'écran, et un clavier de cinq touches est incrusté dans la face avant.
 
-![http://cultibox.googlecode.com/svn/wiki/img/face_top.png](http://cultibox.googlecode.com/svn/wiki/img/face_top.png)
+![img/face_top.png](img/face_top.png)
 
 Vous pouvez vous déplacer en utilisant les touches du clavier.
 

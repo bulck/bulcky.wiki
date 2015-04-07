@@ -38,12 +38,12 @@ Dans le cas ou la prise agit de façon positive sur la valeur du capteur (chauff
 
 Le graphique ci-dessous montre le fonctionnement pour une consigne de 24°C et une tolérance de 1°C:
 
-![http://cultibox.googlecode.com/svn/wiki/img/regul_3.png](http://cultibox.googlecode.com/svn/wiki/img/regul_3.png)
+![img/regul_3.png](img/regul_3.png)
 
 On peut voir que la prise ne se met en route que lorsque la température descend en dessous de 23°C (consigne - tolérance = 24 - 1).
 La prise ne s'éteint pas lorsque la température est supérieure à la consigne. Il faut que la température dépasse: **la consigne + la tolérance** pour que la prise s'éteigne:
 
-![http://cultibox.googlecode.com/svn/wiki/img/regul_4.png](http://cultibox.googlecode.com/svn/wiki/img/regul_4.png)
+![img/regul_4.png](img/regul_4.png)
 
 ## Ventilateur ou déshumidificateur ##
 Dans le cas ou la prise agit de façon négative sur la valeur du capteur (ventilateur, déshumidificateur). Les règles de changement d'état des prises sont les suivantes:
@@ -53,12 +53,12 @@ Dans le cas ou la prise agit de façon négative sur la valeur du capteur (venti
 
 Le graphique ci-dessous montre le fonctionnement pour une consigne de 24°C et une tolérance de 1°C:
 
-![http://cultibox.googlecode.com/svn/wiki/img/regul_1.png](http://cultibox.googlecode.com/svn/wiki/img/regul_1.png)
+![img/regul_1.png](img/regul_1.png)
 
 On peut voir que la prise ne se met en route que lorsque la température est supérieure à 25°C (consigne + tolérance = 24 + 1).
 La prise ne s'éteint pas lorsque la température est inférieure à la consigne. Il faut que la température soit inférieure à: **la consigne - la tolérance** pour que la prise s'éteigne:
 
-![http://cultibox.googlecode.com/svn/wiki/img/regul_2.png](http://cultibox.googlecode.com/svn/wiki/img/regul_2.png)
+![img/regul_2.png](img/regul_2.png)
 
 ## Comment désactiver l'hystérésis ##
 Pour désactiver le fonctionnement en hystérésis, il vous suffit d'indiquer une valeur de tolérance de 0 pour la prise.

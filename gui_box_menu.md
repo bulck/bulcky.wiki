@@ -9,4 +9,4 @@ Le menu principal permet d'acceder rapidement aux différentes fonctions de la C
   * [Paramètres](gui_box_menu_param)
 
 # Description de l'interface graphique #
-![http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_menu.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_menu.png)
+![img/lcd_menu_menu.png](img/lcd_menu_menu.png)

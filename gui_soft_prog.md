@@ -9,7 +9,7 @@ Pour configurer le programme d'une prise:
   * Cliquer sur l'onglet Programme
   * Sélectionner dans le menu déroulant le numéro de la prise que vous souhaitez modifier
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_programm.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_programm.png)
+![img/gui_soft_menu_programm.png](img/gui_soft_menu_programm.png)
 
 La page des programmes vous permet de réaliser trois actions distinctes:
   * Visualiser le programmes des prises
@@ -22,17 +22,17 @@ Dans la première partie de la page des programmes, un graphique s'affiche conte
 
   * **Afficher ou cacher des programmes**: si vous voulez cacher ou faire apparaître les programmes des autres prises, il vous suffit de cliquer sur leur titre présent dans la légende à droite du graphique
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_program_hideshow.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_program_hideshow.png)
+![img/gui_soft_program_hideshow.png](img/gui_soft_program_hideshow.png)
 
   * **Zoom temporel**: il est possible de zoomer sur une partie du programme afin de n'afficher qu'une partie du temps écoulé et mieux se rendre compte des variations pendant cette période. Pour cela sélectionnez simplement la zone qui vous intéresse et le graphique fera le reste. Une fois qu'un zoom est réalisé, un bouton apparaît en bas du graphique nommé **Annuler le zoom temporel**. Il vous suffira de cliquer dessus afin de revenir au format d'origine du graphique
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_program_zoomx.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_program_zoomx.png)
+![img/gui_soft_program_zoomx.png](img/gui_soft_program_zoomx.png)
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_program_cancelx.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_program_cancelx.png)
+![img/gui_soft_program_cancelx.png](img/gui_soft_program_cancelx.png)
 
   * **Export du graphique dans un fichier/Mode impression**: en haut à droite du graphique se trouve un menu vous permettant diverses actions. Une fois que vous avez cliqué sur ce menu, il vous est possible d'exporter votre graphique dans de nombreux format (PDF, JPEG ...). Il est aussi possible d'afficher le mode impression du graphique. Votre graphique sera alors affiché sans le reste de la page.
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_program_print.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_program_print.png)
+![img/gui_soft_program_print.png](img/gui_soft_program_print.png)
 
 
 **Note:** l'export de vos graphes en image passe directement par les serveurs du logiciel Highchart pour réaliser le traitement de transformation. Si vous n'avez pas d'accès à internet, cet export ne fonctionnera donc pas.
@@ -47,7 +47,7 @@ Les deux états standards d'une prise sont: éteint ou allumé. Pour changer l'�
   * Sélectionnez l'état de la prise
   * Cliquer sur le bouton **Valider**
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programmation_2.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programmation_2.png)
+![img/gui_soft_programmation_2.png](img/gui_soft_programmation_2.png)
 
 
 Quelques remarques sur la programmation des actions:
@@ -55,7 +55,7 @@ Quelques remarques sur la programmation des actions:
   * Si vous sélectionnez une heure de fin qui est avant l'heure de début, le programme appliquera l'état choisi de la façon suivante: de heure de début à minuit et de minuit à heure de fin. Cette fonction est pratique pour allumer une lampe de 20h à 4h.
   * Vous pouvez utiliser l'assistant de choix d'heure. En cliquant sur l'icône de l'horloge à côté des heures de début et de fin, un assistant s'ouvrira vous permettant de choisir facilement les heures voulues (les heures doivent être au format HH:MM:SS):
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_program_timehelper.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_program_timehelper.png)
+![img/gui_soft_program_timehelper.png](img/gui_soft_program_timehelper.png)
 
   * La case à cocher nommée **Effacer l'ancien programme** vous permet d'appliquer votre nouveau programme comme si aucun programme n'était encore défini. L'ancien programme en cours est remplacé par le nouveau que vous venez de valider
 
@@ -75,11 +75,11 @@ Le champ **Répéter toutes les** sert à calculer la période de répétition d
 
 Par exemple, les paramètres suivants:
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programmation_3.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programmation_3.png)
+![img/gui_soft_programmation_3.png](img/gui_soft_programmation_3.png)
 
 Donne le programme suivant:
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programmation_4.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programmation_4.png)
+![img/gui_soft_programmation_4.png](img/gui_soft_programmation_4.png)
 
 
 Remarques:
@@ -92,7 +92,7 @@ La régulation permet de changer l'état d'une prise en fonction d'une condition
 Pour qu'une prise puisse être utilisée en régulation il faut qu'elle soit configurée. Pour ce faire:
   * Cliquez sur l'onglet **Prise** du menu principal  et sélectionnez le numéro de la prise à configurer dans la liste déroulante, ou alors, depuis la page des programmes, utilisez le bouton **Configurer la prise associée à ce programme** qui vous permet de passer directement à la configuration de la prise du programme sélectionné: (pour plus d'informations vous pouvez aussi vous reporter à la section [Configuration des prises](gui_soft_plugs)):
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_program_jump_plug.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_program_jump_plug.png)
+![img/gui_soft_program_jump_plug.png](img/gui_soft_program_jump_plug.png)
 
   * Définir le type de prise :
     * Ventilateur: lorsque la prise est allumée, la température baisse
@@ -104,7 +104,7 @@ Pour qu'une prise puisse être utilisée en régulation il faut qu'elle soit con
 
 Le type de la prise détermine le fonctionnement de la régulation. Par exemple, si vous choisissez **Chauffage**, la prise sera allumée lorsque la température sera inférieure à la consigne. Si vous choisissez **humidificateur**, la prise sera allumée lorsque l'humidité sera inférieure à la consigne.
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programmation_1.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programmation_1.png)
+![img/gui_soft_programmation_1.png](img/gui_soft_programmation_1.png)
 
 Pour plus d'informations, se reporter à la section [Régulation](gui_soft_prog_regul)
 
@@ -117,19 +117,19 @@ Il est tout à fait possible de combiner plusieurs actions dans la même journé
 
 Il faut donc programmer trois actions. La première action est la suivante (N'oubliez pas de cliquer sur **Valider** entre chaque action):
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programmation_6.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programmation_6.png)
+![img/gui_soft_programmation_6.png](img/gui_soft_programmation_6.png)
 
 La deuxième action:
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programmation_1.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programmation_1.png)
+![img/gui_soft_programmation_1.png](img/gui_soft_programmation_1.png)
 
 Et la dernière action:
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programmation_7.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programmation_7.png)
+![img/gui_soft_programmation_7.png](img/gui_soft_programmation_7.png)
 
 Ce qui donne le résultat suivant:
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programmation_8.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programmation_8.png)
+![img/gui_soft_programmation_8.png](img/gui_soft_programmation_8.png)
 
 ## Régulation secondaire ##
 La régulation secondaire a un fonctionnement plus particulier. Pour vous familiariser avec son fonctionnement, reportez vous à la section [Régulation secondaire](gui_soft_second_regul)
@@ -139,12 +139,12 @@ La régulation secondaire a un fonctionnement plus particulier. Pour vous famili
 
 La dernière section porte sur les fonctionnalités offertes quant à la gestion des vos programmes/prises. Dans l'onglet des programmes, en haut à gauche, vous aurez accès à l'icône suivant:
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_prog_advance.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_prog_advance.png)
+![img/gui_soft_prog_advance.png](img/gui_soft_prog_advance.png)
 
 
 En cliquant dessus, une fenêtre s'ouvrira, donnant accès aux fonctionnalités de gestion des programmes:
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_program_manage.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_program_manage.png)
+![img/gui_soft_program_manage.png](img/gui_soft_program_manage.png)
 
 Il est possible de:
   * [Ajouter une prise](gui_soft_prog#Ajouter_ou_supprimer_une_prise)

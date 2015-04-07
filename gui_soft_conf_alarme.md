@@ -13,10 +13,10 @@ Une fois l'alarme activée, il est nécessaire d'appuyer sur le bouton central d
 
 Lors du clique sur l'onglet "Alarme", la fenêtre suivante s'affiche:
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_conf_alarme.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_conf_alarme.png)
+![img/gui_soft_conf_alarme.png](img/gui_soft_conf_alarme.png)
 
 En activant le système d'alarme, la fenêtre change et affiche :
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_conf_alarme_active.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_conf_alarme_active.png)
+![img/gui_soft_conf_alarme_active.png](img/gui_soft_conf_alarme_active.png)
 
 Vous pouvez maintenant régler la température souhaitée pour le déclenchement de l'alarme.

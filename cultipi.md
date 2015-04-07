@@ -14,7 +14,7 @@ Ce module permet de connecter à la Cultibox et ses accessoires en WiFi ou RJ45.
   * Un adaptateur secteur
   * Un dongle WiFi
 
-http://cultibox.googlecode.com/svn/wiki/img/cultipi_pack_contents.JPG
+img/cultipi_pack_contents.JPG
 
 ## Spécifications ##
 
@@ -49,11 +49,11 @@ Une fois la migration terminée, ne vous connectez plus sur la version installé
 
   * Brancher sur le module WiFi la clé WiFi fournie
 
-http://cultibox.googlecode.com/svn/wiki/img/cultipi_plug_wifi.JPG
+img/cultipi_plug_wifi.JPG
 
   * Brancher l'alimentation du module WiFi (veuillez faire bien attention à ce que la Cultibox ne soit plus branchée à son alimentation).
 
-http://cultibox.googlecode.com/svn/wiki/img/cultipi_plug_power.JPG
+img/cultipi_plug_power.JPG
 
   * Au bout de 3 minutes (grand maximum, c'est plutôt de l'ordre de 50 secondes) la Cultibox doit démarrer et une LED orange doit clignoter sur le dessus du module WiFi
 
@@ -86,15 +86,15 @@ Ouvrir un navigateur web. Une fenêtre d'authentification s'ouvre. Si ce n'est p
   * Utilisateur : cultipi
   * Mot de passe : cultipi
 
-http://cultibox.googlecode.com/svn/wiki/img/cultipi_wifi_common_1.PNG
+img/cultipi_wifi_common_1.PNG
 
 Une fenêtre de configuration du réseau s'affiche. Cliquer sur le bouton "Réseaux disponible" :
 
-http://cultibox.googlecode.com/svn/wiki/img/cultipi_wifi_common_2.PNG
+img/cultipi_wifi_common_2.PNG
 
 Une fenêtre s'affiche, sélectionnez votre réseau WiFi. S'il n'apparaît pas cliquer sur "Re-scanner les réseaux" :
 
-http://cultibox.googlecode.com/svn/wiki/img/cultipi_wifi_common_3.PNG
+img/cultipi_wifi_common_3.PNG
 
 Entrer le mot de passe du réseau puis cliquer sur "Enregistrer la configuration"
 
@@ -110,23 +110,23 @@ Le module WiFi embarque tout le logiciel. Il va donc falloir transférer votre c
 
   * Exportez la configuration de votre ordinateur :
 
-http://cultibox.googlecode.com/svn/wiki/img/cultipi_wifi_configuration_1.PNG
+img/cultipi_wifi_configuration_1.PNG
 
   * Connectez vous sur le module WiFi : http://cultipi.local , puis importez la configuration :
 
-http://cultibox.googlecode.com/svn/wiki/img/cultipi_wifi_configuration_2.PNG
+img/cultipi_wifi_configuration_2.PNG
 
 Votre module est maintenant prêt à être utilisé.
 
   * Débrancher l'alimentation du module WiFi, puis brancher la Cultibox au module WiFi avec le câble fourni :
 
-http://cultibox.googlecode.com/svn/wiki/img/cultipi_plug_rj12.JPG
+img/cultipi_plug_rj12.JPG
 
-http://cultibox.googlecode.com/svn/wiki/img/cultipi_plug_rj12_cultibox.JPG
+img/cultipi_plug_rj12_cultibox.JPG
 
   * Rebrancher l'alimentation du module WiFi (faire bien attention a ce que la Cultibox n'ai pas d'alimentation branché, sinon vous risquez de détruire votre module WiFi).
 
-http://cultibox.googlecode.com/svn/wiki/img/cultipi_plug_power.JPG
+img/cultipi_plug_power.JPG
 
 # Utilisation #
 

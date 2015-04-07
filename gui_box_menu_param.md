@@ -9,4 +9,4 @@ Le menu paramètre permet l'accès aux menus suivants
   * [Paramètres du capteur](gui_box_menu_param_sensor)
 
 # Description de l'interface graphique #
-![http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param.png)
+![img/lcd_menu_param.png](img/lcd_menu_param.png)

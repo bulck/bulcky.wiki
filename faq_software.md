@@ -94,7 +94,7 @@ Vous pouvez vérifier qu'ils sont correctement installé en vous rendant dans le
   * Cliquer ensuite sur le bouton "Plus de détails" pour voir s'afficher les différents onglets disponibles et sélectionner l'onglet "Services"
   * Les services cultibox doivent être visibles avec le status "En cours d'exécution"
 
-![http://cultibox.googlecode.com/svn/wiki/img/services_windows8.png](http://cultibox.googlecode.com/svn/wiki/img/services_windows8.png)
+![img/services_windows8.png](img/services_windows8.png)
 
   * S'ils ne sont pas lancés, il est possible de faire un clic droit sur le/les services concernés et de cliquer sur le menu "Démarrer le service"
 
