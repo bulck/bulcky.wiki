@@ -1,8 +1,8 @@
-![http://cultibox.googlecode.com/svn/wiki/img/quick_guide_1.png](http://cultibox.googlecode.com/svn/wiki/img/quick_guide_1.png)
+![http://cultibox.googlecode.com/svn/wiki/img/quick_guide_1.png](img/quick_guide_1.png)
 
 ![http://cultibox.googlecode.com/svn/wiki/img/quick_guide_2.png](img/quick_guide_2.png)
 
-![http://cultibox.googlecode.com/svn/wiki/img/quick_guide_3.png](http://cultibox.googlecode.com/svn/wiki/img/quick_guide_3.png)
+![http://cultibox.googlecode.com/svn/wiki/img/quick_guide_3.png](img/quick_guide_3.png)
 
 ![http://cultibox.googlecode.com/svn/wiki/img/quick_guide_4.png](http://cultibox.googlecode.com/svn/wiki/img/quick_guide_4.png)
 
