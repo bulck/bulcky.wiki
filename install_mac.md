@@ -13,40 +13,40 @@ Pour télécharger la dernière version du logiciel:
 Double-cliquez sur le package que vous venez de télécharger.
 La fenêtre suivante s'ouvre. Cliquez sur **Continuer** :
 
-![http://cultibox.googlecode.com/svn/wiki/img/install_mac_1.png](http://cultibox.googlecode.com/svn/wiki/img/install_mac_1.png)
+![img/install_mac_1.png](img/install_mac_1.png)
 
 Lisez attentivement la licence du logiciel puis cliquez sur **Continuer**:
 
-![http://cultibox.googlecode.com/svn/wiki/img/install_mac_2.png](http://cultibox.googlecode.com/svn/wiki/img/install_mac_2.png)
+![img/install_mac_2.png](img/install_mac_2.png)
 
 Vous devez accepter la licence du logiciel pour continuer:
 
-![http://cultibox.googlecode.com/svn/wiki/img/install_mac_3.png](http://cultibox.googlecode.com/svn/wiki/img/install_mac_3.png)
+![img/install_mac_3.png](img/install_mac_3.png)
 
 Cliquez ensuite sur **Continuer** pour installer le logiciel pour tous les utilisateurs:
 
-![http://cultibox.googlecode.com/svn/wiki/img/install_mac_4.png](http://cultibox.googlecode.com/svn/wiki/img/install_mac_4.png)
+![img/install_mac_4.png](img/install_mac_4.png)
 
 Cliquez sur **Installer**. Pour que l'installation démarre:
 
-![http://cultibox.googlecode.com/svn/wiki/img/install_mac_5.png](http://cultibox.googlecode.com/svn/wiki/img/install_mac_5.png)
+![img/install_mac_5.png](img/install_mac_5.png)
 
 Une identification est demandée pour installer les services necéssaires au bon fonctionnement du logiciel, rentrez votre nom utilisateur et votre mot de passe:
 
-![http://cultibox.googlecode.com/svn/wiki/img/install_mac_6.png](http://cultibox.googlecode.com/svn/wiki/img/install_mac_6.png)
+![img/install_mac_6.png](img/install_mac_6.png)
 
 Le logiciel s'installe:
 
-![http://cultibox.googlecode.com/svn/wiki/img/install_mac_7.png](http://cultibox.googlecode.com/svn/wiki/img/install_mac_7.png)
+![img/install_mac_7.png](img/install_mac_7.png)
 
 Une fois l'installation terminée, la fenêtre suivante s'ouvre:
 
-![http://cultibox.googlecode.com/svn/wiki/img/install_mac_8.png](http://cultibox.googlecode.com/svn/wiki/img/install_mac_8.png)
+![img/install_mac_8.png](img/install_mac_8.png)
 
 # Lancement du logiciel #
 
   * Une icône du logiciel est disponible dans le dossier: **/Applications**.
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_mac1.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_mac1.png)
+![img/gui_soft_start_mac1.png](img/gui_soft_start_mac1.png)
 
   * Vous pouvez aussi entrer l'adresse suivante dans votre navigateur Internet:
 
@@ -54,7 +54,7 @@ Une fois l'installation terminée, la fenêtre suivante s'ouvre:
 http://localhost:6891/cultibox/
 ```
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_mac1.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_mac1.png)
+![img/gui_soft_start_mac1.png](img/gui_soft_start_mac1.png)
 
 # Mise à jour #
 

@@ -12,102 +12,102 @@ Pour télécharger la dernière version du logiciel:
 
 Double-cliquez sur le programme d'installation:
 
-![http://cultibox.googlecode.com/svn/wiki/img/update_windows_1.png](http://cultibox.googlecode.com/svn/wiki/img/update_windows_1.png)
+![img/update_windows_1.png](img/update_windows_1.png)
 
 Cliquez sur "Oui".
 
 Sélectionnez votre langue:
 
-![http://cultibox.googlecode.com/svn/wiki/img/update_windows_2.png](http://cultibox.googlecode.com/svn/wiki/img/update_windows_2.png)
+![img/update_windows_2.png](img/update_windows_2.png)
 
 Cliquez sur suivant:
 
-![http://cultibox.googlecode.com/svn/wiki/img/update_windows_5.png](http://cultibox.googlecode.com/svn/wiki/img/update_windows_5.png)
+![img/update_windows_5.png](img/update_windows_5.png)
 
 Il vous faut accepter les termes du contrat pour continuer:
 
-![http://cultibox.googlecode.com/svn/wiki/img/update_windows_6.png](http://cultibox.googlecode.com/svn/wiki/img/update_windows_6.png)
+![img/update_windows_6.png](img/update_windows_6.png)
 
 Vous pouvez aussi créer une icône du logiciel Cultibox sur votre bureau pour faciliter son lancement:
 
-![http://cultibox.googlecode.com/svn/wiki/img/createiconwin.png](http://cultibox.googlecode.com/svn/wiki/img/createiconwin.png)
+![img/createiconwin.png](img/createiconwin.png)
 
 Cliquez sur "Installer" pour procéder à l'installation:
 
-![http://cultibox.googlecode.com/svn/wiki/img/update_windows_7.png](http://cultibox.googlecode.com/svn/wiki/img/update_windows_7.png)
+![img/update_windows_7.png](img/update_windows_7.png)
 
 Le logiciel s'installe:
 
-![http://cultibox.googlecode.com/svn/wiki/img/update_windows_8.png](http://cultibox.googlecode.com/svn/wiki/img/update_windows_8.png)
+![img/update_windows_8.png](img/update_windows_8.png)
 
 Cliquez sur terminer:
 
-![http://cultibox.googlecode.com/svn/wiki/img/update_windows_10.png](http://cultibox.googlecode.com/svn/wiki/img/update_windows_10.png)
+![img/update_windows_10.png](img/update_windows_10.png)
 
 Si vous désirez lancer le logiciel, cliquez sur **oui**:
 
-![http://cultibox.googlecode.com/svn/wiki/img/update_windows_11.png](http://cultibox.googlecode.com/svn/wiki/img/update_windows_11.png)
+![img/update_windows_11.png](img/update_windows_11.png)
 
 
 # Mise à jour #
 
 Double-cliquez sur le programme d'installation:
 
-![http://cultibox.googlecode.com/svn/wiki/img/update_windows_1.png](http://cultibox.googlecode.com/svn/wiki/img/update_windows_1.png)
+![img/update_windows_1.png](img/update_windows_1.png)
 
 Cliquez sur **Oui**.
 
 Sélectionner votre langue:
 
-![http://cultibox.googlecode.com/svn/wiki/img/update_windows_2.png](http://cultibox.googlecode.com/svn/wiki/img/update_windows_2.png)
+![img/update_windows_2.png](img/update_windows_2.png)
 
 Pour continuer l'installation, cliquez sur **oui**:
 
-![http://cultibox.googlecode.com/svn/wiki/img/update_windows_3.png](http://cultibox.googlecode.com/svn/wiki/img/update_windows_3.png)
+![img/update_windows_3.png](img/update_windows_3.png)
 
 Cliquez sur suivant:
 
-![http://cultibox.googlecode.com/svn/wiki/img/update_windows_5.png](http://cultibox.googlecode.com/svn/wiki/img/update_windows_5.png)
+![img/update_windows_5.png](img/update_windows_5.png)
 
 Il vous faut accepter les termes du contrat pour continuer:
 
-![http://cultibox.googlecode.com/svn/wiki/img/update_windows_6.png](http://cultibox.googlecode.com/svn/wiki/img/update_windows_6.png)
+![img/update_windows_6.png](img/update_windows_6.png)
 
 Cliquez sur **Installer** pour procéder à l'installation:
 
-![http://cultibox.googlecode.com/svn/wiki/img/update_windows_7.png](http://cultibox.googlecode.com/svn/wiki/img/update_windows_7.png)
+![img/update_windows_7.png](img/update_windows_7.png)
 
 Le logiciel s'installe:
 
-![http://cultibox.googlecode.com/svn/wiki/img/update_windows_8.png](http://cultibox.googlecode.com/svn/wiki/img/update_windows_8.png)
+![img/update_windows_8.png](img/update_windows_8.png)
 
 Autorisez l'accès à Apache à votre réseau:
 
-![http://cultibox.googlecode.com/svn/wiki/img/update_windows_12.png](http://cultibox.googlecode.com/svn/wiki/img/update_windows_12.png)
+![img/update_windows_12.png](img/update_windows_12.png)
 
 Cliquez sur **Terminer**:
 
-![http://cultibox.googlecode.com/svn/wiki/img/update_windows_10.png](http://cultibox.googlecode.com/svn/wiki/img/update_windows_10.png)
+![img/update_windows_10.png](img/update_windows_10.png)
 
 Si vous désirez lancer le logiciel, cliquez sur **oui**:
 
-![http://cultibox.googlecode.com/svn/wiki/img/update_windows_11.png](http://cultibox.googlecode.com/svn/wiki/img/update_windows_11.png)
+![img/update_windows_11.png](img/update_windows_11.png)
 
 # Lancement du logiciel #
 
 Une fois installé, vous pouvez lancer le logiciel de trois façons différentes:
   * en cliquant sur **Démarrer** puis **Programmes** puis **Cultibox** et enfin sur l'icône **Cultibox**,
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_win2.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_win2.png)
+![img/gui_soft_start_win2.png](img/gui_soft_start_win2.png)
 
   * en cliquant sur l'icône **Cultibox** présente sur le bureau si vous avez accepté d'en créer une lors de l'installation,
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_win1.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_win1.png)
+![img/gui_soft_start_win1.png](img/gui_soft_start_win1.png)
 
   * en ouvrant un navigateur Web (Firefox, Chrome, Safari, Internet Explorer...) et en rentrant l'adresse suivante:
 ```
 http://localhost:6891/cultibox/
 ```
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_win3.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_win3.png)
+![img/gui_soft_start_win3.png](img/gui_soft_start_win3.png)
 
 
 # Désinstallation #

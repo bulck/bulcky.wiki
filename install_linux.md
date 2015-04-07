@@ -89,12 +89,12 @@ Pour installer votre logiciel en utilisant le gestionnaire de paquets de votre d
   * Double-cliquez sur le paquet (fichier .deb) que vous venez de télécharger, l'interface se lancera automatiquement
   * Cliquez sur le bouton "Installer":
 
-![http://cultibox.googlecode.com/svn/wiki/img/install_linux1.png](http://cultibox.googlecode.com/svn/wiki/img/install_linux1.png)
+![img/install_linux1.png](img/install_linux1.png)
 
 
   * Le gestionnaire vous demandera alors de vous authentifier:
 
-![http://cultibox.googlecode.com/svn/wiki/img/install_linux2.png](http://cultibox.googlecode.com/svn/wiki/img/install_linux2.png)
+![img/install_linux2.png](img/install_linux2.png)
 
 
   * Laissez l'installation se poursuivre et le logiciel Cultibox sera alors disponible
@@ -104,10 +104,10 @@ Pour installer votre logiciel en utilisant le gestionnaire de paquets de votre d
 Pour accéder au logiciel cultibox, vous avez deux possibilités:
 
   * Ouvrir un navigateur Web (Firefox, Chrome, IE) et visiter la page suivante: http://localhost:6891/cultibox/
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_linux2.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_linux2.png)
+![img/gui_soft_start_linux2.png](img/gui_soft_start_linux2.png)
 
   * Ouvrir le logiciel grâce au raccourci dans les applications Linux Ubuntu. Pour cela ouvrez le gestionnaire des programmes (le "Dash") et tapez simplement Cultibox dans la recherche pour le voir apparaitre. Il vous suffira de cliquer dessus pour lancer l'interface:
-![http://cultibox.googlecode.com/svn/wiki/img/install_linux3.png](http://cultibox.googlecode.com/svn/wiki/img/install_linux3.png)
+![img/install_linux3.png](img/install_linux3.png)
 
 # Mise à jour #
 

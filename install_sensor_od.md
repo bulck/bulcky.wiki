@@ -15,7 +15,7 @@ De légère variation de valeur sont normales.
 
 # Contenu du pack #
 
-![http://cultibox.googlecode.com/svn/wiki/img/od_kit.png](http://cultibox.googlecode.com/svn/wiki/img/od_kit.png)
+![img/od_kit.png](img/od_kit.png)
 
 Le kit oxygène dissous contient les éléments suivants :
   * Une sonde d'oxygène dissous
@@ -41,7 +41,7 @@ La calibration nécessite de se rendre dans les menus de la Cultibox :
   1. Sélectionnez enfin le bon numéro de capteur
 Le menu suivant doit s'afficher
 
-![http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_capteur_do.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_capteur_do.png)
+![img/lcd_menu_param_capteur_do.png](img/lcd_menu_param_capteur_do.png)
 
 
   1. Trempez votre sonde dans de l'eau.

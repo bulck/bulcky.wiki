@@ -16,11 +16,11 @@ Il faut tout d'abord brancher la carte SD dans l'ordinateur et exécuter le prog
 ## Définition du nombre de prise ##
 Cliquer sur l'onglet "Configuration":
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_conf.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_conf.png)
+![img/gui_soft_menu_conf.png](img/gui_soft_menu_conf.png)
 
 Puis sur "Cultibox".
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_conf_cultibox.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_conf_cultibox.png)
+![img/gui_soft_conf_cultibox.png](img/gui_soft_conf_cultibox.png)
 
 Dans le champ "Nombre de prises de votre système:" sélectionner le nouveau nombre total de prise.
 
@@ -29,11 +29,11 @@ Cliquer sur "Enregistrer la configuration"
 ## Configuration de la nouvelle prise ##
 Cliquer sur l'onglet "Prises".
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_plugs.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_plugs.png)
+![img/gui_soft_menu_plugs.png](img/gui_soft_menu_plugs.png)
 
 Sélectionner le numéro correspondant à la nouvelle prise.
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_plugs_main.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_plugs_main.png)
+![img/gui_soft_plugs_main.png](img/gui_soft_plugs_main.png)
 
 Remplir les différents champs:
   * État de la prise : Vous pouvez désactiver la prise. Dans ce cas elle n'apparaitra plus dans les programmes ni dans les graphes de puissance.
@@ -52,7 +52,7 @@ Cliquer sur "Enregistrer la configuration".
 ## Création du programme de la nouvelle prise ##
 Cliquer sur l'onglet "Programme".
 
-![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_programm.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_programm.png)
+![img/gui_soft_menu_programm.png](img/gui_soft_menu_programm.png)
 
 Indiquer le programme pour votre nouvelle prise.
 

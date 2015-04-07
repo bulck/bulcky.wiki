@@ -20,7 +20,7 @@ Attention : ne jamais laisser la sonde sécher.
 
 # Contenu du pack #
 
-![http://cultibox.googlecode.com/svn/wiki/img/ph_kit.png](http://cultibox.googlecode.com/svn/wiki/img/ph_kit.png)
+![img/ph_kit.png](img/ph_kit.png)
 
 Le kit ph contient les éléments suivants :
   * Une sonde de pH
@@ -49,7 +49,7 @@ La calibration nécessite de se rendre dans les menus de la Cultibox :
   1. Sélectionnez enfin le bon numéro de capteur
 Le menu suivant doit s'afficher
 
-![http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_capteur_ph.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_capteur_ph.png)
+![img/lcd_menu_param_capteur_ph.png](img/lcd_menu_param_capteur_ph.png)
 
 Attention, la calibration doit absolument être réalisé dans cet ordre :
 

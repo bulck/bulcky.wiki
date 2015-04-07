@@ -16,7 +16,7 @@ Vous pouvez compléter votre pack avec une sonde ORP. C'est l’accessoire idéa
 
 # Contenu du pack #
 
-![http://cultibox.googlecode.com/svn/wiki/img/orp_kit.png](http://cultibox.googlecode.com/svn/wiki/img/orp_kit.png)
+![img/orp_kit.png](img/orp_kit.png)
 
 Le kit ORP contient les éléments suivants :
   * Une sonde de potentiel d'oxydoréduction
@@ -43,7 +43,7 @@ La calibration nécessite de se rendre dans les menus de la Cultibox :
   1. Sélectionnez enfin le bon numéro de capteur
 Le menu suivant doit s'afficher
 
-![http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_capteur_orp.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_capteur_orp.png)
+![img/lcd_menu_param_capteur_orp.png](img/lcd_menu_param_capteur_orp.png)
 
 Attention, la calibration doit absolument être réalisé dans cet ordre :
 

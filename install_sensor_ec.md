@@ -37,7 +37,7 @@ La calibration nécessite de se rendre dans les menus de la Cultibox :
   1. Sélectionnez enfin le bon numéro de capteur
 Le menu suivant doit s'afficher
 
-![http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_capteur_ec.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_capteur_ec.png)
+![img/lcd_menu_param_capteur_ec.png](img/lcd_menu_param_capteur_ec.png)
 
 Attention, la calibration doit absolument être réalisé dans cet ordre :
 
