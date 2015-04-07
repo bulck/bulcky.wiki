@@ -13,7 +13,7 @@ Cette documentation est en constante amélioration. Si vous avez des questions p
 # Sommaire de la documentation #
 
   * [Guide rapide](quick_guide)
-  * [Introduction](Introduction)
+  * [Introduction](Home)
     * [Règles de sécurité](general_caution)
     * [Contenu du paquet](contents)
     * [Service après vente](sav)
