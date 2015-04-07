@@ -83,14 +83,14 @@ Donne le programme suivant:
 
 
 Remarques:
-  * Le nombre de changement d'état des prises est limité à 1000 pour une journée. Il est donc possible que toutes les actions créées par la programmation cyclique ne soit pas prise en compte. Dans ce cas, une petite fenêtre s'ouvre et vous en informe. Il est possible de supprimer cette limite, pour plus d'informations se reporter à la partie:  [Supprimer la limite de 1000 changements](gui_soft_prog#Supprimer_la_limite_de_1000_changements.md)
-  * La durée entre deux répétitions d'un programme cyclique est limitée à 5 minutes mais peut être désactivée pour plus d'informations se reporter à la partie: [Supprimer la limite de 5 minutes](gui_soft_prog#Supprimer_la_limite_de_5_minutes.md)
+  * Le nombre de changement d'état des prises est limité à 1000 pour une journée. Il est donc possible que toutes les actions créées par la programmation cyclique ne soit pas prise en compte. Dans ce cas, une petite fenêtre s'ouvre et vous en informe. Il est possible de supprimer cette limite, pour plus d'informations se reporter à la partie:  [Supprimer la limite de 1000 changements](gui_soft_prog#Supprimer_la_limite_de_1000_changements)
+  * La durée entre deux répétitions d'un programme cyclique est limitée à 5 minutes mais peut être désactivée pour plus d'informations se reporter à la partie: [Supprimer la limite de 5 minutes](gui_soft_prog#Supprimer_la_limite_de_5_minutes)
 
 ## Régulation ##
 La régulation permet de changer l'état d'une prise en fonction d'une condition climatique.
 
 Pour qu'une prise puisse être utilisée en régulation il faut qu'elle soit configurée. Pour ce faire:
-  * Cliquez sur l'onglet **Prise** du menu principal  et sélectionnez le numéro de la prise à configurer dans la liste déroulante, ou alors, depuis la page des programmes, utilisez le bouton **Configurer la prise associée à ce programme** qui vous permet de passer directement à la configuration de la prise du programme sélectionné: (pour plus d'informations vous pouvez aussi vous reporter à la section [Configuration des prises](gui_soft_plugs.md)):
+  * Cliquez sur l'onglet **Prise** du menu principal  et sélectionnez le numéro de la prise à configurer dans la liste déroulante, ou alors, depuis la page des programmes, utilisez le bouton **Configurer la prise associée à ce programme** qui vous permet de passer directement à la configuration de la prise du programme sélectionné: (pour plus d'informations vous pouvez aussi vous reporter à la section [Configuration des prises](gui_soft_plugs)):
 
 ![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_program_jump_plug.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_program_jump_plug.png)
 
@@ -106,7 +106,7 @@ Le type de la prise détermine le fonctionnement de la régulation. Par exemple,
 
 ![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programmation_1.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programmation_1.png)
 
-Pour plus d'informations, se reporter à la section [Régulation](gui_soft_prog_regul.md)
+Pour plus d'informations, se reporter à la section [Régulation](gui_soft_prog_regul)
 
 ## Combinaison ##
 Il est tout à fait possible de combiner plusieurs actions dans la même journée. Par exemple:
@@ -132,7 +132,7 @@ Ce qui donne le résultat suivant:
 ![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programmation_8.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programmation_8.png)
 
 ## Régulation secondaire ##
-La régulation secondaire a un fonctionnement plus particulier. Pour vous familiariser avec son fonctionnement, reportez vous à la section [Régulation secondaire](gui_soft_second_regul.md)
+La régulation secondaire a un fonctionnement plus particulier. Pour vous familiariser avec son fonctionnement, reportez vous à la section [Régulation secondaire](gui_soft_second_regul)
 
 
 # Gestion des programmes #
@@ -147,18 +147,18 @@ En cliquant dessus, une fenêtre s'ouvrira, donnant accès aux fonctionnalités 
 ![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_program_manage.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_program_manage.png)
 
 Il est possible de:
-  * [Ajouter une prise](gui_soft_prog#Ajouter_ou_supprimer_une_prise.md)
-  * [Supprimer une prise](gui_soft_prog#Ajouter_ou_supprimer_une_prise.md)
-  * [Effacer un ou tous les programmes des prises](gui_soft_prog#Effacer_un_ou_tous_les_programmes.md)
-  * [Exporter un programme ou un jeu de programme](gui_soft_prog#Exporter_un_programme.md)
-  * [Importer un programme ou un jeu de programme](gui_soft_prog#Importer_un_programme.md)
+  * [Ajouter une prise](gui_soft_prog#Ajouter_ou_supprimer_une_prise)
+  * [Supprimer une prise](gui_soft_prog#Ajouter_ou_supprimer_une_prise)
+  * [Effacer un ou tous les programmes des prises](gui_soft_prog#Effacer_un_ou_tous_les_programmes)
+  * [Exporter un programme ou un jeu de programme](gui_soft_prog#Exporter_un_programme)
+  * [Importer un programme ou un jeu de programme](gui_soft_prog#Importer_un_programme)
   * [gui\_soft\_prog#Gérer\_les\_programmes\_journaliers Gérer les programmes journaliers]
-  * [Supprimer la limite de 1000 changements](gui_soft_prog#Supprimer_la_limite_de_1000_changements.md)
-  * [Supprimer la limite de 5 minutes](gui_soft_prog#Supprimer_la_limite_de_5_minutes.md)
+  * [Supprimer la limite de 1000 changements](gui_soft_prog#Supprimer_la_limite_de_1000_changements)
+  * [Supprimer la limite de 5 minutes](gui_soft_prog#Supprimer_la_limite_de_5_minutes)
 
 ## Ajouter ou supprimer une prise ##
 
-Le nombre de prises de base est définie à trois, cependant la Cultibox peut gérer jusqu'à 10 prises. Pour ajouter ou supprimer une prise dans le logiciel, vous avez deux possibilités: soit vous rendre dans l'onglet **Configuration** du menu et configurer le nombre de prises ([Configuration](gui_soft_conf.md)) ou alors cliquez sur les boutons **Ajouter une prise** ou **Supprimer une prise** pour réaliser cette opération directement. Il est à noter que vous ne pouvez pas descendre en dessous de 3 prises ni avoir plus de 10 prises.
+Le nombre de prises de base est définie à trois, cependant la Cultibox peut gérer jusqu'à 10 prises. Pour ajouter ou supprimer une prise dans le logiciel, vous avez deux possibilités: soit vous rendre dans l'onglet **Configuration** du menu et configurer le nombre de prises ([Configuration](gui_soft_conf)) ou alors cliquez sur les boutons **Ajouter une prise** ou **Supprimer une prise** pour réaliser cette opération directement. Il est à noter que vous ne pouvez pas descendre en dessous de 3 prises ni avoir plus de 10 prises.
 
 ## Effacer un ou tous les programmes ##
 
@@ -166,11 +166,11 @@ Pour remettre à zéro un programme, vous pouvez utiliser le bouton **Ré-initia
 
 ## Exporter un programme ou un jeu de programme ##
 
-Vous pouvez exporter un programme dans un [Fichier Programme](gui_soft_prog#Fichier_Programme.md) en cliquant sur le bouton **Exporter**. Ce fichier décrit les changements d'état de la prise courante. Pour plus d'information sur le format du fichier exporter voir le paragraphe [Fichier Programme](gui_soft_prog#Fichier_Programme.md).
+Vous pouvez exporter un programme dans un [Fichier Programme](gui_soft_prog#Fichier_Programme) en cliquant sur le bouton **Exporter**. Ce fichier décrit les changements d'état de la prise courante. Pour plus d'information sur le format du fichier exporter voir le paragraphe [Fichier Programme](gui_soft_prog#Fichier_Programme).
 
 ## Importer un programme ou un jeu de programme ##
 
-Vous pouvez importer un [Fichier Programme](gui_soft_prog#Fichier_Programme.md) pour configurer une prise en sélectionnant le bouton **Importer**. Vous pouvez aussi configurer de cette façon plusieurs prises avec le même programme ou échanger des programmes avec d'autres utilisateur Cultibox.
+Vous pouvez importer un [Fichier Programme](gui_soft_prog#Fichier_Programme) pour configurer une prise en sélectionnant le bouton **Importer**. Vous pouvez aussi configurer de cette façon plusieurs prises avec le même programme ou échanger des programmes avec d'autres utilisateur Cultibox.
 
 ## Fichier Programme ##
 

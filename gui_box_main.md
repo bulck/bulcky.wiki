@@ -15,7 +15,7 @@ On retrouve sur cet écran:
   * Au centre: la température actuelle en alternance avec l'humidité actuelle
 
 Deux actions sont possibles à partir de cet écran:
-  * Cliquer sur le bouton central: Affichage du [Menu principal](gui_box_menu.md)
+  * Cliquer sur le bouton central: Affichage du [Menu principal](gui_box_menu)
   * Cliquer sur les boutons de droite / gauche / haut / bas : défilement des informations
 
 ## Défilement des informations ##

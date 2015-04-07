@@ -5,7 +5,7 @@ Quelques étapes suffisent pour se servir pleinement de la Cultibox.
 # Installation du logiciel #
 ## Windows ##
 
-Pour une aide plus détaillée, consultez la page suivante : [Windows Installation / Désinstallation du logiciel](install_windows.md)
+Pour une aide plus détaillée, consultez la page suivante : [Windows Installation / Désinstallation du logiciel](install_windows)
 
   * Connectez la carte SD fournie dans l'ordinateur. Si votre ordinateur n'est pas pourvu de lecteur de carte SD, vous pouvez utiliser l'adaptateur fourni.
   * Lancez le programme d'installation (nommé **cultibox-windows\_X.X.X.exe** où les X représentent le numéro de version du logiciel).
@@ -26,7 +26,7 @@ http://localhost:6891/cultibox/
 
 ## Linux ##
 
-Pour une aide plus détaillée, consultez la page suivante : [Linux Installation / Désinstallation du logiciel](install_linux.md)
+Pour une aide plus détaillée, consultez la page suivante : [Linux Installation / Désinstallation du logiciel](install_linux)
 
   * Connectez la carte SD fournie dans l'ordinateur. Si votre ordinateur n'est pas pourvu de lecteur de carte SD, vous pouvez utiliser l'adaptateur fourni.
   * Vous pouvez installer le logiciel de deux manières différentes:
@@ -49,7 +49,7 @@ http://localhost:6891/cultibox/
 
 ## Mac ##
 
-Pour une aide plus détaillée, consultez la page suivante : [Mac Installation / Désinstallation du logiciel](install_mac.md)
+Pour une aide plus détaillée, consultez la page suivante : [Mac Installation / Désinstallation du logiciel](install_mac)
 
   * Connectez la carte SD fournie dans l'ordinateur. Si votre ordinateur n'est pas pourvu de lecteur de carte SD, vous pouvez utiliser l'adaptateur fourni.
   * Lancez le programme d'installation (nommé **cultibox-macosx\_X.X.X.exe** où les X représentent le numéro de version du logiciel).
@@ -66,7 +66,7 @@ http://localhost:6891/cultibox/
 
 # Configuration #
 
-Pour une aide plus détaillée, consultez la page suivante : [Assistant de programmation](gui_soft_wizard.md)
+Pour une aide plus détaillée, consultez la page suivante : [Assistant de programmation](gui_soft_wizard)
 
   * Insérez la carte SD dans l'ordinateur puis lancez le logiciel.
   * Sur la page d'accueil, un lien apparaît vous guidant vers l'assistant qui vous permettra de configurer facilement le fonctionnement de vos prises.
@@ -132,7 +132,7 @@ Connectez l'autre partie sur la Cultibox:
 
 ## Installation des prises ##
 
-Pour une aide plus détaillée, consultez la page suivante : [Ajout d'une nouvelle prise 1000W ou 3500W](install_Plug.md)
+Pour une aide plus détaillée, consultez la page suivante : [Ajout d'une nouvelle prise 1000W ou 3500W](install_Plug)
 
   * Connectez la prise 1 (3500W) entre votre lampe et la prise secteur.
   * Installez les deux autres prise en fonction des choix que vous avez réalisé dans l'étape de configuration.

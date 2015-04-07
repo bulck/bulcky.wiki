@@ -75,7 +75,7 @@ Attention : ne pas brancher la Cultibox au module WiFi tant que la configuration
   * Le module WiFi est maintenant sur votre réseau
 
 Détails des manipulations en fonction de votre système d'exploitation :
-  * Windows XP : [lien](cultipi_adhoc_win_xp.md)
+  * Windows XP : [lien](cultipi_adhoc_win_xp)
   * Windows 7 : (TODO : A créer)
   * Linux : (TODO : A créer)
   * Mac : (TODO : A créer)
@@ -137,7 +137,7 @@ Le nom d'utilisateur est cultipi et le mot de passe par défaut est cultipi.
 
 # Autoriser l'accès à votre Module WiFi depuis le web #
 
-Vous pouvez autoriser l'accès au logiciel depuis le web . Pour cela suivre la procédure suivante : [lien](cultipi_ouverture_port.md)
+Vous pouvez autoriser l'accès au logiciel depuis le web . Pour cela suivre la procédure suivante : [lien](cultipi_ouverture_port)
 
 ## Réinitialiser la configuration réseau ##
 

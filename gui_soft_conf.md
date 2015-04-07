@@ -22,7 +22,7 @@ La section **Interface** permet de modifier les différents paramètres du site 
 
 Dans cette section vous pouvez:
   * Définir si vous désirez nous envoyer des informations pour aider au développement, les informations envoyées se basent sur l'utilisation de l'interface Web: la version et le nom de votre navigateur, les versions du logiciel et du firmware de votre Cultibox... ceci afin de définir quelles technologies nous devons privilégier lors de notre développement et de facilement déboguer les erreurs découvertes
-  * Activer ou non l'utilisation des options avancées de régulations. En activant cette option vous rendez accessibles de nouvelles configurations pour les prises et leur régulation comme par exemple la régulation d'une prise sur plusieurs capteurs à partir d'une moyenne, d'un minimum ou d'un maximum. Pour plus d'information se reporter à la section [Régulation secondaire](gui_soft_second_regul.md)
+  * Activer ou non l'utilisation des options avancées de régulations. En activant cette option vous rendez accessibles de nouvelles configurations pour les prises et leur régulation comme par exemple la régulation d'une prise sur plusieurs capteurs à partir d'une moyenne, d'un minimum ou d'un maximum. Pour plus d'information se reporter à la section [Régulation secondaire](gui_soft_second_regul)
   * Afficher les modules de calcul du coût de votre installation. Si vous décidez d'afficher le module de calcul du coût de votre installation, un nouvel onglet sera disponible dans le menu nommé "Coût" et vous permettant de calculer de manière théorique ou réelle le coût de revient de votre installation.
 
 ## Configuration de la Cultibox ##
@@ -38,7 +38,7 @@ Dans cette section vous pouvez:
   * Définir l'heure de remise à zéro du min/max de tous les capteurs affichés sur l'écran de la Cultibox
   * Changer le décalage interne de la Cultibox. Ce paramètre permet d'ajouter ou de soustraire un certain nombre de seconde tous les jours à 2 heure du matin. Par exemple, si vous indiquez -5, à 2 heure du matin la Cultibox changera son horloge pour qu'il soit 1h59m45s. Pour une aide détaillée, consulter le chapitre suivant.
 
-Pour configurer les prises (le type, la régulation, etc...), reportez vous à la section [Configuration des prises](gui_soft_plugs.md)
+Pour configurer les prises (le type, la régulation, etc...), reportez vous à la section [Configuration des prises](gui_soft_plugs)
 
 ### Comment ajuster le décalage de l'horloge interne ? ###
 
@@ -68,7 +68,7 @@ En cliquant sur **Alarme**, l'onglet change:
 
 ![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_conf_alarme.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_conf_alarme.png)
 
-L'alarme de la Cultibox peut être configurée dans cette section. Pour plus de détail, reportez vous à la section [Configuration de l'alarme](gui_soft_conf_alarme.md)
+L'alarme de la Cultibox peut être configurée dans cette section. Pour plus de détail, reportez vous à la section [Configuration de l'alarme](gui_soft_conf_alarme)
 
 
 ## Configuration de la carte SD ##

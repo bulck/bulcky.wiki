@@ -1,10 +1,10 @@
 # Sommaire #
-  * [FAQ](faq.md)
-  * [Utilisation avancée](advance.md)
-  * [Base de donnee](base_de_donnee.md)
-  * [Futures évolutions](evolution.md)
-  * [Cahier des charges](pts.md)
-  * [Déclaration CE](declaration_ce.md)
+  * [FAQ](faq)
+  * [Utilisation avancée](advance)
+  * [Base de donnee](base_de_donnee)
+  * [Futures évolutions](evolution)
+  * [Cahier des charges](pts)
+  * [Déclaration CE](declaration_ce)
 
 # Introduction #
 

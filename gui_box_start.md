@@ -4,7 +4,7 @@ Lors du démarrage, la Cultibox réalise une série d'opérations qui peuvent pr
 # Mise à jour de l'heure #
 Si c'est le premier branchement de la Cultibox, n'oubliez pas de retirer le film plastique qui protège la pile.
 La Cultibox détecte que l'heure n'est pas à jour et propose à l'utilisateur d'entrer la date et l'heure.
-Une fois la date et l'heure correctement configurées, cette page n'est plus accessible au démarrage. Vous pouvez toujours modifier ces informations. Voir la page d'aide [Horloge](gui_box_menu_param_culti_hour.md).
+Une fois la date et l'heure correctement configurées, cette page n'est plus accessible au démarrage. Vous pouvez toujours modifier ces informations. Voir la page d'aide [Horloge](gui_box_menu_param_culti_hour).
 
 # Phase de démarrage #
 La Cultibox réalise plusieurs opérations au démarrage:

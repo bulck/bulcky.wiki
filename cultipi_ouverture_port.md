@@ -9,7 +9,7 @@ Cette configuration ne doit pas être réalisée si vous souhaitez accéder à v
 
 En fonction de l'opérateur, la procédure change. Mais on peut résumer cette procédure :
 
-  * Vous avez besoin de l'adresse IP de votre module WiFi. Vous pouvez retrouver son adresse en utilisant l'aide suivante : [Adresse IP](cultipi_adresse_ip.md)
+  * Vous avez besoin de l'adresse IP de votre module WiFi. Vous pouvez retrouver son adresse en utilisant l'aide suivante : [Adresse IP](cultipi_adresse_ip)
   * Se connecter à l'interface administrateur de votre box internet
   * Rajouter un routage de port avec la configuration suivante :
     * Adresse IP cible (Appelé aussi "Adresse IP locale", "Adresse IP du serveur", "Destination") : l'adresse IP de votre module WiFi

@@ -13,7 +13,7 @@ Une fenêtre avec le mois en cours s'affiche à l'écran:
 
 ![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cal_main.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cal_main.png)
 
-On retrouve sur cette fenêtre l'ensemble des annotations que vous avez crées et les annotations définies par l'utilisation avancée de fichiers xml (pour plus d’informations voir [Utilisation avancée](advance.md))
+On retrouve sur cette fenêtre l'ensemble des annotations que vous avez crées et les annotations définies par l'utilisation avancée de fichiers xml (pour plus d’informations voir [Utilisation avancée](advance))
 
 # Ajouter une annotation #
 
@@ -80,9 +80,9 @@ Une fois cela fait, le programme apparaît dans le calendrier:
 
 ![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cal_view_engrais.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cal_view_engrais.png)
 
-Certains programmes d'engrais ont été développé par des utilisateurs qui ont donné leur travail à la communauté en nous les faisant parvenir. Si vous souhaitez plus d'informations concernant la construction d'un programme d’engrais et la gestion des fichiers XML, reportez-vous à la section [Utilisation avancée](advance.md).
+Certains programmes d'engrais ont été développé par des utilisateurs qui ont donné leur travail à la communauté en nous les faisant parvenir. Si vous souhaitez plus d'informations concernant la construction d'un programme d’engrais et la gestion des fichiers XML, reportez-vous à la section [Utilisation avancée](advance).
 
-Pour chaque programme d'engrais, nous avons indiqué dans la documentation le programme exacte appliqué. Pour retrouver ces informations rendez vous sur la page [Calendrier d'engrais](gui_soft_cal_engrais.md).
+Pour chaque programme d'engrais, nous avons indiqué dans la documentation le programme exacte appliqué. Pour retrouver ces informations rendez vous sur la page [Calendrier d'engrais](gui_soft_cal_engrais).
 
 # Activer/Désactiver l'affichage des fichiers XML externes #
 

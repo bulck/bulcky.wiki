@@ -17,7 +17,7 @@ Pour effectuer une régulation de niveau d'eau, il vous faut :
 
 ![http://cultibox.googlecode.com/svn/wiki/img/capteur_niveau_eau_pack.png](http://cultibox.googlecode.com/svn/wiki/img/capteur_niveau_eau_pack.png)
 
-Il faut aussi avoir suivit la procédure de mise en place du capteur : [procédure](install_sensor_water_level.md)
+Il faut aussi avoir suivit la procédure de mise en place du capteur : [procédure](install_sensor_water_level)
 
 # Configuration du logiciel #
 

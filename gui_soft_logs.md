@@ -20,7 +20,7 @@ A l'ouverture de la page, deux actions se produisent :
 L'affichage d'un jour permet de visualiser l'évolution des courbes de façon précise, avec au minimum une minute entre deux points affichées :
   * Les données climatiques d'un capteur spécifique ou de tous les capteurs
   * Le programme d'une prise
-  * La puissance consommée des prises sélectionnées (il est à noter qu'il vous faudra configurer la puissance correspondante à l'équipement branché pour que cette courbe soit significative. Se référer à la partie [Configuration des prises](gui_soft_plugs.md) pour plus d'informations)
+  * La puissance consommée des prises sélectionnées (il est à noter qu'il vous faudra configurer la puissance correspondante à l'équipement branché pour que cette courbe soit significative. Se référer à la partie [Configuration des prises](gui_soft_plugs) pour plus d'informations)
 
 ![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_logs_timeselection_day.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_logs_timeselection_day.png)
 

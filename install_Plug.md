@@ -41,11 +41,11 @@ Remplir les différents champs:
   * Type de prise : C'est ici qu'on indique au programme si la prise est une prise 1000W ou une prise 3500W. **Il faut absolument remplir correctement ce champ, sinon la prise ne sera pas correctement pilotée par la Cultibox.**
   * Type d'élément branché sur la prise : En indiquant le type d'élément branché sur la prise, vous indiquez quelle variable d'environnement (température ou humidité) sera impactée par la mise en route de cette prise. Si l'élément branché n'est pas une lampe ou n'impacte ni la température et l'humidité, veuillez choisir le type "Inconnu".
   * Puissance consommée : En indiquant la puissance consommée vous permettez au logiciel de calculer correctement le coût de votre installation.
-  * Tolérance de la prise : Indiquer la tolérance acceptée pour la régulation de cette prise. Pour plus d'informations voir [Régulation](gui_soft_prog_regul.md)
+  * Tolérance de la prise : Indiquer la tolérance acceptée pour la régulation de cette prise. Pour plus d'informations voir [Régulation](gui_soft_prog_regul)
   * Capteur utilisé pour la régulation : La régulation est effectuée en fonction des valeurs données par un capteur. Choisissez dans ce champ le capteur.
   * Régulation secondaire de la prise : Ce champ ne doit être activé que dans des cas très particuliers. Pour la majorité des utilisateurs, il n'est pas nécéssaire d'activer ce champ. Pour plus d'informations voir [gui\_soft\_prog\_regul#Régulation\_secondaire Régulation].
 
-Pour une aide plus détaillée, consulter la page suivante : [Configuration](gui_soft_conf.md)
+Pour une aide plus détaillée, consulter la page suivante : [Configuration](gui_soft_conf)
 
 Cliquer sur "Enregistrer la configuration".
 
