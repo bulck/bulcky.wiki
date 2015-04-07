@@ -3,7 +3,7 @@
 
 # Introduction #
 
-![http://cultibox.googlecode.com/svn/trunk/04_website/images/capteur.png](http://cultibox.googlecode.com/svn/trunk/04_website/images/capteur.png)
+![img/capteur.png](img/capteur.png)
 
 La Cultibox est capable d'avoir jusqu'à quatre capteurs de température et d'humidité branchés.
 
