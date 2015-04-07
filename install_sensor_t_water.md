@@ -1,0 +1,28 @@
+# Sommaire #
+
+
+# Introduction #
+Cette page donne les instructions pour ajouter un capteur de température immergeable.
+
+# Spécifications #
+
+| **Spécification** | **Valeur** |
+|:-------------------|:-----------|
+| Précision de la température | +/- 0,5 °C |
+| Température maximale d'utilisation | 60°C |
+| Température minimale d'utilisation | 0°C |
+
+# Contenu du pack #
+
+Le pack comprend :
+  * Un capteur de température immergeable.
+  * Un câble permettant de connecter le capteur à la Cultibox
+  * Une notice
+
+# Mise en place #
+
+  * Débranchez votre Cultibox
+  * Connectez le câble RJ12 entre le capteur et la Cultibox. En fonction du numéro du capteur, branchez le câble sur le port correspondant.
+  * Branchez votre Cultibox
+
+La mise en place est terminée.

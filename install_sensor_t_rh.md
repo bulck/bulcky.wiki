@@ -1,0 +1,95 @@
+# Sommaire #
+
+
+# Introduction #
+
+![http://cultibox.googlecode.com/svn/trunk/04_website/images/capteur.png](http://cultibox.googlecode.com/svn/trunk/04_website/images/capteur.png)
+
+La Cultibox est capable d'avoir jusqu'à quatre capteurs de température et d'humidité branchés.
+
+Le capteur permet de mesurer en temps réel la température et l'humidité.
+
+# Spécifications #
+
+| **Spécification** | **Valeur** |
+|:-------------------|:-----------|
+| Précision de la température | +/- 1.2 °C |
+| Précision de l'humidité | 5%RH |
+| Température maximale d'utilisation | 60°C |
+| Température minimale d'utilisation | 0°C |
+| Humidité maximale d'utilisation | 95%RH |
+| Humidité minimale d'utilisation | 5%RH |
+
+# Mise en place #
+
+  * Débrancher votre Cultibox
+  * Connecter le câble RJ12 entre le capteur et la Cultibox. En fonction du numéro du capteur, brancher le câble sur le port correspondant.
+
+![http://cultibox.googlecode.com/svn/wiki/img/assemblage_RJ12_2.png](http://cultibox.googlecode.com/svn/wiki/img/assemblage_RJ12_2.png)
+
+  * Brancher votre Cultibox
+
+La mise en place est terminée.
+
+# Conditions idéales #
+
+Pour obtenir la meilleur précision possible avec le capteur, il est nécessaire qu'un léger flux d'air passe au niveau du capteur. Sinon, une dérive de la température (donc de l'humidité) peut être observée.
+
+Attention à ne jamais pulvériser de l'eau sur le capteur. Les valeurs remontées pourraient être biaisées pendant plusieurs jours.
+
+# Notions autour de l'humidité #
+
+## Introduction ##
+
+L'atmosphère contient normalement de la vapeur d'eau et un mélange de gaz. Un air complétement sec est la combinaison d'environ 78,09% d'azote (N2), 20,95% d'oxygène (O2), 0,93% d'argon (Ar), 0,034% de CO2 ainsi que des traces d'autres éléments.
+La quantité de vapeur d'eau présente dans l'air dépend de la disponibilité d'eau liquide (ou de glace), de la température et de la pression. Cette quantité de vapeur peut varier de presque 0 à un point appelé "Point de rosée".
+La vapeur d'eau entre dans l'air par évaporation à cause de la pression de vapeur présente dans l'eau ou dans la glace.
+
+## Comment l'humidité est elle quantifiée ##
+
+L'humidité représente la quantité de vapeur d'eau présente dans l'air. Elle peut être quantifié de différentes façons.
+
+### Humidité absolue ###
+
+L'humidité absolue utilisé dans le contexte des applications météorologique, parfois appelé "humidité volumétrique", est définie par la masse de vapeur d'eau dissous dans un volume d'air à une température et une pression définie.
+Les unités typique sont le g/m3 ou le kg/m3.
+
+### Rapport de mélange ###
+
+L'humidité absolue utilisée dans le contexte de la thermodynamique, est définie comme le ratio entre la masse de vapeur d'eau et la masse de l'air sec.
+L'unité typique est kg/kg.
+
+### Humidité spécifique ###
+
+L'humidité spécifique est définie comme le rapport de la masse d'eau dans l'air sur la masse d'air humide.
+Ce taux d'humidité reste constant même avec un changement de température ou de pression.
+La mesure de l'humidité spécifique est difficile et doit en général être effectuée par un laboratoire.
+
+### Humidité relative ###
+
+C'est l'humidité mesurée par notre capteur. C'est une mesure du rapport entre le contenu en vapeur d'eau de l'air et sa capacité maximale à en contenir dans ces conditions. Cette valeur change si on fait varier la température ou la pression de l'air.
+Elle est aussi souvent appelée "degré hygrométrique".
+
+## Point de rosée ##
+
+Le point de rosée : Il correspond à la quantité maximal de vapeur d'eau qui peut être présente dans l'air. Lorsque cette température est atteinte la vapeur d'eau présente dans l'air condense.
+
+
+## Relation entre l'humidité relative et la température ##
+
+Le taux d'humidité indiqué par le capteur est une humidité relative.
+
+Cette valeur va de 0% à 100%.
+
+En fonction de cette valeur l'air est considéré comme :
+  * Sec si la valeur est inférieur à 35%
+  * Moyennement humide si la valeur est comprise entre 35% et 60%
+  * Humide si la valeur est supérieure à 60%
+
+Cette valeur est calculée grâce à deux paramètres : la température ambiante et la quantité d'eau présente dans l'air. En fonction de ces deux paramètres et en utilisant le diagramme ci dessous, on obtient le taux d'humidité relative :
+
+![http://cultibox.googlecode.com/svn/wiki/img/PsychrometricChart-SeaLevel-SI.png](http://cultibox.googlecode.com/svn/wiki/img/PsychrometricChart-SeaLevel-SI.png)
+
+Quelques remarques concernant le taux d'humidité :
+  * Si la température d'un environnement augmente brutalement (par exemple à l'allumage d'une lampe HPS), le taux d'humidité va baisser rapidement. Par exemple : la température de l'espace de culture est de 20°C et le taux d'humidité est de 30%. En lisant le graphique, on se rend compte qu'il y a 0,004 grammes d'eau par grammes d'air. La température augmente rapidement à 30°C. La quantité d'eau présente dans l'air est toujours la même. En observant le graphique on peut voir que l'humidité relative sera maintenant d'environ 18%.
+  * Concernant l'écart entre deux capteurs (exemple de deux capteurs présents dans le même espace de culture mais situés à des endroits différents donnant des valeurs différentes). La quantité d'eau présente dans l'air de l'espace de culture est la même pour les deux capteurs, mais le taux d'humidité annoncé sera très différent. Par exemple, considérons un espace dont l'air contient 0,01 grammes d'eau par gramme d'air. Si un capteur donne une température de 20°C alors le taux d'humidité sera de 70%. Si un deuxième capteur donne une température de 25°C alors l'humidité relative sera de 50%.

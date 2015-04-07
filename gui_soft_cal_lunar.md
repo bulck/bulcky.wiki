@@ -1,0 +1,101 @@
+# Sommaire #
+
+
+# Introduction #
+
+Cette page vous donne quelques explications sur les différentes phases du calendrier lunaire. Vous pouvez retrouver le calendrier lunaire dans l'onglet calendrier du logiciel.
+
+# Les périodes de la lune #
+On distingue cinq révolutions différentes de la lune:
+  * Révolution sidérale : donne du point du vue de la terre, les phases où la lune est [montante / descendante](https://code.google.com/p/cultibox/wiki/gui_soft_cal_lunar?#Montante_/_Descendante).
+  * Révolution anomalistique : nous intéresse pour les passages au [périgée et à l'apogée](https://code.google.com/p/cultibox/wiki/gui_soft_cal_lunar?#Périgée_/_Apogée).
+  * Révolution draconitique : nous permet de connaître les [nœuds lunaires](https://code.google.com/p/cultibox/wiki/gui_soft_cal_lunar?#Nœud_lunaire).
+  * Révolution synodique : cette révolution donne les [mois lunaire](http://fr.wikipedia.org/wiki/Mois_lunaire). Elle permet du point de vue de la terre de déterminer les phases [croissante, décroissante, pleine lune et nouvelle lune](https://code.google.com/p/cultibox/wiki/gui_soft_cal_lunar?#Croissant_/_Décroissante).
+  * Révolution tropique : [durée qui sépare deux passages de la lune au point vernal (position du soleil dans le ciel au moment de l'équinoxe de printemps)](http://pgj.pagesperso-orange.fr/planetes/phaslune.htm) .
+
+# Montante/Descendante #
+Ce cycle est inscrit dans la révolution sidérale qui dure :  27 jours, 7 heures, 43 minutes et 11,5 secondes (27,321661).
+
+Voir aussi les articles suivants:
+  * [Rustica : Pourquoi dit-on que la lune est ascendante ou descendante ?](http://www.rustica.fr/articles-jardin/jardiner-avec-lune/pourquoi-dit-on-que-lune-est-ascendante-ou-descendante,7421.html)
+
+## Que faire en lune montante? ##
+
+En résumé:
+  * Semez vos graines
+  * Récoltez les fleurs
+
+Selon [Rustica](http://www.rustica.fr/articles-jardin/jardiner-avec-lune/lune-croissante-lune-montante-deux-cycles-differents-pour-jardiner,3851.html) :
+> En lune montante, semez, récoltez les feuilles, les fleurs et les fruits, prélevez et greffez.
+
+Voir aussi les liens suivants:
+  * [Rustica : Que faire au jardin en lune montante](http://www.rustica.fr/articles-jardin/jardiner-avec-lune/que-faire-jardin-lune-montante,5452.html)
+
+## Que faire en lune descendante? ##
+
+En résumé:
+  * Repiquez vos plantes
+  * Bouturez vos plantes
+  * Taillez vos plantes
+  * Enrichissez le sol
+
+Selon [Rustica](http://www.rustica.fr/articles-jardin/jardiner-avec-lune/semer-eclaircir-et-repiquer-avec-lune,7394.html) :
+> On repique en lune descendante, lorsque les plantules ont deux vraies feuilles.
+
+Selon [Rustica](http://www.rustica.fr/articles-jardin/jardiner-avec-lune/lune-croissante-lune-montante-deux-cycles-differents-pour-jardiner,3851.html) :
+> En lune descendante, bouturez, enrichissez le sol, éclaircissez les semis, plantez, repiquez, récoltez les légumes-racines, taillez, pincez, divisez et marcottez.
+
+Selon [Rustica](http://www.rustica.fr/articles-jardin/jardiner-avec-lune/quand-travailler-et-enrichir-terre-avec-lune,7438.html) :
+> Enrichissez la terre avec du compost ou des engrais naturels tout au long de l’année, toujours en lune descendante.
+
+Selon [Rustica](http://www.rustica.fr/articles-jardin/jardiner-avec-lune/jardiner-avec-lune-et-produits-phytosanitaires,7391.html) :
+> Pour lutter contre les parasites et les maladies, il faut traiter dans la mesure du possible avec des produits naturels, faits maison ou non, en lune descendante.
+
+Voir aussi les liens suivants:
+  * [Rustica : Que faire au jardin en lune descendante](http://www.rustica.fr/articles-jardin/jardiner-avec-lune/que-faire-jardin-lune-descendante,5458.html)
+
+# Croissant/Décroissante #
+Ce cycle est la révolution lunaire synodique qui dure : 29 jours 12 heures 44 minutes et 2,9 secondes (29.53058867 jours).
+
+Lorsque la lune est entièrement visible, on parle de pleine lune. Lorsque la lune n'est plus visible, on parle de nouvelle lune.
+
+Le calcul des dates est disponible avec le site suivant: http://www.uppp.free.fr/Ciel9.htm
+
+## Que faire en lune Croissante? ##
+
+En résumé:
+  * Taillez vos plantes
+
+Selon [Rustica](http://www.rustica.fr/articles-jardin/jardiner-avec-lune/lune-croissante-lune-montante-deux-cycles-differents-pour-jardiner,3851.html) :
+> Arracher pour conserver, tailler, cueillir et récolter en lune croissante (autrement appelée “lune jeune”).
+
+Selon [Rustica](http://www.rustica.fr/articles-jardin/jardiner-avec-lune/lune-croissante-et-decroissante,616.html) :
+> En lune croissante, les végétaux sont plus résistants aux maladies. Effectuez toutes les opérations qui les affaiblissent – comme la taille ou l’arrachage – pendant cette période. Les fleurs cueillies pour confectionner des bouquets tiennent plus longtemps en vase, les légumes et les fruits récoltés se conservent mieux et sur une durée plus longue.
+
+## Que faire en lune décroissante? ##
+
+Selon [Rustica](http://www.rustica.fr/articles-jardin/jardiner-avec-lune/lune-croissante-et-decroissante,616.html) :
+> En lune décroissante, les plantes ont une vitalité moindre, mais leur parfum, leurs couleurs et leur saveur sont exacerbés. C’est le moment idéal pour cueillir les légumes ou les fruits à consommer ou à transformer immédiatement, car leur durée de conservation est faible.
+
+
+# Périgée / Apogée #
+Le périgée est la position où la lune est la plus proche de la terre. L'apogée est la position où la lune est la plus lointaine de la terre. Ce cycle est le même que pour la lune Montante/Descendante, c'est la révolution anomalistique. La révolution complète dure : 27 jours, 13 heures, 18 minutes et 33 secondes (27,554550 jours).
+
+Calcul :http://www.uppp.free.fr/Ciel9.htm
+
+En résumé: **Ne jardinez pas** durant l'apogée et le périgée de la lune.
+
+Selon [Rustica](http://www.rustica.fr/articles-jardin/jardiner-avec-lune/lune-apogee-et-perigee,617.html) :
+> Lors de ces deux passages extrêmes, la lune envoie des influences négatives aux plantes. Quand elle est au périgée, elle exerce une attraction beaucoup plus forte, qui provoque l’étiolement des jeunes semis. Les plantes sont fragilisées et demeurent moins robustes. Au moment où la lune passe à l’apogée, son attraction est amoindrie. Les jeunes semis poussent moins bien et ils restent chétifs. Ils donnent par la suite des plantes qui présentent une plus grande sensibilité aux parasites ainsi qu’aux maladies.
+> Ne jardinez pas !
+> Compte tenu des influences plutôt néfastes de la lune sur les végétaux pendant les périodes de l’année correspondant à son passage à l’apogée et au périgée, il est fortement conseillé de s’abstenir de jardiner ces jours-là.
+
+# Nœud lunaire #
+Ce cycle est inscrit dans la révolution draconitique qui dure :27 jours, 5 heures, 5 minutes et 35,8 secondes (27,212221 jours).
+
+En résumé:
+  * Ne jardinez pas durant les +/- 4 heures autour du noeud lunaire.
+
+Voir aussi les liens suivants:
+  * [Ekopedia : Nœud lunaire](http://fr.ekopedia.org/Calendrier_(lunaire)#Principe_2_:_LUNE_montante_ou_descendante)
+  * [Wikipedia : Nœud lunaire](http://fr.wikipedia.org/wiki/N%C5%93ud_lunaire)

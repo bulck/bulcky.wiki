@@ -1,0 +1,120 @@
+# Sommaire #
+
+
+Cette page décrit les différents éléments qui composent la Cultibox.
+
+# Description #
+Les différents éléments sont:
+  * Un boitier Cultibox
+  * Une prise 3500W
+  * Deux prises 1000W
+  * Un capteur
+  * Une carte SD
+  * Un daptateur Secteur
+  * Un câble USB
+  * Un câble RJ12
+  * Une notice
+
+# Le boitier Cultibox #
+
+Le boitier Cultibox est le coeur du système.
+
+## Face avant ##
+
+![http://cultibox.googlecode.com/svn/wiki/img/cbx_top.png](http://cultibox.googlecode.com/svn/wiki/img/cbx_top.png)
+
+On retrouve sur la face avant:
+  * Un écran LCD
+  * Cinq boutons qui permettent de se déplacer dans les menus
+
+## Coté gauche ##
+
+![http://cultibox.googlecode.com/svn/wiki/img/cbx_left.png](http://cultibox.googlecode.com/svn/wiki/img/cbx_left.png)
+
+Sur le coté gauche, on trouve quatre ouvertures. De gauche à droite:
+  * Espace pour loger la carte SD
+  * Ouverture USB permettant de connecter le câble USB
+  * Fiche antenne. C'est à cet endroit que l'antenne doit être branchée
+  * Ouverture pile. A la première mise en route, il faut ôter le film plastique qui dépasse de cette ouverture. Cela à pour effet de connecter la pile. Ainsi la Cultibox continue à connaitre l'heure en permanence même s'il y a une coupure de courant.
+
+## Coté droit ##
+
+![http://cultibox.googlecode.com/svn/wiki/img/cbx_right.png](http://cultibox.googlecode.com/svn/wiki/img/cbx_right.png)
+
+Sur le coté droit de la Cultibox, quatre ports RJ12 sont accessibles. Ils permettent de connecter différents éléments dont notamment le capteur.
+
+# Antenne #
+
+L'antenne doit être assemblée sur la Cultibox pour que celle-ci puisse piloter les prises.
+
+![http://cultibox.googlecode.com/svn/wiki/img/Antenne.png](http://cultibox.googlecode.com/svn/wiki/img/Antenne.png)
+
+# Prise 3500W #
+
+Une Prise 3500W est fournit dans le package. Cette prise est particulièrement adaptée pour piloter des lampes HPS ou MH jusqu'à 600W.
+
+La puissance maximum de l’élément que vous pouvez brancher sur la Cultibox dépend de la nature de cet élément. Pour connaitre la puissance maximum de l'élément en fonction du type de prise, veuillez vous référer au tableau ci-dessous:
+| **Élément** | **Puissance maximum avec une prise 3500W** |
+|:--------------|:-------------------------------------------|
+| Lampe HPS | 600W |
+| Lampe MH | 600W |
+| Chauffage | 3500W |
+| Pompe | 600W |
+| Élément purement résistif | 3500W |
+| Élément inductif ou capacitif | 3500W |
+
+![http://cultibox.googlecode.com/svn/wiki/img/3500W.png](http://cultibox.googlecode.com/svn/wiki/img/3500W.png)
+
+# Prises 1000W #
+
+Deux prises 1000W sont fournis dans le package.
+
+La puissance maximum de l’élément que vous pouvez brancher sur la Cultibox dépend de la nature de cet élément. Pour connaitre la puissance maximum de l'élément en fonction du type de prise, veuillez vous référer au tableau ci-dessous:
+| **Élément** | **Puissance maximum avec une prise 1000W** |
+|:--------------|:-------------------------------------------|
+| Lampe HPS | 150W |
+| Lampe MH | 150W |
+| Chauffage | 1000W |
+| Pompe | 150W |
+| Élément purement résistif | 1000W |
+| Élément inductif ou capacitif | 1000W |
+
+
+![http://cultibox.googlecode.com/svn/wiki/img/prise2.png](http://cultibox.googlecode.com/svn/wiki/img/prise2.png)
+
+
+![http://cultibox.googlecode.com/svn/wiki/img/prise3.png](http://cultibox.googlecode.com/svn/wiki/img/prise3.png)
+
+
+# Capteur #
+
+Le capteur est conçu pour mesurer la température et l’humidité.
+
+![http://cultibox.googlecode.com/svn/wiki/img/capteur.png](http://cultibox.googlecode.com/svn/wiki/img/capteur.png)
+
+# Carte SD #
+La carte SD à une capacité de 2Go et est formatée en FAT16.
+Elle contient un ensemble de fichiers et de dossiers permettant à la Cultibox de fonctionner.
+Sans la carte SD, la Cultibox ne peut pas fonctionner.
+
+![http://cultibox.googlecode.com/svn/wiki/img/SD.png](http://cultibox.googlecode.com/svn/wiki/img/SD.png)
+
+# Adaptateur Secteur #
+L'adaptateur secteur permet d'alimenter la Cultibox.
+
+![http://cultibox.googlecode.com/svn/wiki/img/chargeur_usb.png](http://cultibox.googlecode.com/svn/wiki/img/chargeur_usb.png)
+
+# Câble USB #
+Le câble USB permet d'alimenter la Cultibox. Il fait la liaison entre l'adaptateur secteur et la Cultibox.
+
+![http://cultibox.googlecode.com/svn/wiki/img/usb_cable.png](http://cultibox.googlecode.com/svn/wiki/img/usb_cable.png)
+
+# Câble RJ12 #
+Le câble RJ12 permet de connecter le capteur à la Cultibox.
+
+![http://cultibox.googlecode.com/svn/wiki/img/RJ12.png](http://cultibox.googlecode.com/svn/wiki/img/RJ12.png)
+
+# Notice #
+La notice contient l'aide nécessaire à la mise en place de la Cultibox. Vous pouvez retrouver la dernière version à jour à l'adresse suivante:
+
+https://code.google.com/p/cultibox/wiki/Introduction

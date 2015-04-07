@@ -1,0 +1,1199 @@
+# Sommaire #
+
+
+# Introduction #
+
+Le logiciel Cultibox vous permet de planifier les engrais que vous souhaitez appliquer.
+
+La douxième semaine est systématiquement une semaine de rinçage.
+
+Ci-dessous vous trouverez tout les schémas de culture utilisés :
+
+<a href='Hidden comment: 
+Disponible en annexe de la documentation.
+-annexe-
+\chapter{Tableau des engrais}  \label{nutrients_tab}
+\begin{landscape}
+'></a>
+
+
+# GHE #
+
+Source : [Schéma de culture](http://fr.eurohydro.com/)
+
+## Biosevia - Terre ##
+
+| **Semaine** | **Bio Bloom** | **BioRoot Plus** | **BioSevia Bloom** | **BioSevia Grow** | **Bioprotect** | **Diamond Nectar** |
+|:------------|:--------------|:-----------------|:-------------------|:------------------|:---------------|:-------------------|
+| 1 |  | 2 ml/10l| 2,5 ml/10L| 2,5 ml/10L|  | 2 ml/l|
+| 2 |  | 2 ml/10l| 2,5 ml/10L| 2,5 ml/10L| 5 ml/l| 2 ml/l|
+| 3 |  | 2 ml/10l|  | 15 ml/10L|  | 2 ml/l|
+| 4 |  |  | 10 ml/10L| 10 ml/10L| 5 ml/l| 2 ml/l|
+| 5 | 0,2 ml/l|  | 10 ml/10L| 10 ml/10L|  |  |
+| 6 | 0,2 ml/l|  | 20 ml/10L|  | 5 ml/l|  |
+| 7 | 0,2 ml/l|  | 20 ml/10L|  |  |  |
+| 8 |  |  | 20 ml/10L|  |  |  |
+| 9 |  |  | 20 ml/10L|  |  |  |
+| 10 |  |  | 20 ml/10L|  |  |  |
+| 11 |  |  | 20 ml/10L|  |  |  |
+
+## Biosevia - Hydro ##
+
+| **Semaine** | **Bio Bloom** | **BioRoot Plus** | **BioSevia Bloom** | **BioSevia Grow** | **Bioprotect** | **Diamond Nectar** |
+|:------------|:--------------|:-----------------|:-------------------|:------------------|:---------------|:-------------------|
+| 1 |  | 2 ml/10l| 3 ml/10L| 3 ml/10L| 5 ml/l| 2 ml/l|
+| 2 |  | 2 ml/10l| 3 ml/10L| 3 ml/10L|  | 2 ml/l|
+| 3 |  | 2 ml/10l|  | 15 ml/10L|  | 2 ml/l|
+| 4 |  |  |  | 20 ml/10L| 5 ml/l| 2 ml/l|
+| 5 | 0,2 ml/l|  | 20 ml/10L|  |  |  |
+| 6 | 0,2 ml/l|  | 20 ml/10L|  | 5 ml/l|  |
+| 7 | 0,2 ml/l|  | 20 ml/10L|  |  |  |
+| 8 |  |  | 20 ml/10L|  |  |  |
+| 9 |  |  | 20 ml/10L|  |  |  |
+| 10 |  |  | 20 ml/10L|  |  |  |
+| 11 |  |  | 20 ml/10L|  |  |  |
+
+## Flora Duo - Hydro ##
+
+| **Semaine** | **Bio Bloom** | **BioSevia Bloom** | **Bioprotect** | **Diamond Nectar** | **FloraDuo Bloom** | **FloraDuo Grow** | **Mineral Magic** | **Ripen** |
+|:------------|:--------------|:-------------------|:---------------|:-------------------|:-------------------|:------------------|:------------------|:----------|
+| 1 |  | 20 ml/10L|  | 2 ml/l| 0,5 ml/l| 0,5 ml/l|  |  |
+| 2 |  | 20 ml/10L| 5 ml/l| 2 ml/l| 0,5 ml/l| 0,5 ml/l|  |  |
+| 3 |  | 20 ml/10L|  | 2 ml/l| 0,5 ml/l| 1,5 ml/l| 0,4 g/l|  |
+| 4 |  |  | 5 ml/l| 2 ml/l| 1 ml/l| 3 ml/l| 0,4 g/l|  |
+| 5 | 0,2 ml/l|  |  | 2 ml/l| 1 ml/l| 3 ml/l| 0,4 g/l|  |
+| 6 | 0,2 ml/l|  | 5 ml/l|  | 3 ml/l| 1 ml/l| 0,4 g/l|  |
+| 7 | 0,2 ml/l|  |  |  | 3 ml/l| 1 ml/l| 0,4 g/l|  |
+| 8 | 0,2 ml/l|  |  |  | 4 ml/l| 1 ml/l| 0,4 g/l|  |
+| 9 |  |  |  |  | 4 ml/l| 1 ml/l| 0,4 g/l|  |
+| 10 |  |  |  |  | 4 ml/l| 1 ml/l| 0,4 g/l|  |
+| 11 |  |  |  |  | 4 ml/l| 1 ml/l| 0,4 g/l|  |
+| 12 |  |  |  |  |  |  | 0,4 g/l| 6 ml/l|
+
+## Flora Duo - Coco ##
+
+| **Semaine** | **Bio Bloom** | **BioSevia Bloom** | **Bioprotect** | **Diamond Nectar** | **FloraDuo Bloom** | **FloraDuo Grow** | **Mineral Magic** | **Ripen** |
+|:------------|:--------------|:-------------------|:---------------|:-------------------|:-------------------|:------------------|:------------------|:----------|
+| 1 |  | 20 ml/10L|  | 2 ml/l| 0,5 ml/l| 0,5 ml/l|  |  |
+| 2 |  | 20 ml/10L| 5 ml/l| 2 ml/l| 0,5 ml/l| 0,5 ml/l|  |  |
+| 3 |  | 20 ml/10L|  | 2 ml/l| 0,5 ml/l| 1,5 ml/l| 0,4 g/l|  |
+| 4 |  |  | 5 ml/l| 2 ml/l| 1 ml/l| 3 ml/l| 0,4 g/l|  |
+| 5 | 0,2 ml/l|  |  | 2 ml/l| 1 ml/l| 3 ml/l| 0,4 g/l|  |
+| 6 | 0,2 ml/l|  | 5 ml/l|  | 3 ml/l| 1 ml/l| 0,4 g/l|  |
+| 7 | 0,2 ml/l|  |  |  | 3 ml/l| 1 ml/l| 0,4 g/l|  |
+| 8 | 0,2 ml/l|  |  |  | 4 ml/l| 1 ml/l| 0,4 g/l|  |
+| 9 |  |  |  |  | 4 ml/l| 1 ml/l| 0,4 g/l|  |
+| 10 |  |  |  |  | 4 ml/l| 1 ml/l| 0,4 g/l|  |
+| 11 |  |  |  |  | 4 ml/l| 1 ml/l| 0,4 g/l|  |
+| 12 |  |  |  |  |  |  | 0,4 g/l| 6 ml/l|
+
+## Flora Duo - Terre ##
+
+| **Semaine** | **Bio Bloom** | **BioSevia Bloom** | **Bioprotect** | **Diamond Nectar** | **FloraDuo Bloom** | **FloraDuo Grow** | **Mineral Magic** | **Ripen** |
+|:------------|:--------------|:-------------------|:---------------|:-------------------|:-------------------|:------------------|:------------------|:----------|
+| 1 |  | 20 ml/10L|  | 2 ml/l| 0,25 ml/l| 0,25 ml/l|  |  |
+| 2 |  | 20 ml/10L| 5 ml/l| 2 ml/l| 0,25 ml/l| 0,25 ml/l|  |  |
+| 3 |  | 20 ml/10L|  | 2 ml/l| 0,25 ml/l| 0,75 ml/l| 0,4 g/l|  |
+| 4 |  |  | 5 ml/l| 2 ml/l| 0,5 ml/l| 1,5 ml/l| 0,4 g/l|  |
+| 5 | 0,2 ml/l|  |  | 2 ml/l| 0,5 ml/l| 1,5 ml/l| 0,4 g/l|  |
+| 6 | 0,2 ml/l|  | 5 ml/l|  | 1,5 ml/l| 0,5 ml/l| 0,4 g/l|  |
+| 7 | 0,2 ml/l|  |  |  | 1,5 ml/l| 0,5 ml/l| 0,4 g/l|  |
+| 8 | 0,2 ml/l|  |  |  | 2 ml/l| 0,5 ml/l| 0,4 g/l|  |
+| 9 |  |  |  |  | 2 ml/l| 0,5 ml/l| 0,4 g/l|  |
+| 10 |  |  |  |  | 2 ml/l| 0,5 ml/l| 0,4 g/l|  |
+| 11 |  |  |  |  | 2 ml/l| 0,5 ml/l| 0,4 g/l|  |
+| 12 |  |  |  |  |  |  | 0,4 g/l| 6 ml/l|
+
+## Flora Nova - Coco ##
+
+| **Semaine** | **Bio Bloom** | **BioSevia Bloom** | **Bioprotect** | **Diamond Nectar** | **FloraNova Bloom** | **FloraNova Grow** | **Mineral Magic** | **Ripen** |
+|:------------|:--------------|:-------------------|:---------------|:-------------------|:--------------------|:-------------------|:------------------|:----------|
+| 1 |  | 20 ml/10L|  | 1,5 ml/l|  | 0,6 ml/l|  |  |
+| 2 |  | 20 ml/10L| 5 ml/l| 1,5 ml/l|  | 0,6 ml/l|  |  |
+| 3 |  | 20 ml/10L|  | 1,5 ml/l|  | 1,2 ml/l| 0,4 g/l|  |
+| 4 |  |  | 5 ml/l| 1,5 ml/l|  | 1,4 ml/l| 0,4 g/l|  |
+| 5 | 0,2 ml/l|  |  | 1,5 ml/l| 0,6 ml/l| 0,8 ml/l| 0,4 g/l|  |
+| 6 | 0,2 ml/l|  | 5 ml/l|  | 1,4 ml/l|  | 0,4 g/l|  |
+| 7 | 0,2 ml/l|  |  |  | 1,4 ml/l|  | 0,4 g/l|  |
+| 8 | 0,2 ml/l|  |  |  | 1,4 ml/l|  | 0,4 g/l|  |
+| 9 |  |  |  |  | 1,4 ml/l|  | 0,4 g/l|  |
+| 10 |  |  |  |  | 1,4 ml/l|  | 0,4 g/l|  |
+| 11 |  |  |  |  | 1,4 ml/l|  | 0,4 g/l|  |
+| 12 |  |  |  |  |  |  | 0,4 g/l| 6 ml/l|
+
+## Flora Nova - Hydro ##
+
+| **Semaine** | **Bio Bloom** | **BioSevia Bloom** | **Bioprotect** | **Diamond Nectar** | **FloraNova Bloom** | **FloraNova Grow** | **Mineral Magic** | **Ripen** |
+|:------------|:--------------|:-------------------|:---------------|:-------------------|:--------------------|:-------------------|:------------------|:----------|
+| 1 |  | 20 ml/10L|  | 1,5 ml/l|  | 0,6 ml/l|  |  |
+| 2 |  | 20 ml/10L| 5 ml/l| 1,5 ml/l|  | 0,6 ml/l|  |  |
+| 3 |  | 20 ml/10L|  | 1,5 ml/l|  | 1,2 ml/l| 0,4 g/l|  |
+| 4 |  |  | 5 ml/l| 1,5 ml/l|  | 1,4 ml/l| 0,4 g/l|  |
+| 5 | 0,2 ml/l|  |  | 1,5 ml/l| 0,6 ml/l| 0,8 ml/l| 0,4 g/l|  |
+| 6 | 0,2 ml/l|  | 5 ml/l|  | 1,4 ml/l|  | 0,4 g/l|  |
+| 7 | 0,2 ml/l|  |  |  | 1,4 ml/l|  | 0,4 g/l|  |
+| 8 | 0,2 ml/l|  |  |  | 1,4 ml/l|  | 0,4 g/l|  |
+| 9 |  |  |  |  | 1,4 ml/l|  | 0,4 g/l|  |
+| 10 |  |  |  |  | 1,4 ml/l|  | 0,4 g/l|  |
+| 11 |  |  |  |  | 1,4 ml/l|  | 0,4 g/l|  |
+| 12 |  |  |  |  |  |  | 0,4 g/l| 6 ml/l|
+
+## Flora Nova - Terre ##
+
+| **Semaine** | **Bio Bloom** | **BioSevia Bloom** | **Bioprotect** | **Diamond Nectar** | **FloraNova Bloom** | **FloraNova Grow** | **Mineral Magic** | **Ripen** |
+|:------------|:--------------|:-------------------|:---------------|:-------------------|:--------------------|:-------------------|:------------------|:----------|
+| 1 |  | 20 ml/10L|  | 1,5 ml/l|  | 0,3 ml/l|  |  |
+| 2 |  | 20 ml/10L| 5 ml/l| 1,5 ml/l|  | 0,3 ml/l|  |  |
+| 3 |  | 20 ml/10L|  | 1,5 ml/l|  | 0,6 ml/l| 0,4 g/l|  |
+| 4 |  |  | 5 ml/l| 1,5 ml/l|  | 0,7 ml/l| 0,4 g/l|  |
+| 5 | 0,2 ml/l|  |  | 1,5 ml/l| 0,3 ml/l| 0,4 ml/l| 0,4 g/l|  |
+| 6 | 0,2 ml/l|  | 5 ml/l|  | 0,7 ml/l|  | 0,4 g/l|  |
+| 7 | 0,2 ml/l|  |  |  | 0,7 ml/l|  | 0,4 g/l|  |
+| 8 | 0,2 ml/l|  |  |  | 0,7 ml/l|  | 0,4 g/l|  |
+| 9 |  |  |  |  | 0,7 ml/l|  | 0,4 g/l|  |
+| 10 |  |  |  |  | 0,7 ml/l|  | 0,4 g/l|  |
+| 11 |  |  |  |  | 0,7 ml/l|  | 0,4 g/l|  |
+| 12 |  |  |  |  |  |  | 0,4 g/l| 6 ml/l|
+
+## Flora Series - Coco ##
+
+| **Semaine** | **Bio Bloom** | **BioSevia Bloom** | **Bioprotect** | **Diamond Nectar** | **FloraBloom** | **FloraGro** | **FloraMicro** | **Mineral Magic** | **Ripen** |
+|:------------|:--------------|:-------------------|:---------------|:-------------------|:---------------|:-------------|:---------------|:------------------|:----------|
+| 1 |  | 20 ml/10L|  | 2 ml/l| 0,25 ml/l| 0,25 ml/l| 0,25 ml/l|  |  |
+| 2 |  | 20 ml/10L| 5 ml/l| 2 ml/l| 0,25 ml/l| 0,25 ml/l| 0,25 ml/l|  |  |
+| 3 |  | 20 ml/10L|  | 2 ml/l| 0,7 ml/l| 0,7 ml/l| 0,7 ml/l| 0,4 g/l|  |
+| 4 |  |  | 5 ml/l| 2 ml/l| 5 ml/l| 1,5 ml/l| 1 ml/l| 0,4 g/l|  |
+| 5 | 0,2 ml/l|  |  | 2 ml/l| 5 ml/l| 1,5 ml/l| 1 ml/l| 0,4 g/l|  |
+| 6 | 0,2 ml/l|  | 5 ml/l|  | 1,5 ml/l| 0,5 ml/l| 1 ml/l| 0,4 g/l|  |
+| 7 | 0,2 ml/l|  |  |  | 1,5 ml/l| 0,5 ml/l| 1 ml/l| 0,4 g/l|  |
+| 8 | 0,2 ml/l|  |  |  | 1,5 ml/l| 0,5 ml/l| 1 ml/l| 0,4 g/l|  |
+| 9 |  |  |  |  | 1,5 ml/l| 0,5 ml/l| 1 ml/l| 0,4 g/l|  |
+| 10 |  |  |  |  | 1,5 ml/l| 0,5 ml/l| 1 ml/l| 0,4 g/l|  |
+| 11 |  |  |  |  | 1,5 ml/l| 0,5 ml/l| 1 ml/l| 0,4 g/l|  |
+| 12 |  |  |  |  |  |  |  | 0,4 g/l| 6 ml/l|
+
+## Flora Series - Hydro ##
+
+| **Semaine** | **Bio Bloom** | **BioSevia Bloom** | **Bioprotect** | **Diamond Nectar** | **FloraBloom** | **FloraGro** | **FloraMicro** | **Mineral Magic** | **Ripen** |
+|:------------|:--------------|:-------------------|:---------------|:-------------------|:---------------|:-------------|:---------------|:------------------|:----------|
+| 1 |  | 20 ml/10L|  | 2 ml/l| 0,25 ml/l| 0,25 ml/l| 0,25 ml/l|  |  |
+| 2 |  | 20 ml/10L| 5 ml/l| 2 ml/l| 0,25 ml/l| 0,25 ml/l| 0,25 ml/l|  |  |
+| 3 |  | 20 ml/10L|  | 2 ml/l| 0,7 ml/l| 0,7 ml/l| 0,7 ml/l| 0,4 g/l|  |
+| 4 |  |  | 5 ml/l| 2 ml/l| 5 ml/l| 1,5 ml/l| 1 ml/l| 0,4 g/l|  |
+| 5 | 0,2 ml/l|  |  | 2 ml/l| 5 ml/l| 1,5 ml/l| 1 ml/l| 0,4 g/l|  |
+| 6 | 0,2 ml/l|  | 5 ml/l|  | 1,5 ml/l| 0,5 ml/l| 1 ml/l| 0,4 g/l|  |
+| 7 | 0,2 ml/l|  |  |  | 1,5 ml/l| 0,5 ml/l| 1 ml/l| 0,4 g/l|  |
+| 8 | 0,2 ml/l|  |  |  | 1,5 ml/l| 0,5 ml/l| 1 ml/l| 0,4 g/l|  |
+| 9 |  |  |  |  | 1,5 ml/l| 0,5 ml/l| 1 ml/l| 0,4 g/l|  |
+| 10 |  |  |  |  | 1,5 ml/l| 0,5 ml/l| 1 ml/l| 0,4 g/l|  |
+| 11 |  |  |  |  | 1,5 ml/l| 0,5 ml/l| 1 ml/l| 0,4 g/l|  |
+| 12 |  |  |  |  |  |  |  | 0,4 g/l| 6 ml/l|
+
+## Flora Series - Terre ##
+
+| **Semaine** | **Bio Bloom** | **BioSevia Bloom** | **Bioprotect** | **Diamond Nectar** | **FloraBloom** | **FloraGro** | **FloraMicro** | **Mineral Magic** | **Ripen** |
+|:------------|:--------------|:-------------------|:---------------|:-------------------|:---------------|:-------------|:---------------|:------------------|:----------|
+| 1 |  | 20 ml/10L|  | 2 ml/l| 0,25 ml/l| 0,25 ml/l| 0,25 ml/l|  |  |
+| 2 |  | 20 ml/10L| 5 ml/l| 2 ml/l| 0,25 ml/l| 0,25 ml/l| 0,25 ml/l|  |  |
+| 3 |  | 20 ml/10L|  | 2 ml/l| 0,5 ml/l| 0,5 ml/l| 0,5 ml/l| 0,4 g/l|  |
+| 4 |  |  | 5 ml/l| 2 ml/l| 0,3 ml/l| 0,9 ml/l| 0,6 ml/l| 0,4 g/l|  |
+| 5 | 0,2 ml/l|  |  | 2 ml/l| 0,3 ml/l| 0,9 ml/l| 0,6 ml/l| 0,4 g/l|  |
+| 6 | 0,2 ml/l|  | 5 ml/l|  | 0,9 ml/l| 0,3 ml/l| 0,6 ml/l| 0,4 g/l|  |
+| 7 | 0,2 ml/l|  |  |  | 0,9 ml/l| 0,3 ml/l| 0,6 ml/l| 0,4 g/l|  |
+| 8 | 0,2 ml/l|  |  |  | 0,9 ml/l| 0,3 ml/l| 0,6 ml/l| 0,4 g/l|  |
+| 9 |  |  |  |  | 0,9 ml/l| 0,3 ml/l| 0,6 ml/l| 0,4 g/l|  |
+| 10 |  |  |  |  | 0,9 ml/l| 0,3 ml/l| 0,6 ml/l| 0,4 g/l|  |
+| 11 |  |  |  |  | 0,9 ml/l| 0,3 ml/l| 0,6 ml/l| 0,4 g/l|  |
+| 12 |  |  |  |  |  |  |  | 0,4 g/l| 6 ml/l|
+
+## One Part - Coco ##
+
+| **Semaine** | **Bio Bloom** | **BioSevia Bloom** | **Bioprotect** | **Diamond Nectar** | **Mineral Magic** | **Ripen** | **Total Bloom** | **Total Gro** |
+|:------------|:--------------|:-------------------|:---------------|:-------------------|:------------------|:----------|:----------------|:--------------|
+| 1 |  | 20 ml/10L|  | 2 ml/l|  |  | 0,5 ml/l| 0,5 ml/l|
+| 2 |  | 20 ml/10L| 5 ml/l| 2 ml/l|  |  | 0,5 ml/l| 0,5 ml/l|
+| 3 |  | 20 ml/10L|  | 2 ml/l| 0,4 g/l|  |  | 2,5 ml/l|
+| 4 |  |  | 5 ml/l| 2 ml/l| 0,4 g/l|  |  | 5 ml/l|
+| 5 | 0,2 ml/l|  |  | 2 ml/l| 0,4 g/l|  | 2,4 ml/l| 4 ml/l|
+| 6 | 0,2 ml/l|  | 5 ml/l|  | 0,4 g/l|  | 6 ml/l|  |
+| 7 | 0,2 ml/l|  |  |  | 0,4 g/l|  | 6 ml/l|  |
+| 8 | 0,2 ml/l|  |  |  | 0,4 g/l|  | 6 ml/l|  |
+| 9 |  |  |  |  | 0,4 g/l|  | 6 ml/l|  |
+| 10 |  |  |  |  | 0,4 g/l|  | 6 ml/l|  |
+| 11 |  |  |  |  | 0,4 g/l|  | 6 ml/l|  |
+| 12 |  |  |  |  | 0,4 g/l| 6 ml/l|  |  |
+
+## One Part - Hydro ##
+
+| **Semaine** | **Bio Bloom** | **BioSevia Bloom** | **Bioprotect** | **Diamond Nectar** | **Mineral Magic** | **Ripen** | **Total Bloom** | **Total Gro** |
+|:------------|:--------------|:-------------------|:---------------|:-------------------|:------------------|:----------|:----------------|:--------------|
+| 1 |  | 20 ml/10L|  | 2 ml/l|  |  | 0,5 ml/l| 0,5 ml/l|
+| 2 |  | 20 ml/10L| 5 ml/l| 2 ml/l|  |  | 0,5 ml/l| 0,5 ml/l|
+| 3 |  | 20 ml/10L|  | 2 ml/l| 0,4 g/l|  |  | 2,5 ml/l|
+| 4 |  |  | 5 ml/l| 2 ml/l| 0,4 g/l|  |  | 5 ml/l|
+| 5 | 0,2 ml/l|  |  | 2 ml/l| 0,4 g/l|  | 2,4 ml/l| 4 ml/l|
+| 6 | 0,2 ml/l|  | 5 ml/l|  | 0,4 g/l|  | 6 ml/l|  |
+| 7 | 0,2 ml/l|  |  |  | 0,4 g/l|  | 6 ml/l|  |
+| 8 | 0,2 ml/l|  |  |  | 0,4 g/l|  | 6 ml/l|  |
+| 9 |  |  |  |  | 0,4 g/l|  | 6 ml/l|  |
+| 10 |  |  |  |  | 0,4 g/l|  | 6 ml/l|  |
+| 11 |  |  |  |  | 0,4 g/l|  | 6 ml/l|  |
+| 12 |  |  |  |  | 0,4 g/l| 6 ml/l|  |  |
+
+## One Part - Terre ##
+
+| **Semaine** | **Bio Bloom** | **BioSevia Bloom** | **Bioprotect** | **Diamond Nectar** | **Mineral Magic** | **Ripen** | **Total Bloom** | **Total Gro** |
+|:------------|:--------------|:-------------------|:---------------|:-------------------|:------------------|:----------|:----------------|:--------------|
+| 1 |  | 20 ml/10L|  | 2 ml/l|  |  | 0,25 ml/l| 0,25 ml/l|
+| 2 |  | 20 ml/10L| 5 ml/l| 2 ml/l|  |  | 0,25 ml/l| 0,25 ml/l|
+| 3 |  | 20 ml/10L|  | 2 ml/l| 0,4 g/l|  |  | 1,75 ml/l|
+| 4 |  |  | 5 ml/l| 2 ml/l| 0,4 g/l|  |  | 2,5 ml/l|
+| 5 | 0,2 ml/l|  |  | 2 ml/l| 0,4 g/l|  | 1,5 ml/l| 2,5 ml/l|
+| 6 | 0,2 ml/l|  | 5 ml/l|  | 0,4 g/l|  | 4 ml/l|  |
+| 7 | 0,2 ml/l|  |  |  | 0,4 g/l|  | 4 ml/l|  |
+| 8 | 0,2 ml/l|  |  |  | 0,4 g/l|  | 4 ml/l|  |
+| 9 |  |  |  |  | 0,4 g/l|  | 4 ml/l|  |
+| 10 |  |  |  |  | 0,4 g/l|  | 4 ml/l|  |
+| 11 |  |  |  |  | 0,4 g/l|  | 4 ml/l|  |
+| 12 |  |  |  |  | 0,4 g/l| 6 ml/l|  |  |
+
+## K - Hydro ##
+
+| **Semaine** | **EC** | **Bio Bloom** | **BioSevia Bloom** | **Bioprotect** | **Diamond Nectar** | **Flora Micro Hard** | **FloraBloom** | **FloraGro** | **Mineral Magic** | **Ripen** |
+|:------------|:-------|:--------------|:-------------------|:---------------|:-------------------|:---------------------|:---------------|:-------------|:------------------|:----------|
+| 1 | 0,8 |  | 20 ml/10L|  | 2 ml/l| 0,5 ml/l| 0,5 ml/l| 0,5 ml/l|  |  |
+| 2 | 1,1 |  | 20 ml/10L| 5 ml/l| 2 ml/l| 1 ml/l| 1 ml/l| 1 ml/l|  |  |
+| 3 | 1,3 |  | 20 ml/10L|  | 2 ml/l| 1,3 ml/l| 1,3 ml/l| 1,3 ml/l| 0,4 g/l|  |
+| 4 | 1,4 |  |  | 5 ml/l| 2 ml/l| 1,5 ml/l| 1,3 ml/l| 1,6 ml/l| 0,4 g/l|  |
+| 5 | 1,4 | 0,2 ml/l|  |  | 2 ml/l| 1,5 ml/l| 1,3 ml/l| 1,6 ml/l| 0,4 g/l|  |
+| 6 | 1,6 | 0,2 ml/l|  | 5 ml/l|  | 1,5 ml/l| 1,3 ml/l| 2 ml/l| 0,4 g/l|  |
+| 7 | 1,6 | 0,2 ml/l|  |  |  | 2 ml/l| 2 ml/l| 1,3 ml/l| 0,4 g/l|  |
+| 8 | 1,6 | 0,2 ml/l|  |  |  | 2 ml/l| 2,3 ml/l| 1 ml/l| 0,4 g/l|  |
+| 9 | 1,4 |  |  |  |  | 1 ml/l| 2,6 ml/l| 1 ml/l| 0,4 g/l|  |
+| 10 | 1,4 |  |  |  |  | 0,5 ml/l| 3,5 ml/l| 1 ml/l| 0,4 g/l|  |
+| 11 | 1,4 |  |  |  |  | 0,5 ml/l| 3,5 ml/l| 1 ml/l| 0,4 g/l|  |
+| 12 |  |  |  |  |  |  |  |  | 0,4 g/l| 6 ml/l|
+
+## K - Coco ##
+
+| **Semaine** | **EC** | **Bio Bloom** | **BioSevia Bloom** | **Bioprotect** | **Diamond Nectar** | **Flora Micro Hard** | **FloraBloom** | **FloraGro** | **Mineral Magic** | **Ripen** |
+|:------------|:-------|:--------------|:-------------------|:---------------|:-------------------|:---------------------|:---------------|:-------------|:------------------|:----------|
+| 1 | 0,8 |  | 20 ml/10L|  | 2 ml/l| 0,5 ml/l| 0,5 ml/l| 0,5 ml/l|  |  |
+| 2 | 1,1 |  | 20 ml/10L| 5 ml/l| 2 ml/l| 1 ml/l| 1 ml/l| 1 ml/l|  |  |
+| 3 | 1,3 |  | 20 ml/10L|  | 2 ml/l| 1,3 ml/l| 1,3 ml/l| 1,3 ml/l| 0,4 g/l|  |
+| 4 | 1,4 |  |  | 5 ml/l| 2 ml/l| 1,5 ml/l| 1,3 ml/l| 1,6 ml/l| 0,4 g/l|  |
+| 5 | 1,4 | 0,2 ml/l|  |  | 2 ml/l| 1,5 ml/l| 1,3 ml/l| 1,6 ml/l| 0,4 g/l|  |
+| 6 | 1,6 | 0,2 ml/l|  | 5 ml/l|  | 1,5 ml/l| 1,3 ml/l| 2 ml/l| 0,4 g/l|  |
+| 7 | 1,6 | 0,2 ml/l|  |  |  | 2 ml/l| 2 ml/l| 1,3 ml/l| 0,4 g/l|  |
+| 8 | 1,6 | 0,2 ml/l|  |  |  | 2 ml/l| 2,3 ml/l| 1 ml/l| 0,4 g/l|  |
+| 9 | 1,4 |  |  |  |  | 1 ml/l| 2,6 ml/l| 1 ml/l| 0,4 g/l|  |
+| 10 | 1,4 |  |  |  |  | 0,5 ml/l| 3,5 ml/l| 1 ml/l| 0,4 g/l|  |
+| 11 | 1,4 |  |  |  |  | 0,5 ml/l| 3,5 ml/l| 1 ml/l| 0,4 g/l|  |
+| 12 |  |  |  |  |  |  |  |  | 0,4 g/l| 6 ml/l|
+
+## K - Terre ##
+
+| **Semaine** | **EC** | **Bio Bloom** | **BioSevia Bloom** | **Bioprotect** | **Diamond Nectar** | **Flora Micro Hard** | **FloraBloom** | **FloraGro** | **Mineral Magic** | **Ripen** |
+|:------------|:-------|:--------------|:-------------------|:---------------|:-------------------|:---------------------|:---------------|:-------------|:------------------|:----------|
+| 1 | 0,22 |  | 20 ml/10L|  | 2 ml/l| 0,25 ml/l| 0,25 ml/l| 0,25 ml/l|  |  |
+| 2 | 0,45 |  | 20 ml/10L| 5 ml/l| 2 ml/l| 0,5 ml/l| 0,5 ml/l| 0,5 ml/l|  |  |
+| 3 | 0,58 |  | 20 ml/10L|  | 2 ml/l| 0,65 ml/l| 0,65 ml/l| 0,65 ml/l| 0,4 g/l|  |
+| 4 | 0,66 |  |  | 5 ml/l| 2 ml/l| 0,75 ml/l| 0,65 ml/l| 0,8 ml/l| 0,4 g/l|  |
+| 5 | 0,66 | 0,2 ml/l|  |  | 2 ml/l| 0,75 ml/l| 0,65 ml/l| 0,8 ml/l| 0,4 g/l|  |
+| 6 | 0,74 | 0,2 ml/l|  | 5 ml/l|  | 0,75 ml/l| 0,65 ml/l| 1 ml/l| 0,4 g/l|  |
+| 7 | 0,75 | 0,2 ml/l|  |  |  | 1 ml/l| 1 ml/l| 0,65 ml/l| 0,4 g/l|  |
+| 8 | 0,72 | 0,2 ml/l|  |  |  | 1 ml/l| 1,15 ml/l| 0,5 ml/l| 0,4 g/l|  |
+| 9 | 0,76 |  |  |  |  | 0,5 ml/l| 1,3 ml/l| 0,5 ml/l| 0,4 g/l|  |
+| 10 | 0,67 |  |  |  |  | 0,25 ml/l| 1,75 ml/l| 0,5 ml/l| 0,4 g/l|  |
+| 11 | 0,67 |  |  |  |  | 0,25 ml/l| 1,75 ml/l| 0,5 ml/l| 0,4 g/l|  |
+| 12 |  |  |  |  |  |  |  |  | 0,4 g/l| 6 ml/l|
+
+## General Organics - Hydro ##
+
+| **Semaine** | **BioBud** | **BioRoot Plus** | **BioThrive Bloom** | **BioThrive Grow** | **BioWeed** | **BioWorm** | **Diamond Black** | **Urtica** |
+|:------------|:-----------|:-----------------|:--------------------|:-------------------|:------------|:------------|:------------------|:-----------|
+| 1 |  | 30-50 ml/10l| 2,5 ml/10l| 2,5 ml/10l| 50 ml/10l| 50 ml/l| 40 ml/10l|  |
+| 2 |  | 30-50 ml/10l| 2,5 ml/10l| 2,5 ml/10l| 50 ml/10l| 50 ml/l| 40 ml/10l| 300 ml/10l|
+| 3 |  | 30-50 ml/10l|  | 15 ml/10l| 50 ml/10l| 50 ml/l| 40 ml/10l|  |
+| 4 |  |  | 10 ml/10l| 10 ml/10l|  |  | 40 ml/10l| 300 ml/10l|
+| 5 | 30-50 ml/10l|  | 10 ml/10l| 10 ml/10l|  | 50 ml/l|  |  |
+| 6 | 30-50 ml/10l|  | 20 ml/10l|  |  | 50 ml/l|  | 300 ml/10l|
+| 7 | 30-50 ml/10l|  | 20 ml/10l|  |  |  |  |  |
+| 8 | 30-50 ml/10l|  | 20 ml/10l|  |  |  |  |  |
+| 9 | 30-50 ml/10l|  | 20 ml/10l|  |  |  |  |  |
+| 10 | 30-50 ml/10l|  | 20 ml/10l|  |  |  |  |  |
+| 11 | 30-50 ml/10l|  | 20 ml/10l|  |  |  |  |  |
+
+## General Organics - Coco ##
+
+| **Semaine** | **BioBud** | **BioRoot Plus** | **BioThrive Bloom** | **BioThrive Grow** | **BioWeed** | **BioWorm** | **Diamond Black** | **Urtica** |
+|:------------|:-----------|:-----------------|:--------------------|:-------------------|:------------|:------------|:------------------|:-----------|
+| 1 |  | 30-50 ml/10l| 2,5 ml/10l| 2,5 ml/10l| 50 ml/10l| 50 ml/l| 40 ml/10l|  |
+| 2 |  | 30-50 ml/10l| 2,5 ml/10l| 2,5 ml/10l| 50 ml/10l| 50 ml/l| 40 ml/10l| 300 ml/10l|
+| 3 |  | 30-50 ml/10l|  | 15 ml/10l| 50 ml/10l| 50 ml/l| 40 ml/10l|  |
+| 4 |  |  | 10 ml/10l| 10 ml/10l|  |  | 40 ml/10l| 300 ml/10l|
+| 5 | 30-50 ml/10l|  | 10 ml/10l| 10 ml/10l|  | 50 ml/l|  |  |
+| 6 | 30-50 ml/10l|  | 20 ml/10l|  |  | 50 ml/l|  | 300 ml/10l|
+| 7 | 30-50 ml/10l|  | 20 ml/10l|  |  |  |  |  |
+| 8 | 30-50 ml/10l|  | 20 ml/10l|  |  |  |  |  |
+| 9 | 30-50 ml/10l|  | 20 ml/10l|  |  |  |  |  |
+| 10 | 30-50 ml/10l|  | 20 ml/10l|  |  |  |  |  |
+| 11 | 30-50 ml/10l|  | 20 ml/10l|  |  |  |  |  |
+
+## General Organics - Terre ##
+
+| **Semaine** | **BioBud** | **BioRoot Plus** | **BioThrive Bloom** | **BioThrive Grow** | **BioWeed** | **BioWorm** | **Diamond Black** | **Urtica** |
+|:------------|:-----------|:-----------------|:--------------------|:-------------------|:------------|:------------|:------------------|:-----------|
+| 1 |  | 30-50 ml/10l| 2,5 ml/10l| 2,5 ml/10l| 50 ml/10l| 50 ml/l| 40 ml/10l|  |
+| 2 |  | 30-50 ml/10l| 2,5 ml/10l| 2,5 ml/10l| 50 ml/10l| 50 ml/l| 40 ml/10l| 300 ml/10l|
+| 3 |  | 30-50 ml/10l|  | 15 ml/10l| 50 ml/10l| 50 ml/l| 40 ml/10l|  |
+| 4 |  |  | 10 ml/10l| 10 ml/10l|  |  | 40 ml/10l| 300 ml/10l|
+| 5 | 30-50 ml/10l|  | 10 ml/10l| 10 ml/10l|  | 50 ml/l|  |  |
+| 6 | 30-50 ml/10l|  | 20 ml/10l|  |  | 50 ml/l|  | 300 ml/10l|
+| 7 | 30-50 ml/10l|  | 20 ml/10l|  |  |  |  |  |
+| 8 | 30-50 ml/10l|  | 20 ml/10l|  |  |  |  |  |
+| 9 | 30-50 ml/10l|  | 20 ml/10l|  |  |  |  |  |
+| 10 | 30-50 ml/10l|  | 20 ml/10l|  |  |  |  |  |
+| 11 | 30-50 ml/10l|  | 20 ml/10l|  |  |  |  |  |
+
+# Hesi #
+
+Source : [Schéma de culture](http://www.hesinutrients.com)
+
+## Normal - Terre ##
+
+| **Semaine** | **Complexe Floraison** | **Complexe Racinaire** | **Falc** | **Phospore Plus** | **PowerZyme** | **SuperVit** | **TNT Complexe** |
+|:------------|:-----------------------|:-----------------------|:---------|:------------------|:--------------|:-------------|:-----------------|
+| 1 |  | 5 ml/l|  |  | 2 ml/l| 1 goutte/4,5l| 2,5 ml/l|
+| 2 |  | 5 ml/l|  |  | 2 ml/l| 1 goutte/4,5l| 5 ml/l|
+| 3 |  | 5 ml/l|  |  | 2 ml/l| 1 goutte/4,5l| 5 ml/l|
+| 4 |  | 5 ml/l|  |  | 2 ml/l| 1 goutte/4,5l| 5 ml/l|
+| 5 | 5 ml/l|  |  |  | 2 ml/l| 1 goutte/4,5l|  |
+| 6 | 5 ml/l|  |  |  | 2 ml/l| 1 goutte/4,5l|  |
+| 7 | 5 ml/l|  |  |  | 2 ml/l| 1 goutte/4,5l|  |
+| 8 | 5 ml/l|  |  | 2,5 ml/l| 2 ml/l| 1 goutte/4,5l|  |
+| 9 | 5 ml/l|  |  | 2,5 ml/l| 2 ml/l| 1 goutte/4,5l|  |
+| 10 | 5 ml/l|  |  | 2,5 ml/l| 2 ml/l| 1 goutte/4,5l|  |
+| 11 | 5 ml/l|  | 1 | 2,5 ml/l| 2 ml/l| 1 goutte/4,5l|  |
+
+## Normal - Hydro ##
+
+| **Semaine** | **Complexe Racinaire** | **Falc** | **Hydro Croissance** | **Hydro Floraison** | **PK 13/14** | **PowerZyme** | **SuperVit** |
+|:------------|:-----------------------|:---------|:---------------------|:--------------------|:-------------|:--------------|:-------------|
+| 1 | 5 ml/l|  | 2,5 ml/l|  |  | 2 ml/l| 1 goutte/4,5l|
+| 2 | 5 ml/l|  | 5 ml/l|  |  | 2 ml/l| 1 goutte/4,5l|
+| 3 | 5 ml/l|  | 5 ml/l|  |  | 2 ml/l| 1 goutte/4,5l|
+| 4 | 5 ml/l|  |  | 5 ml/l|  | 2 ml/l| 1 goutte/4,5l|
+| 5 |  |  |  | 5 ml/l|  | 2 ml/l| 1 goutte/4,5l|
+| 6 |  |  |  | 5 ml/l|  | 2 ml/l| 1 goutte/4,5l|
+| 7 |  |  |  | 5 ml/l| 2,5 ml/l| 2 ml/l| 1 goutte/4,5l|
+| 8 |  |  |  | 5 ml/l| 5 ml/l| 2 ml/l| 1 goutte/4,5l|
+| 9 |  |  |  | 5 ml/l| 0,75 ml/l| 2 ml/l| 1 goutte/4,5l|
+| 10 |  |  |  | 5 ml/l| 1,5 ml/l| 2 ml/l| 1 goutte/4,5l|
+| 11 |  | 1 |  | 5 ml/l| 1,5 ml/l| 2 ml/l| 1 goutte/4,5l|
+
+## Normal - Coco ##
+
+| **Semaine** | **Coco** | **Complexe Racinaire** | **Falc** | **PK 13/14** | **PowerZyme** | **SuperVit** | **TNT Complexe** |
+|:------------|:---------|:-----------------------|:---------|:-------------|:--------------|:-------------|:-----------------|
+| 1 |  | 5 ml/l|  |  | 2 ml/l| 1 goutte/4,5l| 2,5 ml/l|
+| 2 |  | 5 ml/l|  |  | 2 ml/l| 1 goutte/4,5l| 2,5 ml/l|
+| 3 |  | 5 ml/l|  |  | 2 ml/l| 1 goutte/4,5l| 5 ml/l|
+| 4 | 5 ml/l| 5 ml/l|  |  | 2 ml/l| 1 goutte/4,5l|  |
+| 5 | 5 ml/l|  |  |  | 2 ml/l| 1 goutte/4,5l|  |
+| 6 | 5 ml/l|  |  |  | 2 ml/l| 1 goutte/4,5l|  |
+| 7 | 5 ml/l|  |  | 0,25 ml/l| 2 ml/l| 1 goutte/4,5l|  |
+| 8 | 5 ml/l|  |  | 0,5 ml/l| 2 ml/l| 1 goutte/4,5l|  |
+| 9 | 5 ml/l|  |  | 0,75 ml/l| 2 ml/l| 1 goutte/4,5l|  |
+| 10 | 5 ml/l|  |  | 1,5 ml/l| 2 ml/l| 1 goutte/4,5l|  |
+| 11 | 5 ml/l|  | 1 | 1,5 ml/l| 2 ml/l| 1 goutte/4,5l|  |
+
+# Bio Bizz #
+
+Source : [Schéma de culture](http://www.biobizz.com/fr/)
+
+## All Mix - Terre ##
+
+| **Semaine** | **Bio-Bloom** | **Bio-grow** | **RootJuice** | **Topmax** |
+|:------------|:--------------|:-------------|:--------------|:-----------|
+| 1 |  |  | 1-4 ml/l|  |
+| 2 |  | 1 ml/l|  |  |
+| 3 |  | 1 ml/l|  |  |
+| 4 |  | 1 ml/l|  |  |
+| 5 | 1 ml/l| 1 ml/l|  | 1 ml/l|
+| 6 | 2 ml/l| 1 ml/l|  | 1 ml/l|
+| 7 | 2 ml/l| 1 ml/l|  | 1 ml/l|
+| 8 | 3 ml/l| 1 ml/l|  | 1 ml/l|
+| 9 | 4 ml/l| 1 ml/l|  | 4 ml/l|
+| 10 | 4 ml/l| 1 ml/l|  | 4 ml/l|
+| 11 | 4 ml/l| 1 ml/l|  | 4 ml/l|
+| 12 | 4 ml/l| 1 ml/l|  | 4 ml/l|
+
+## Light Mix - Terre ##
+
+| **Semaine** | **Alg-A-mic** | **Bio-Bloom** | **Bio-grow** | **RootJuice** | **Topmax** |
+|:------------|:--------------|:--------------|:-------------|:--------------|:-----------|
+| 1 |  |  |  | 1-4 ml/l|  |
+| 2 |  |  | 2 ml/l|  |  |
+| 3 |  |  | 2 ml/l|  |  |
+| 4 |  |  | 2 ml/l|  |  |
+| 5 | 1 ml/l| 1 ml/l| 2 ml/l|  | 1 ml/l|
+| 6 | 2 ml/l| 2 ml/l| 2 ml/l|  | 1 ml/l|
+| 7 | 2 ml/l| 2 ml/l| 3 ml/l|  | 1 ml/l|
+| 8 | 3 ml/l| 3 ml/l| 3 ml/l|  | 1 ml/l|
+| 9 | 4 ml/l| 4 ml/l| 4 ml/l|  | 4 ml/l|
+| 10 | 4 ml/l| 4 ml/l| 4 ml/l|  | 4 ml/l|
+| 11 | 4 ml/l| 4 ml/l| 4 ml/l|  | 4 ml/l|
+| 12 | 4 ml/l| 4 ml/l| 4 ml/l|  | 4 ml/l|
+
+# House and Garden #
+
+Source : [Schéma de culture](http://www.house-garden.us/)
+
+## Standard - Terre ##
+
+| **Semaine** | **EC** | **Algen extract** | **Amino Treatment** | **Bud XL** | **Multi Enzym** | **Roots Excelurator** | **Terre A B** | **Top Booster** | **Top Shooter** |
+|:------------|:-------|:------------------|:--------------------|:-----------|:----------------|:----------------------|:--------------|:----------------|:----------------|
+| 1 | 1,2 | 1 ml/l| 0,25 ml/l|  |  | 0,3 ml/l| 1,5 ml/l|  |  |
+| 2 | 1,2 | 1 ml/l| 0,35 ml/l|  |  | 0,3 ml/l| 1,5 ml/l|  |  |
+| 3 | 1,2 | 1 ml/l| 0,5 ml/l|  |  | 0,3 ml/l| 1,5 ml/l|  |  |
+| 4 | 1,4 | 1 ml/l| 1 ml/l|  |  | 0,3 ml/l| 1,5 ml/l|  |  |
+| 5 | 1,6 | 1 ml/l| 1 ml/l|  | 1 ml/l|  | 2 ml/l|  |  |
+| 6 | 1,7 | 1 ml/l| 1 ml/l|  | 1 ml/l|  | 2,5 ml/l|  |  |
+| 7 | 1,9 | 1 ml/l| 1 ml/l|  | 1 ml/l|  | 2,5 ml/l| 0,5 ml/l|  |
+| 8 | 2 | 1 ml/l|  |  | 1 ml/l|  | 3 ml/l| 1 ml/l|  |
+| 9 | 2 | 1 ml/l|  | 1 ml/l|  |  | 3 ml/l| 1,5 ml/l| 0,5 ml/l|
+| 10 | 2 | 1 ml/l|  | 1 ml/l|  |  | 3 ml/l| 1,5 ml/l| 0,5 ml/l|
+| 11 | 2 |  |  | 1 ml/l|  |  | 3 ml/l| 1,5 ml/l| 0,5 ml/l|
+
+## Standard - Hydro ##
+
+| **Semaine** | **EC** | **Algen extract** | **Amino Treatment** | **Bud XL** | **Hydro A B** | **Multi Enzym** | **Roots Excelurator** | **Shooting Powder** | **Top Booster** |
+|:------------|:-------|:------------------|:--------------------|:-----------|:--------------|:----------------|:----------------------|:--------------------|:----------------|
+| 1 | 1,2 | 1 ml/l| 0,2 ml/l|  | 1 ml/l|  | 0,3 ml/l|  |  |
+| 2 | 1,2 | 1 ml/l| 0,25 ml/l|  | 1 ml/l|  | 0,3 ml/l|  |  |
+| 3 | 1,2 | 1 ml/l| 0,35 ml/l|  | 1 ml/l|  | 0,3 ml/l|  |  |
+| 4 | 1,3 | 1 ml/l| 0,5 ml/l|  | 1 ml/l|  | 0,3 ml/l|  |  |
+| 5 | 1,5 | 1 ml/l| 1 ml/l|  | 1,5 ml/l| 1 ml/l|  |  |  |
+| 6 | 1,7 | 1 ml/l| 1 ml/l| 1 ml/l| 2 ml/l| 1 ml/l|  |  |  |
+| 7 | 1,9 | 1 ml/l| 1 ml/l| 1 ml/l| 2 ml/l| 1 ml/l|  |  | 0,5 ml/l|
+| 8 | 2 | 1 ml/l| 1 ml/l| 1 ml/l| 2,5 ml/l| 1 ml/l|  |  | 1 ml/l|
+| 9 | 2 | 1 ml/l|  |  | 2,5 ml/l|  |  | 1 ml/l| 1,5 ml/l|
+| 10 | 2 | 1 ml/l|  |  | 3 ml/l|  |  | 2 ml/l| 1,5 ml/l|
+| 11 | 2 | 1 ml/l|  |  | 3 ml/l|  |  | 2 ml/l| 1,5 ml/l|
+
+## Standard - Coco ##
+
+| **Semaine** | **EC** | **Algen extract** | **Amino Treatment** | **Bud XL** | **Coco A B** | **Multi Enzym** | **Roots Excelurator** | **Shooting Powder** | **Top Booster** |
+|:------------|:-------|:------------------|:--------------------|:-----------|:-------------|:----------------|:----------------------|:--------------------|:----------------|
+| 1 | 1,2 | 1 ml/l| 0,2 ml/l|  | 1 ml/l|  | 0,3 ml/l|  |  |
+| 2 | 1,2 | 1 ml/l| 0,25 ml/l|  | 1 ml/l|  | 0,3 ml/l|  |  |
+| 3 | 1,2 | 1 ml/l| 0,35 ml/l|  | 1 ml/l|  | 0,3 ml/l|  |  |
+| 4 | 1,3 | 1 ml/l| 0,5 ml/l|  | 1 ml/l|  | 0,3 ml/l|  |  |
+| 5 | 1,5 | 1 ml/l| 1 ml/l|  | 1,5 ml/l| 1 ml/l|  |  |  |
+| 6 | 1,7 | 1 ml/l| 1 ml/l| 1 ml/l| 2 ml/l| 1 ml/l|  |  |  |
+| 7 | 1,9 | 1 ml/l| 1 ml/l| 1 ml/l| 2 ml/l| 1 ml/l|  |  | 0,5 ml/l|
+| 8 | 2 | 1 ml/l| 1 ml/l| 1 ml/l| 2,5 ml/l| 1 ml/l|  |  | 1 ml/l|
+| 9 | 2 | 1 ml/l|  |  | 2,5 ml/l|  |  | 1 ml/l| 1,5 ml/l|
+| 10 | 2 | 1 ml/l|  |  | 3 ml/l|  |  | 2 ml/l| 1,5 ml/l|
+| 11 | 2 | 1 ml/l|  |  | 3 ml/l|  |  | 2 ml/l| 1,5 ml/l|
+
+# Plagron #
+
+Source : [Schéma de culture](http://www.plagron.co.uk/)
+
+## Normal - Terre ##
+
+| **Semaine** | **Enzymes** | **Green Sensation** | **Power Roots** | **Terra Bloom** | **Terra Grow** |
+|:------------|:------------|:--------------------|:----------------|:----------------|:---------------|
+| 1 | 1 ml/l|  | 10 ml/l|  |  |
+| 2 | 1 ml/l|  |  |  | 5 ml/l|
+| 3 | 1 ml/l|  |  | 5 ml/l|  |
+| 4 | 1 ml/l|  |  | 5 ml/l|  |
+| 5 | 1 ml/l|  |  | 5 ml/l|  |
+| 6 |  | 1 ml/l|  | 5 ml/l|  |
+| 7 |  | 1 ml/l|  | 5 ml/l|  |
+| 8 |  | 1 ml/l|  | 5 ml/l|  |
+| 9 |  | 1 ml/l|  | 5 ml/l|  |
+| 10 |  | 1 ml/l|  | 5 ml/l|  |
+| 11 |  | 1 ml/l|  | 5 ml/l|  |
+
+## Normal - Hydro ##
+
+| **Semaine** | **Alga-Bloom** | **Alga-Grow** | **Green Sensation** | **Power Roots** | **Vita Race (Phyt-Amin)** |
+|:------------|:---------------|:--------------|:--------------------|:----------------|:--------------------------|
+| 1 |  | 1 ml/l|  | 1 ml/l| 3 ml/l|
+| 2 |  | 1 ml/l|  | 1 ml/l| 3 ml/l|
+| 3 | 4 ml/l|  |  |  | 5 ml/l|
+| 4 | 4 ml/l|  |  |  | 5 ml/l|
+| 5 | 4 ml/l|  |  |  |  |
+| 6 | 4 ml/l|  | 1 ml/l|  |  |
+| 7 | 3 ml/l|  | 1 ml/l|  |  |
+| 8 | 3 ml/l|  | 1 ml/l|  |  |
+| 9 | 3 ml/l|  | 1 ml/l|  |  |
+| 10 | 3 ml/l|  | 1 ml/l|  |  |
+| 11 | 3 ml/l|  | 1 ml/l|  |  |
+
+## Normal - Aero ##
+
+| **Semaine** | **Alga-Bloom** | **Alga-Grow** | **Green Sensation** | **Power Roots** | **Vita Race (Phyt-Amin)** |
+|:------------|:---------------|:--------------|:--------------------|:----------------|:--------------------------|
+| 1 |  | 1 ml/l|  | 1 ml/l| 3 ml/l|
+| 2 |  | 1 ml/l|  | 1 ml/l| 3 ml/l|
+| 3 | 4 ml/l|  |  |  | 5 ml/l|
+| 4 | 4 ml/l|  |  |  | 5 ml/l|
+| 5 | 4 ml/l|  |  |  |  |
+| 6 | 4 ml/l|  | 1 ml/l|  |  |
+| 7 | 3 ml/l|  | 1 ml/l|  |  |
+| 8 | 3 ml/l|  | 1 ml/l|  |  |
+| 9 | 3 ml/l|  | 1 ml/l|  |  |
+| 10 | 3 ml/l|  | 1 ml/l|  |  |
+| 11 | 3 ml/l|  | 1 ml/l|  |  |
+
+## Normal - Coco ##
+
+| **Semaine** | **Alga-Bloom** | **Alga-Grow** | **Green Sensation** | **Power Roots** | **Vita Race (Phyt-Amin)** |
+|:------------|:---------------|:--------------|:--------------------|:----------------|:--------------------------|
+| 1 |  | 1 ml/l|  | 1 ml/l| 3 ml/l|
+| 2 |  | 1 ml/l|  | 1 ml/l| 3 ml/l|
+| 3 | 4 ml/l|  |  |  | 5 ml/l|
+| 4 | 4 ml/l|  |  |  | 5 ml/l|
+| 5 | 4 ml/l|  |  |  |  |
+| 6 | 4 ml/l|  | 1 ml/l|  |  |
+| 7 | 3 ml/l|  | 1 ml/l|  |  |
+| 8 | 3 ml/l|  | 1 ml/l|  |  |
+| 9 | 3 ml/l|  | 1 ml/l|  |  |
+| 10 | 3 ml/l|  | 1 ml/l|  |  |
+| 11 | 3 ml/l|  | 1 ml/l|  |  |
+
+# Earth Juice #
+
+Source : [Schéma de culture](http://www.hydro-organics.com)
+
+## Simple - Terre ##
+
+| **Semaine** | **Bloom** | **Grow** |
+|:------------|:----------|:---------|
+| 3 |  | 4 ml/l|
+| 4 |  | 4 ml/l|
+| 5 |  | 4 ml/l|
+| 6 |  | 4 ml/l|
+| 7 | 4 ml/l| 2 ml/l|
+| 8 | 4 ml/l| 2 ml/l|
+| 9 | 4 ml/l| 2 ml/l|
+| 10 | 4 ml/l| 2 ml/l|
+| 11 | 4 ml/l|  |
+
+## Basic - Terre ##
+
+| **Semaine** | **Bloom** | **Catalyst** | **Grow** |
+|:------------|:----------|:-------------|:---------|
+| 1 | 1,3 ml/l| 0,7 ml/l| 2 ml/l|
+| 2 |  | 1,3 ml/l| 4 ml/l|
+| 3 |  | 1,3 ml/l| 4 ml/l|
+| 4 |  | 1,3 ml/l| 4 ml/l|
+| 5 |  | 1,3 ml/l| 4 ml/l|
+| 6 | 4 ml/l| 1,3 ml/l| 2 ml/l|
+| 7 | 4 ml/l| 1,3 ml/l| 2 ml/l|
+| 8 | 4 ml/l| 1,3 ml/l| 2 ml/l|
+| 9 | 4 ml/l| 1,3 ml/l| 2 ml/l|
+| 10 | 4 ml/l| 2,6 ml/l|  |
+| 11 | 4 ml/l| 2,6 ml/l|  |
+
+## Advanced - Terre ##
+
+| **Semaine** | **Bloom** | **Catalyst** | **Grow** | **Meta-K** | **MicroBlast** |
+|:------------|:----------|:-------------|:---------|:-----------|:---------------|
+| 1 | 1,3 ml/l| 0,7 ml/l| 2 ml/l|  | 0,7 ml/l|
+| 2 |  | 1,3 ml/l| 4 ml/l| 1 ml/l| 1,3 ml/l|
+| 3 |  | 1,3 ml/l| 4 ml/l| 1 ml/l| 1,3 ml/l|
+| 4 |  | 1,3 ml/l| 4 ml/l| 1 ml/l| 1,3 ml/l|
+| 5 |  | 1,3 ml/l| 4 ml/l| 1 ml/l| 1,3 ml/l|
+| 6 | 4 ml/l| 1,3 ml/l| 2 ml/l| 0,3 ml/l| 1,3 ml/l|
+| 7 | 4 ml/l| 1,3 ml/l| 2 ml/l| 0,3 ml/l| 1,3 ml/l|
+| 8 | 4 ml/l| 1,3 ml/l| 2 ml/l| 0,3 ml/l| 1,3 ml/l|
+| 9 | 4 ml/l| 1,3 ml/l| 2 ml/l| 0,3 ml/l| 1,3 ml/l|
+| 10 | 4 ml/l| 2,6 ml/l|  | 1,3 ml/l| 1,3 ml/l|
+| 11 | 4 ml/l| 2,6 ml/l|  | 1,3 ml/l| 1,3 ml/l|
+
+## Advanced Plus - Terre ##
+
+| **Semaine** | **Big Bloomin Guano** | **Bloom** | **Catalyst** | **Grow** | **Meta-K** | **MicroBlast** |
+|:------------|:----------------------|:----------|:-------------|:---------|:-----------|:---------------|
+| 1 | 0,7 ml/l| 0,7 ml/l| 0,7 ml/l| 2 ml/l|  | 0,7 ml/l|
+| 2 | 0,7 ml/l|  | 1,3 ml/l| 4 ml/l| 1 ml/l| 1,3 ml/l|
+| 3 | 0,7 ml/l|  | 1,3 ml/l| 4 ml/l| 1 ml/l| 1,3 ml/l|
+| 4 | 0,7 ml/l|  | 1,3 ml/l| 4 ml/l| 1 ml/l| 1,3 ml/l|
+| 5 | 0,7 ml/l|  | 1,3 ml/l| 4 ml/l| 1 ml/l| 1,3 ml/l|
+| 6 | 2 ml/l| 2 ml/l| 2 ml/l| 2 ml/l| 0,3 ml/l| 1,3 ml/l|
+| 7 | 2 ml/l| 2 ml/l| 2 ml/l| 2 ml/l| 0,3 ml/l| 1,3 ml/l|
+| 8 | 2 ml/l| 2 ml/l| 2 ml/l| 2 ml/l| 0,3 ml/l| 1,3 ml/l|
+| 9 | 2 ml/l| 2 ml/l| 2 ml/l| 2 ml/l| 0,3 ml/l| 1,3 ml/l|
+| 10 | 1,3 ml/l| 2,6 ml/l| 1,3 ml/l|  | 1,3 ml/l| 1,3 ml/l|
+| 11 | 1,3 ml/l| 2,6 ml/l| 1,3 ml/l|  | 1,3 ml/l| 1,3 ml/l|
+
+## Sugar Peak Basic - Hydro ##
+
+| **Semaine** | **Sugar peak Flowering** | **Sugar peak Vegetative** |
+|:------------|:-------------------------|:--------------------------|
+| 1 |  | 1,3 ml/l|
+| 2 |  | 5,3 ml/l|
+| 3 |  | 5,3 ml/l|
+| 4 |  | 5,3 ml/l|
+| 5 |  | 5,3 ml/l|
+| 6 | 7,9 ml/l|  |
+| 7 | 7,9 ml/l|  |
+| 8 | 7,9 ml/l|  |
+| 9 | 7,9 ml/l|  |
+| 10 | 2,7 ml/l|  |
+| 11 | 2,7 ml/l|  |
+
+## Sugar Peak Intermediate - Hydro ##
+
+| **Semaine** | **Sugar peak Flowering** | **Sugar peak Grande Finale** | **Sugar peak Vegetative** |
+|:------------|:-------------------------|:-----------------------------|:--------------------------|
+| 1 |  |  | 1,3 ml/l|
+| 2 |  |  | 5,3 ml/l|
+| 3 |  |  | 5,3 ml/l|
+| 4 |  |  | 5,3 ml/l|
+| 5 |  |  | 5,3 ml/l|
+| 6 | 7,9 ml/l|  |  |
+| 7 | 7,9 ml/l|  |  |
+| 8 | 7,9 ml/l|  |  |
+| 9 | 7,9 ml/l|  |  |
+| 10 |  | 5,3 ml/l|  |
+| 11 |  | 5,3 ml/l|  |
+
+## Sugar Peak Advanced - Hydro ##
+
+| **Semaine** | **Sugar peak Briximus Maximus** | **Sugar peak Flowering** | **Sugar peak Grande Finale** | **Sugar peak Transition** | **Sugar peak Vegetative** |
+|:------------|:--------------------------------|:-------------------------|:-----------------------------|:--------------------------|:--------------------------|
+| 1 |  |  |  |  | 1,3 ml/l|
+| 2 |  |  |  |  | 5,3 ml/l|
+| 3 |  |  |  |  | 5,3 ml/l|
+| 4 |  |  |  |  | 5,3 ml/l|
+| 5 |  |  |  |  | 5,3 ml/l|
+| 6 |  |  |  | 5,3 ml/l|  |
+| 7 |  |  |  | 5,3 ml/l|  |
+| 8 |  | 7,9 ml/l|  |  |  |
+| 9 |  | 7,9 ml/l|  |  |  |
+| 10 | 15,9 ml/l|  | 5,3 ml/l|  |  |
+| 11 | 15,9 ml/l|  | 5,3 ml/l|  |  |
+
+## Hi-Brix - Hydro ##
+
+| **Semaine** | **Hi-Brix Bloom Part B** | **Hi-Brix Grow Part A** |
+|:------------|:-------------------------|:------------------------|
+| 1 | 1,3 ml/l| 2,7 ml/l|
+| 2 | 2,7 ml/l| 5,3 ml/l|
+| 3 | 2,7 ml/l| 5,3 ml/l|
+| 4 | 2,7 ml/l| 5,3 ml/l|
+| 5 | 4 ml/l| 4 ml/l|
+| 6 | 4 ml/l| 4 ml/l|
+| 7 | 5,3 ml/l| 2,7 ml/l|
+| 8 | 5,3 ml/l| 2,7 ml/l|
+| 9 | 5,3 ml/l| 2,7 ml/l|
+| 10 | 5,3 ml/l| 2,7 ml/l|
+| 11 | 8 ml/l|  |
+
+## Sweet And Heavy - Hydro ##
+
+| **Semaine** | **Sweet And Heavy Bloom** | **Sweet And Heavy Finish** | **Sweet And Heavy Grow** | **Sweet And Heavy Prime** |
+|:------------|:--------------------------|:---------------------------|:-------------------------|:--------------------------|
+| 1 | 0,7 ml/l|  | 2 ml/l| 1,3 ml/l|
+| 2 | 1,3 ml/l|  | 5,3 ml/l| 2,6 ml/l|
+| 3 | 1,3 ml/l|  | 5,3 ml/l| 2,6 ml/l|
+| 4 | 1,3 ml/l|  | 5,3 ml/l| 2,6 ml/l|
+| 5 | 1,3 ml/l|  | 5,3 ml/l| 2,6 ml/l|
+| 6 | 5,3 ml/l|  | 1,3 ml/l| 2,6 ml/l|
+| 7 | 5,3 ml/l|  | 1,3 ml/l| 2,6 ml/l|
+| 8 | 5,3 ml/l|  | 1,3 ml/l| 2,6 ml/l|
+| 9 | 5,3 ml/l|  | 1,3 ml/l| 2,6 ml/l|
+| 10 |  | 5,3 ml/l|  |  |
+| 11 |  | 5,3 ml/l|  |  |
+
+## SeaBlast - Hydro ##
+
+| **Semaine** | **SeaBlast Bloom** | **SeaBlast Grow** | **SeaBlast Transition** |
+|:------------|:-------------------|:------------------|:------------------------|
+| 1 |  | 0,33 ml/l|  |
+| 2 |  | 1,32 ml/l|  |
+| 3 |  | 1,32 ml/l|  |
+| 4 |  | 1,32 ml/l|  |
+| 5 |  |  | 1,32 ml/l|
+| 6 |  |  | 1,32 ml/l|
+| 7 |  |  | 1,32 ml/l|
+| 8 | 1,32 ml/l|  |  |
+| 9 | 1,32 ml/l|  |  |
+| 10 | 1,32 ml/l|  |  |
+| 11 | 1,32 ml/l|  |  |
+
+## Big Bloomin Guano - Hydro ##
+
+| **Semaine** | **Big Bloomin Guano** | **Catalyst** | **Grow** | **Meta-K** | **MicroBlast** |
+|:------------|:----------------------|:-------------|:---------|:-----------|:---------------|
+| 1 | 1,3 ml/l| 0,7 ml/l| 2 ml/l|  | 0,7 ml/l|
+| 2 |  | 1,3 ml/l| 4 ml/l| 1 ml/l| 1,3 ml/l|
+| 3 |  | 1,3 ml/l| 4 ml/l| 1 ml/l| 1,3 ml/l|
+| 4 |  | 1,3 ml/l| 4 ml/l| 1 ml/l| 1,3 ml/l|
+| 5 |  | 1,3 ml/l| 4 ml/l| 1 ml/l| 1,3 ml/l|
+| 6 | 5,9 ml/l| 1,3 ml/l| 2 ml/l| 0,3 ml/l| 1,3 ml/l|
+| 7 | 5,9 ml/l| 1,3 ml/l| 2 ml/l| 0,3 ml/l| 1,3 ml/l|
+| 8 | 5,9 ml/l| 1,3 ml/l| 2 ml/l| 0,3 ml/l| 1,3 ml/l|
+| 9 | 5,9 ml/l| 1,3 ml/l| 2 ml/l| 0,3 ml/l| 1,3 ml/l|
+| 10 | 4 ml/l| 2,6 ml/l|  | 1,3 ml/l| 1,3 ml/l|
+| 11 | 4 ml/l| 2,6 ml/l|  | 1,3 ml/l| 1,3 ml/l|
+
+# Advanced Nutrients #
+
+## Grow Micro Bloom Light Feed - Terre ##
+
+| **Semaine** | **B-52** | **Barricade** | **Big Bud** | **Bloom** | **Bud Blood** | **Carboload** | **Falc** | **Final Phase** | **Fulvic Acid** | **Grow** | **Humic Acid** | **Micro** | **Mother Earth Tea** | **Overdrive** | **Piranha** | **SensiZym** | **Voodoo Juice** |
+|:------------|:---------|:--------------|:------------|:----------|:--------------|:--------------|:---------|:----------------|:----------------|:---------|:---------------|:----------|:---------------------|:--------------|:------------|:-------------|:-----------------|
+| 1 | 2,5 ml/l| 0,15 ml/l|  | 0,24 ml/l|  |  |  |  | 1 ml/l| 1,2 ml/l| 1 ml/l| 1,2 ml/l| 2 ml/l|  | 0,3 g/l| 5 ml/l| 1,5 ml/l|
+| 2 | 2,5 ml/l| 0,15 ml/l|  | 0,24 ml/l|  |  |  |  | 1 ml/l| 1,2 ml/l| 1 ml/l| 1,2 ml/l| 2 ml/l|  | 0,3 g/l| 5 ml/l| 1,5 ml/l|
+| 3 | 2,5 ml/l| 0,15 ml/l|  | 0,24 ml/l|  |  |  |  | 1 ml/l| 1,2 ml/l| 1 ml/l| 1,2 ml/l| 2 ml/l|  | 0,3 g/l| 5 ml/l| 1,5 ml/l|
+| 4 |  | 0,1 ml/l|  | 1,25 ml/l| 0,5 g/l| 0,3 g/l|  |  | 1 ml/l| 1,25 ml/l| 1 ml/l| 1,25 ml/l| 1 ml/l|  | 0,3 g/l| 5 ml/l| 3 ml/l|
+| 5 |  | 0,11 ml/l| 0,32 g/l| 1,42 ml/l|  | 0,32 g/l|  |  | 1,07 ml/l| 1,42 ml/l| 1,07 ml/l| 1,42 ml/l| 1,07 ml/l|  | 0,32 g/l| 5,34 ml/l| 3,2 ml/l|
+| 6 | 3,4 ml/l| 0,11 ml/l| 0,34 g/l| 1,58 ml/l|  | 0,34 g/l|  |  | 1,13 ml/l| 1,58 ml/l| 1,13 ml/l| 1,58 ml/l| 1,13 ml/l|  |  | 5,67 ml/l|  |
+| 7 | 3,6 ml/l| 0,12 ml/l| 0,36 g/l| 1,75 ml/l|  | 0,36 g/l|  |  | 1,2 ml/l| 1,75 ml/l| 1,2 ml/l| 1,75 ml/l| 1,2 ml/l|  |  | 6 ml/l|  |
+| 8 | 3 ml/l| 0,1 ml/l|  | 1,5 ml/l|  | 0,3 g/l|  |  | 1 ml/l| 1,5 ml/l| 1 ml/l| 1,5 ml/l| 1 ml/l| 2 ml/l|  | 5 ml/l|  |
+| 9 | 2,4 ml/l| 0,08 ml/l|  | 1,25 ml/l|  | 0,24 g/l|  |  | 0,8 ml/l| 1,25 ml/l| 0,8 ml/l| 1,25 ml/l| 0,8 ml/l| 1,6 ml/l|  | 4 ml/l|  |
+| 10 | 2,4 ml/l| 0,08 ml/l|  | 1,25 ml/l|  | 0,24 g/l| 1 |  | 0,8 ml/l| 1,25 ml/l| 0,8 ml/l| 1,25 ml/l| 0,8 ml/l| 1,6 ml/l|  | 4 ml/l|  |
+| 11 | 2,4 ml/l| 0,08 ml/l|  | 1,25 ml/l|  | 0,24 g/l| 1 |  | 0,8 ml/l| 1,25 ml/l| 0,8 ml/l| 1,25 ml/l| 0,8 ml/l| 1,6 ml/l|  | 4 ml/l|  |
+| 12 |  |  |  |  |  |  |  | 2,5 ml/l|  |  |  |  |  |  |  |  |  |
+
+## Grow Micro Bloom Light Feed - Hydro ##
+
+| **Semaine** | **B-52** | **Barricade** | **Big Bud** | **Bloom** | **Bud Blood** | **Carboload** | **Falc** | **Final Phase** | **Fulvic Acid** | **Grow** | **Humic Acid** | **Micro** | **Mother Earth Tea** | **Overdrive** | **Piranha** | **SensiZym** | **Voodoo Juice** |
+|:------------|:---------|:--------------|:------------|:----------|:--------------|:--------------|:---------|:----------------|:----------------|:---------|:---------------|:----------|:---------------------|:--------------|:------------|:-------------|:-----------------|
+| 1 | 2,5 ml/l| 0,15 ml/l|  | 0,24 ml/l|  |  |  |  | 1 ml/l| 1,2 ml/l| 1 ml/l| 1,2 ml/l| 2 ml/l|  | 0,3 g/l| 5 ml/l| 1,5 ml/l|
+| 2 | 2,5 ml/l| 0,15 ml/l|  | 0,24 ml/l|  |  |  |  | 1 ml/l| 1,2 ml/l| 1 ml/l| 1,2 ml/l| 2 ml/l|  | 0,3 g/l| 5 ml/l| 1,5 ml/l|
+| 3 | 2,5 ml/l| 0,15 ml/l|  | 0,24 ml/l|  |  |  |  | 1 ml/l| 1,2 ml/l| 1 ml/l| 1,2 ml/l| 2 ml/l|  | 0,3 g/l| 5 ml/l| 1,5 ml/l|
+| 4 |  | 0,1 ml/l|  | 1,25 ml/l| 0,5 g/l| 0,3 g/l|  |  | 1 ml/l| 1,25 ml/l| 1 ml/l| 1,25 ml/l| 1 ml/l|  | 0,3 g/l| 5 ml/l| 3 ml/l|
+| 5 |  | 0,11 ml/l| 0,32 g/l| 1,42 ml/l|  | 0,32 g/l|  |  | 1,07 ml/l| 1,42 ml/l| 1,07 ml/l| 1,42 ml/l| 1,07 ml/l|  | 0,32 g/l| 5,34 ml/l| 3,2 ml/l|
+| 6 | 3,4 ml/l| 0,11 ml/l| 0,34 g/l| 1,58 ml/l|  | 0,34 g/l|  |  | 1,13 ml/l| 1,58 ml/l| 1,13 ml/l| 1,58 ml/l| 1,13 ml/l|  |  | 5,67 ml/l|  |
+| 7 | 3,6 ml/l| 0,12 ml/l| 0,36 g/l| 1,75 ml/l|  | 0,36 g/l|  |  | 1,2 ml/l| 1,75 ml/l| 1,2 ml/l| 1,75 ml/l| 1,2 ml/l|  |  | 6 ml/l|  |
+| 8 | 3 ml/l| 0,1 ml/l|  | 1,5 ml/l|  | 0,3 g/l|  |  | 1 ml/l| 1,5 ml/l| 1 ml/l| 1,5 ml/l| 1 ml/l| 2 ml/l|  | 5 ml/l|  |
+| 9 | 2,4 ml/l| 0,08 ml/l|  | 1,25 ml/l|  | 0,24 g/l|  |  | 0,8 ml/l| 1,25 ml/l| 0,8 ml/l| 1,25 ml/l| 0,8 ml/l| 1,6 ml/l|  | 4 ml/l|  |
+| 10 | 2,4 ml/l| 0,08 ml/l|  | 1,25 ml/l|  | 0,24 g/l| 1 |  | 0,8 ml/l| 1,25 ml/l| 0,8 ml/l| 1,25 ml/l| 0,8 ml/l| 1,6 ml/l|  | 4 ml/l|  |
+| 11 | 2,4 ml/l| 0,08 ml/l|  | 1,25 ml/l|  | 0,24 g/l| 1 |  | 0,8 ml/l| 1,25 ml/l| 0,8 ml/l| 1,25 ml/l| 0,8 ml/l| 1,6 ml/l|  | 4 ml/l|  |
+| 12 |  |  |  |  |  |  |  | 2,5 ml/l|  |  |  |  |  |  |  |  |  |
+
+## Grow Micro Medium Feed - Terre ##
+
+| **Semaine** | **B-52** | **Barricade** | **Big Bud** | **Bloom** | **Bud Blood** | **Carboload** | **Falc** | **Final Phase** | **Fulvic Acid** | **Grow** | **Humic Acid** | **Micro** | **Mother Earth Tea** | **Overdrive** | **Piranha** | **SensiZym** | **Voodoo Juice** |
+|:------------|:---------|:--------------|:------------|:----------|:--------------|:--------------|:---------|:----------------|:----------------|:---------|:---------------|:----------|:---------------------|:--------------|:------------|:-------------|:-----------------|
+| 1 | 2,5 ml/l| 0,15 ml/l|  | 0,24 ml/l|  |  |  |  | 1 ml/l| 1,2 ml/l| 1 ml/l| 1,2 ml/l| 2 ml/l|  | 0,3 g/l| 5 ml/l| 1,5 ml/l|
+| 2 | 2,5 ml/l| 0,15 ml/l|  | 0,24 ml/l|  |  |  |  | 1 ml/l| 1,2 ml/l| 1 ml/l| 1,2 ml/l| 2 ml/l|  | 0,3 g/l| 5 ml/l| 1,5 ml/l|
+| 3 | 2,5 ml/l| 0,15 ml/l|  | 0,24 ml/l|  |  |  |  | 1 ml/l| 1,2 ml/l| 1 ml/l| 1,2 ml/l| 2 ml/l|  | 0,3 g/l| 5 ml/l| 1,5 ml/l|
+| 4 |  | 0,1 ml/l|  | 1,25 ml/l| 0,5 g/l| 0,3 g/l|  |  | 1 ml/l| 1,25 ml/l| 1 ml/l| 1,25 ml/l| 1 ml/l|  | 0,3 g/l| 5 ml/l| 3 ml/l|
+| 5 |  | 0,12 ml/l| 0,36 g/l| 1,5 ml/l|  | 0,36 g/l|  |  | 1,2 ml/l| 1,5 ml/l| 1,2 ml/l| 1,5 ml/l| 1,2 ml/l|  | 0,36 g/l| 6 ml/l| 3,6 ml/l|
+| 6 | 4,2 ml/l| 0,14 ml/l| 0,42 g/l| 1,75 ml/l|  | 0,42 g/l|  |  | 1,4 ml/l| 1,75 ml/l| 1,4 ml/l| 1,75 ml/l| 1,4 ml/l|  |  | 7 ml/l|  |
+| 7 | 4,8 ml/l| 0,16 ml/l| 0,48 g/l| 2 ml/l|  | 0,48 g/l|  |  | 1,6 ml/l| 2 ml/l| 1,6 ml/l| 2 ml/l| 1,6 ml/l|  |  | 8 ml/l|  |
+| 8 | 4,2 ml/l| 0,14 ml/l|  | 1,75 ml/l|  | 0,42 g/l|  |  | 1,4 ml/l| 1,75 ml/l| 1,4 ml/l| 1,75 ml/l| 1,4 ml/l| 2,8 ml/l|  | 7 ml/l|  |
+| 9 | 3,6 ml/l| 0,12 ml/l|  | 1,5 ml/l|  | 0,36 g/l|  |  | 1,2 ml/l| 1,5 ml/l| 1,2 ml/l| 1,5 ml/l| 1,2 ml/l| 2,4 ml/l|  | 6 ml/l|  |
+| 10 | 3,6 ml/l| 0,12 ml/l|  | 1,5 ml/l|  | 0,36 g/l| 1 |  | 1,2 ml/l| 1,5 ml/l| 1,2 ml/l| 1,5 ml/l| 1,2 ml/l| 2,4 ml/l|  | 5 ml/l|  |
+| 11 | 3,6 ml/l| 0,12 ml/l|  | 1,5 ml/l|  | 0,36 g/l| 1 |  | 1,2 ml/l| 1,5 ml/l| 1,2 ml/l| 1,5 ml/l| 1,2 ml/l| 2,4 ml/l|  | 5 ml/l|  |
+| 12 |  |  |  |  |  |  |  | 2,5 ml/l|  |  |  |  |  |  |  |  |  |
+
+## Grow Micro Medium Feed - Hydro ##
+
+| **Semaine** | **B-52** | **Barricade** | **Big Bud** | **Bloom** | **Bud Blood** | **Carboload** | **Falc** | **Final Phase** | **Fulvic Acid** | **Grow** | **Humic Acid** | **Micro** | **Mother Earth Tea** | **Overdrive** | **Piranha** | **SensiZym** | **Voodoo Juice** |
+|:------------|:---------|:--------------|:------------|:----------|:--------------|:--------------|:---------|:----------------|:----------------|:---------|:---------------|:----------|:---------------------|:--------------|:------------|:-------------|:-----------------|
+| 1 | 2,5 ml/l| 0,15 ml/l|  | 0,24 ml/l|  |  |  |  | 1 ml/l| 1,2 ml/l| 1 ml/l| 1,2 ml/l| 2 ml/l|  | 0,3 g/l| 5 ml/l| 1,5 ml/l|
+| 2 | 2,5 ml/l| 0,15 ml/l|  | 0,24 ml/l|  |  |  |  | 1 ml/l| 1,2 ml/l| 1 ml/l| 1,2 ml/l| 2 ml/l|  | 0,3 g/l| 5 ml/l| 1,5 ml/l|
+| 3 | 2,5 ml/l| 0,15 ml/l|  | 0,24 ml/l|  |  |  |  | 1 ml/l| 1,2 ml/l| 1 ml/l| 1,2 ml/l| 2 ml/l|  | 0,3 g/l| 5 ml/l| 1,5 ml/l|
+| 4 |  | 0,1 ml/l|  | 1,25 ml/l| 0,5 g/l| 0,3 g/l|  |  | 1 ml/l| 1,25 ml/l| 1 ml/l| 1,25 ml/l| 1 ml/l|  | 0,3 g/l| 5 ml/l| 3 ml/l|
+| 5 |  | 0,12 ml/l| 0,36 g/l| 1,5 ml/l|  | 0,36 g/l|  |  | 1,2 ml/l| 1,5 ml/l| 1,2 ml/l| 1,5 ml/l| 1,2 ml/l|  | 0,36 g/l| 6 ml/l| 3,6 ml/l|
+| 6 | 4,2 ml/l| 0,14 ml/l| 0,42 g/l| 1,75 ml/l|  | 0,42 g/l|  |  | 1,4 ml/l| 1,75 ml/l| 1,4 ml/l| 1,75 ml/l| 1,4 ml/l|  |  | 7 ml/l|  |
+| 7 | 4,8 ml/l| 0,16 ml/l| 0,48 g/l| 2 ml/l|  | 0,48 g/l|  |  | 1,6 ml/l| 2 ml/l| 1,6 ml/l| 2 ml/l| 1,6 ml/l|  |  | 8 ml/l|  |
+| 8 | 4,2 ml/l| 0,14 ml/l|  | 1,75 ml/l|  | 0,42 g/l|  |  | 1,4 ml/l| 1,75 ml/l| 1,4 ml/l| 1,75 ml/l| 1,4 ml/l| 2,8 ml/l|  | 7 ml/l|  |
+| 9 | 3,6 ml/l| 0,12 ml/l|  | 1,5 ml/l|  | 0,36 g/l|  |  | 1,2 ml/l| 1,5 ml/l| 1,2 ml/l| 1,5 ml/l| 1,2 ml/l| 2,4 ml/l|  | 6 ml/l|  |
+| 10 | 3,6 ml/l| 0,12 ml/l|  | 1,5 ml/l|  | 0,36 g/l| 1 |  | 1,2 ml/l| 1,5 ml/l| 1,2 ml/l| 1,5 ml/l| 1,2 ml/l| 2,4 ml/l|  | 5 ml/l|  |
+| 11 | 3,6 ml/l| 0,12 ml/l|  | 1,5 ml/l|  | 0,36 g/l| 1 |  | 1,2 ml/l| 1,5 ml/l| 1,2 ml/l| 1,5 ml/l| 1,2 ml/l| 2,4 ml/l|  | 5 ml/l|  |
+| 12 |  |  |  |  |  |  |  | 2,5 ml/l|  |  |  |  |  |  |  |  |  |
+
+## Grow Micro Heavy Feed - Terre ##
+
+| **Semaine** | **B-52** | **Barricade** | **Big Bud** | **Bloom** | **Bud Blood** | **Carboload** | **Falc** | **Final Phase** | **Fulvic Acid** | **Grow** | **Humic Acid** | **Micro** | **Mother Earth Tea** | **Overdrive** | **Piranha** | **SensiZym** | **Voodoo Juice** |
+|:------------|:---------|:--------------|:------------|:----------|:--------------|:--------------|:---------|:----------------|:----------------|:---------|:---------------|:----------|:---------------------|:--------------|:------------|:-------------|:-----------------|
+| 1 | 2,5 ml/l| 0,15 ml/l|  | 0,24 ml/l|  |  |  |  | 1 ml/l| 1,2 ml/l| 1 ml/l| 1,2 ml/l| 2 ml/l|  | 0,3 g/l| 5 ml/l| 1,5 ml/l|
+| 2 | 2,5 ml/l| 0,15 ml/l|  | 0,24 ml/l|  |  |  |  | 1 ml/l| 1,2 ml/l| 1 ml/l| 1,2 ml/l| 2 ml/l|  | 0,3 g/l| 5 ml/l| 1,5 ml/l|
+| 3 | 2,5 ml/l| 0,15 ml/l|  | 0,24 ml/l|  |  |  |  | 1 ml/l| 1,2 ml/l| 1 ml/l| 1,2 ml/l| 2 ml/l|  | 0,3 g/l| 5 ml/l| 1,5 ml/l|
+| 4 |  | 0,1 ml/l|  | 1,25 ml/l| 0,5 g/l| 0,3 g/l|  |  | 1 ml/l| 1,25 ml/l| 1 ml/l| 1,25 ml/l| 1 ml/l|  | 0,3 g/l| 5 ml/l| 3 ml/l|
+| 5 |  | 0,13 ml/l| 0,4 g/l| 1,67 ml/l|  | 0,4 g/l|  |  | 1,33 ml/l| 1,67 ml/l| 1,33 ml/l| 1,67 ml/l| 1,33 ml/l|  | 0,4 g/l| 6,67 ml/l| 4 ml/l|
+| 6 | 5 ml/l| 0,17 ml/l| 0,5 g/l| 2,08 ml/l|  | 0,5 g/l|  |  | 1,67 ml/l| 2,08 ml/l| 1,67 ml/l| 2,08 ml/l| 1,67 ml/l|  |  | 8,33 ml/l|  |
+| 7 | 6 ml/l| 0,2 ml/l| 0,6 g/l| 2,5 ml/l|  | 0,6 g/l|  |  | 2 ml/l| 2,5 ml/l| 2 ml/l| 2,5 ml/l| 2 ml/l|  |  | 10 ml/l|  |
+| 8 | 5,4 ml/l| 0,18 ml/l|  | 2,25 ml/l|  | 0,54 g/l|  |  | 1,8 ml/l| 2,25 ml/l| 1,8 ml/l| 2,25 ml/l| 1,8 ml/l| 3,6 ml/l|  | 9 ml/l|  |
+| 9 | 4,8 ml/l| 0,16 ml/l|  | 2 ml/l|  | 0,48 g/l|  |  | 1,6 ml/l| 2 ml/l| 1,6 ml/l| 2 ml/l| 1,6 ml/l| 3,2 ml/l|  | 8 ml/l|  |
+| 10 | 4,8 ml/l| 0,16 ml/l|  | 2 ml/l|  | 0,48 g/l| 1 |  | 1,6 ml/l| 2 ml/l| 1,6 ml/l| 2 ml/l| 1,6 ml/l| 3,2 ml/l|  | 8 ml/l|  |
+| 11 | 4,8 ml/l| 0,16 ml/l|  | 2 ml/l|  | 0,48 g/l| 1 |  | 1,6 ml/l| 2 ml/l| 1,6 ml/l| 2 ml/l| 1,6 ml/l| 3,2 ml/l|  | 8 ml/l|  |
+| 12 |  |  |  |  |  |  |  | 2,5 ml/l|  |  |  |  |  |  |  |  |  |
+
+## Grow Micro Heavy Feed - Hydro ##
+
+| **Semaine** | **B-52** | **Barricade** | **Big Bud** | **Bloom** | **Bud Blood** | **Carboload** | **Falc** | **Final Phase** | **Fulvic Acid** | **Grow** | **Humic Acid** | **Micro** | **Mother Earth Tea** | **Overdrive** | **Piranha** | **SensiZym** | **Voodoo Juice** |
+|:------------|:---------|:--------------|:------------|:----------|:--------------|:--------------|:---------|:----------------|:----------------|:---------|:---------------|:----------|:---------------------|:--------------|:------------|:-------------|:-----------------|
+| 1 | 2,5 ml/l| 0,15 ml/l|  | 0,24 ml/l|  |  |  |  | 1 ml/l| 1,2 ml/l| 1 ml/l| 1,2 ml/l| 2 ml/l|  | 0,3 g/l| 5 ml/l| 1,5 ml/l|
+| 2 | 2,5 ml/l| 0,15 ml/l|  | 0,24 ml/l|  |  |  |  | 1 ml/l| 1,2 ml/l| 1 ml/l| 1,2 ml/l| 2 ml/l|  | 0,3 g/l| 5 ml/l| 1,5 ml/l|
+| 3 | 2,5 ml/l| 0,15 ml/l|  | 0,24 ml/l|  |  |  |  | 1 ml/l| 1,2 ml/l| 1 ml/l| 1,2 ml/l| 2 ml/l|  | 0,3 g/l| 5 ml/l| 1,5 ml/l|
+| 4 |  | 0,1 ml/l|  | 1,25 ml/l| 0,5 g/l| 0,3 g/l|  |  | 1 ml/l| 1,25 ml/l| 1 ml/l| 1,25 ml/l| 1 ml/l|  | 0,3 g/l| 5 ml/l| 3 ml/l|
+| 5 |  | 0,13 ml/l| 0,4 g/l| 1,67 ml/l|  | 0,4 g/l|  |  | 1,33 ml/l| 1,67 ml/l| 1,33 ml/l| 1,67 ml/l| 1,33 ml/l|  | 0,4 g/l| 6,67 ml/l| 4 ml/l|
+| 6 | 5 ml/l| 0,17 ml/l| 0,5 g/l| 2,08 ml/l|  | 0,5 g/l|  |  | 1,67 ml/l| 2,08 ml/l| 1,67 ml/l| 2,08 ml/l| 1,67 ml/l|  |  | 8,33 ml/l|  |
+| 7 | 6 ml/l| 0,2 ml/l| 0,6 g/l| 2,5 ml/l|  | 0,6 g/l|  |  | 2 ml/l| 2,5 ml/l| 2 ml/l| 2,5 ml/l| 2 ml/l|  |  | 10 ml/l|  |
+| 8 | 5,4 ml/l| 0,18 ml/l|  | 2,25 ml/l|  | 0,54 g/l|  |  | 1,8 ml/l| 2,25 ml/l| 1,8 ml/l| 2,25 ml/l| 1,8 ml/l| 3,6 ml/l|  | 9 ml/l|  |
+| 9 | 4,8 ml/l| 0,16 ml/l|  | 2 ml/l|  | 0,48 g/l|  |  | 1,6 ml/l| 2 ml/l| 1,6 ml/l| 2 ml/l| 1,6 ml/l| 3,2 ml/l|  | 8 ml/l|  |
+| 10 | 4,8 ml/l| 0,16 ml/l|  | 2 ml/l|  | 0,48 g/l| 1 |  | 1,6 ml/l| 2 ml/l| 1,6 ml/l| 2 ml/l| 1,6 ml/l| 3,2 ml/l|  | 8 ml/l|  |
+| 11 | 4,8 ml/l| 0,16 ml/l|  | 2 ml/l|  | 0,48 g/l| 1 |  | 1,6 ml/l| 2 ml/l| 1,6 ml/l| 2 ml/l| 1,6 ml/l| 3,2 ml/l|  | 8 ml/l|  |
+| 12 |  |  |  |  |  |  |  | 2,5 ml/l|  |  |  |  |  |  |  |  |  |
+
+## Sensi Grow Light Feed - Terre ##
+
+| **Semaine** | **B-52** | **Barricade** | **Big Bud** | **Bud Blood** | **Carboload** | **Falc** | **Final Phase** | **Fulvic Acid** | **Humic Acid** | **Mother Earth Tea** | **Overdrive** | **Piranha** | **Sensi Bloom A** | **Sensi Bloom B** | **Sensi Grow A** | **Sensi Grow B** | **SensiZym** | **Voodoo Juice** |
+|:------------|:---------|:--------------|:------------|:--------------|:--------------|:---------|:----------------|:----------------|:---------------|:---------------------|:--------------|:------------|:------------------|:------------------|:-----------------|:-----------------|:-------------|:-----------------|
+| 1 | 2 ml/l|  |  |  |  |  |  |  |  |  |  |  |  |  | 4 ml/l| 4 ml/l|  | 2 ml/l|
+| 2 | 2 ml/l|  |  |  |  |  |  |  |  |  |  |  |  |  | 4 ml/l| 4 ml/l|  | 2 ml/l|
+| 3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 4 ml/l| 4 ml/l|  |  |
+| 4 |  | 0,1 ml/l|  | 0,5 g/l| 0,3 g/l|  |  | 1 ml/l| 1 ml/l| 1 ml/l|  | 0,3 g/l| 2 ml/l| 2 ml/l|  |  | 5 ml/l| 3 ml/l|
+| 5 |  | 0,11 ml/l| 0,32 g/l|  | 0,32 g/l|  |  | 1,07 ml/l| 1,07 ml/l| 1,07 ml/l|  | 0,32 g/l| 2,13 ml/l| 2,13 ml/l|  |  | 5,34 ml/l| 3,2 ml/l|
+| 6 | 3,4 ml/l| 0,11 ml/l| 0,34 g/l|  | 0,34 g/l|  |  | 1,13 ml/l| 1,13 ml/l| 1,13 ml/l|  |  | 2,27 ml/l| 2,27 ml/l|  |  | 5,67 ml/l|  |
+| 7 | 3,6 ml/l| 0,12 ml/l| 0,36 g/l|  | 0,36 g/l|  |  | 1,2 ml/l| 1,2 ml/l| 1,2 ml/l|  |  | 2,4 ml/l| 2,4 ml/l|  |  | 6 ml/l|  |
+| 8 | 3 ml/l| 0,1 ml/l|  |  | 0,3 g/l|  |  | 1 ml/l| 1 ml/l| 1 ml/l| 2 ml/l|  | 2 ml/l| 2 ml/l|  |  | 5 ml/l|  |
+| 9 | 2,4 ml/l| 0,08 ml/l|  |  | 0,24 g/l|  |  | 0,8 ml/l| 0,8 ml/l| 0,8 ml/l| 1,6 ml/l|  | 1,6 ml/l| 1,6 ml/l|  |  | 4 ml/l|  |
+| 10 | 2,4 ml/l| 0,08 ml/l|  |  | 0,24 g/l| 1 |  | 0,8 ml/l| 0,8 ml/l| 0,8 ml/l| 1,6 ml/l|  | 1,6 ml/l| 1,6 ml/l|  |  | 4 ml/l|  |
+| 11 | 2,4 ml/l| 0,08 ml/l|  |  | 0,24 g/l| 1 |  | 0,8 ml/l| 0,8 ml/l| 0,8 ml/l| 1,6 ml/l|  | 1,6 ml/l| 1,6 ml/l|  |  | 4 ml/l|  |
+| 12 |  |  |  |  |  |  | 2,5 ml/l|  |  |  |  |  |  |  |  |  |  |  |
+
+## Sensi Grow Light Feed - Hydro ##
+
+| **Semaine** | **B-52** | **Barricade** | **Big Bud** | **Bud Blood** | **Carboload** | **Falc** | **Final Phase** | **Fulvic Acid** | **Humic Acid** | **Mother Earth Tea** | **Overdrive** | **Piranha** | **Sensi Bloom A** | **Sensi Bloom B** | **Sensi Grow A** | **Sensi Grow B** | **SensiZym** | **Voodoo Juice** |
+|:------------|:---------|:--------------|:------------|:--------------|:--------------|:---------|:----------------|:----------------|:---------------|:---------------------|:--------------|:------------|:------------------|:------------------|:-----------------|:-----------------|:-------------|:-----------------|
+| 1 | 2 ml/l|  |  |  |  |  |  |  |  |  |  |  |  |  | 4 ml/l| 4 ml/l|  | 2 ml/l|
+| 2 | 2 ml/l|  |  |  |  |  |  |  |  |  |  |  |  |  | 4 ml/l| 4 ml/l|  | 2 ml/l|
+| 3 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 4 ml/l| 4 ml/l|  |  |
+| 4 |  | 0,1 ml/l|  | 0,5 g/l| 0,3 g/l|  |  | 1 ml/l| 1 ml/l| 1 ml/l|  | 0,3 g/l| 2 ml/l| 2 ml/l|  |  | 5 ml/l| 3 ml/l|
+| 5 |  | 0,11 ml/l| 0,32 g/l|  | 0,32 g/l|  |  | 1,07 ml/l| 1,07 ml/l| 1,07 ml/l|  | 0,32 g/l| 2,13 ml/l| 2,13 ml/l|  |  | 5,34 ml/l| 3,2 ml/l|
+| 6 | 3,4 ml/l| 0,11 ml/l| 0,34 g/l|  | 0,34 g/l|  |  | 1,13 ml/l| 1,13 ml/l| 1,13 ml/l|  |  | 2,27 ml/l| 2,27 ml/l|  |  | 5,67 ml/l|  |
+| 7 | 3,6 ml/l| 0,12 ml/l| 0,36 g/l|  | 0,36 g/l|  |  | 1,2 ml/l| 1,2 ml/l| 1,2 ml/l|  |  | 2,4 ml/l| 2,4 ml/l|  |  | 6 ml/l|  |
+| 8 | 3 ml/l| 0,1 ml/l|  |  | 0,3 g/l|  |  | 1 ml/l| 1 ml/l| 1 ml/l| 2 ml/l|  | 2 ml/l| 2 ml/l|  |  | 5 ml/l|  |
+| 9 | 2,4 ml/l| 0,08 ml/l|  |  | 0,24 g/l|  |  | 0,8 ml/l| 0,8 ml/l| 0,8 ml/l| 1,6 ml/l|  | 1,6 ml/l| 1,6 ml/l|  |  | 4 ml/l|  |
+| 10 | 2,4 ml/l| 0,08 ml/l|  |  | 0,24 g/l| 1 |  | 0,8 ml/l| 0,8 ml/l| 0,8 ml/l| 1,6 ml/l|  | 1,6 ml/l| 1,6 ml/l|  |  | 4 ml/l|  |
+| 11 | 2,4 ml/l| 0,08 ml/l|  |  | 0,24 g/l| 1 |  | 0,8 ml/l| 0,8 ml/l| 0,8 ml/l| 1,6 ml/l|  | 1,6 ml/l| 1,6 ml/l|  |  | 4 ml/l|  |
+| 12 |  |  |  |  |  |  | 2,5 ml/l|  |  |  |  |  |  |  |  |  |  |  |
+
+## Sensi Grow Medium Feed - Terre ##
+
+| **Semaine** | **B-52** | **Barricade** | **Big Bud** | **Bud Blood** | **Carboload** | **Falc** | **Final Phase** | **Fulvic Acid** | **Humic Acid** | **Mother Earth Tea** | **Overdrive** | **Piranha** | **Sensi Bloom A** | **Sensi Bloom B** | **Sensi Grow A** | **Sensi Grow B** | **SensiZym** | **Voodoo Juice** |
+|:------------|:---------|:--------------|:------------|:--------------|:--------------|:---------|:----------------|:----------------|:---------------|:---------------------|:--------------|:------------|:------------------|:------------------|:-----------------|:-----------------|:-------------|:-----------------|
+| 1 | 2,5 ml/l| 0,15 ml/l|  |  |  |  |  | 1 ml/l| 1 ml/l| 2 ml/l|  | 0,3 g/l|  |  | 4 ml/l| 4 ml/l| 5 ml/l| 1,5 ml/l|
+| 2 | 2,5 ml/l| 0,15 ml/l|  |  |  |  |  | 1 ml/l| 1 ml/l| 2 ml/l|  | 0,3 g/l|  |  | 4 ml/l| 4 ml/l| 5 ml/l| 1,5 ml/l|
+| 3 | 2,5 ml/l| 0,15 ml/l|  |  |  |  |  | 1 ml/l| 1 ml/l| 2 ml/l|  | 0,3 g/l|  |  | 4 ml/l| 4 ml/l| 5 ml/l| 1,5 ml/l|
+| 4 |  | 0,1 ml/l|  | 0,5 g/l| 0,3 g/l|  |  | 1 ml/l| 1 ml/l| 1 ml/l|  | 0,3 g/l| 2 ml/l| 2 ml/l|  |  | 5 ml/l| 3 ml/l|
+| 5 |  | 0,12 ml/l| 0,36 g/l|  | 0,36 g/l|  |  | 1,2 ml/l| 1,2 ml/l| 1,2 ml/l|  | 0,36 g/l| 2,4 ml/l| 2,4 ml/l|  |  | 6 ml/l| 3,6 ml/l|
+| 6 | 4,2 ml/l| 0,14 ml/l| 0,42 g/l|  | 0,42 g/l|  |  | 1,4 ml/l| 1,4 ml/l| 1,4 ml/l|  |  | 2,8 ml/l| 2,8 ml/l|  |  | 7 ml/l|  |
+| 7 | 4,8 ml/l| 0,16 ml/l| 0,48 g/l|  | 0,48 g/l|  |  | 1,6 ml/l| 1,6 ml/l| 1,6 ml/l|  |  | 3,2 ml/l| 3,2 ml/l|  |  | 8 ml/l|  |
+| 8 | 4,2 ml/l| 0,14 ml/l|  |  | 0,42 g/l|  |  | 1,4 ml/l| 1,4 ml/l| 1,4 ml/l| 2,8 ml/l|  | 2,8 ml/l| 2,8 ml/l|  |  | 7 ml/l|  |
+| 9 | 3,6 ml/l| 0,12 ml/l|  |  | 0,36 g/l|  |  | 1,2 ml/l| 1,2 ml/l| 1,2 ml/l| 2,4 ml/l|  | 2,4 ml/l| 2,4 ml/l|  |  | 6 ml/l|  |
+| 10 | 3,6 ml/l| 0,12 ml/l|  |  | 0,36 g/l| 1 |  | 1,2 ml/l| 1,2 ml/l| 1,2 ml/l| 2,4 ml/l|  | 2,4 ml/l| 2,4 ml/l|  |  | 5 ml/l|  |
+| 11 | 3,6 ml/l| 0,12 ml/l|  |  | 0,36 g/l| 1 |  | 1,2 ml/l| 1,2 ml/l| 1,2 ml/l| 2,4 ml/l|  | 2,4 ml/l| 2,4 ml/l|  |  | 5 ml/l|  |
+| 12 |  |  |  |  |  |  | 2,5 ml/l|  |  |  |  |  |  |  |  |  |  |  |
+
+## Sensi Grow Medium Feed - Hydro ##
+
+| **Semaine** | **B-52** | **Barricade** | **Big Bud** | **Bud Blood** | **Carboload** | **Falc** | **Final Phase** | **Fulvic Acid** | **Humic Acid** | **Mother Earth Tea** | **Overdrive** | **Piranha** | **Sensi Bloom A** | **Sensi Bloom B** | **Sensi Grow A** | **Sensi Grow B** | **SensiZym** | **Voodoo Juice** |
+|:------------|:---------|:--------------|:------------|:--------------|:--------------|:---------|:----------------|:----------------|:---------------|:---------------------|:--------------|:------------|:------------------|:------------------|:-----------------|:-----------------|:-------------|:-----------------|
+| 1 | 2,5 ml/l| 0,15 ml/l|  |  |  |  |  | 1 ml/l| 1 ml/l| 2 ml/l|  | 0,3 g/l|  |  | 4 ml/l| 4 ml/l| 5 ml/l| 1,5 ml/l|
+| 2 | 2,5 ml/l| 0,15 ml/l|  |  |  |  |  | 1 ml/l| 1 ml/l| 2 ml/l|  | 0,3 g/l|  |  | 4 ml/l| 4 ml/l| 5 ml/l| 1,5 ml/l|
+| 3 | 2,5 ml/l| 0,15 ml/l|  |  |  |  |  | 1 ml/l| 1 ml/l| 2 ml/l|  | 0,3 g/l|  |  | 4 ml/l| 4 ml/l| 5 ml/l| 1,5 ml/l|
+| 4 |  | 0,1 ml/l|  | 0,5 g/l| 0,3 g/l|  |  | 1 ml/l| 1 ml/l| 1 ml/l|  | 0,3 g/l| 2 ml/l| 2 ml/l|  |  | 5 ml/l| 3 ml/l|
+| 5 |  | 0,12 ml/l| 0,36 g/l|  | 0,36 g/l|  |  | 1,2 ml/l| 1,2 ml/l| 1,2 ml/l|  | 0,36 g/l| 2,4 ml/l| 2,4 ml/l|  |  | 6 ml/l| 3,6 ml/l|
+| 6 | 4,2 ml/l| 0,14 ml/l| 0,42 g/l|  | 0,42 g/l|  |  | 1,4 ml/l| 1,4 ml/l| 1,4 ml/l|  |  | 2,8 ml/l| 2,8 ml/l|  |  | 7 ml/l|  |
+| 7 | 4,8 ml/l| 0,16 ml/l| 0,48 g/l|  | 0,48 g/l|  |  | 1,6 ml/l| 1,6 ml/l| 1,6 ml/l|  |  | 3,2 ml/l| 3,2 ml/l|  |  | 8 ml/l|  |
+| 8 | 4,2 ml/l| 0,14 ml/l|  |  | 0,42 g/l|  |  | 1,4 ml/l| 1,4 ml/l| 1,4 ml/l| 2,8 ml/l|  | 2,8 ml/l| 2,8 ml/l|  |  | 7 ml/l|  |
+| 9 | 3,6 ml/l| 0,12 ml/l|  |  | 0,36 g/l|  |  | 1,2 ml/l| 1,2 ml/l| 1,2 ml/l| 2,4 ml/l|  | 2,4 ml/l| 2,4 ml/l|  |  | 6 ml/l|  |
+| 10 | 3,6 ml/l| 0,12 ml/l|  |  | 0,36 g/l| 1 |  | 1,2 ml/l| 1,2 ml/l| 1,2 ml/l| 2,4 ml/l|  | 2,4 ml/l| 2,4 ml/l|  |  | 5 ml/l|  |
+| 11 | 3,6 ml/l| 0,12 ml/l|  |  | 0,36 g/l| 1 |  | 1,2 ml/l| 1,2 ml/l| 1,2 ml/l| 2,4 ml/l|  | 2,4 ml/l| 2,4 ml/l|  |  | 5 ml/l|  |
+| 12 |  |  |  |  |  |  | 2,5 ml/l|  |  |  |  |  |  |  |  |  |  |  |
+
+## Sensi Grow Heavy Feed - Terre ##
+
+| **Semaine** | **B-52** | **Barricade** | **Big Bud** | **Bud Blood** | **Carboload** | **Falc** | **Final Phase** | **Fulvic Acid** | **Humic Acid** | **Mother Earth Tea** | **Overdrive** | **Piranha** | **Sensi Bloom A** | **Sensi Bloom B** | **Sensi Grow A** | **Sensi Grow B** | **SensiZym** | **Voodoo Juice** |
+|:------------|:---------|:--------------|:------------|:--------------|:--------------|:---------|:----------------|:----------------|:---------------|:---------------------|:--------------|:------------|:------------------|:------------------|:-----------------|:-----------------|:-------------|:-----------------|
+| 1 | 2,5 ml/l| 0,15 ml/l|  |  |  |  |  | 1 ml/l| 1 ml/l| 2 ml/l|  | 0,3 g/l|  |  | 4 ml/l| 4 ml/l| 5 ml/l| 1,5 ml/l|
+| 2 | 2,5 ml/l| 0,15 ml/l|  |  |  |  |  | 1 ml/l| 1 ml/l| 2 ml/l|  | 0,3 g/l|  |  | 4 ml/l| 4 ml/l| 5 ml/l| 1,5 ml/l|
+| 3 | 2,5 ml/l| 0,15 ml/l|  |  |  |  |  | 1 ml/l| 1 ml/l| 2 ml/l|  | 0,3 g/l|  |  | 4 ml/l| 4 ml/l| 5 ml/l| 1,5 ml/l|
+| 4 |  | 0,1 ml/l|  | 0,5 g/l| 0,3 g/l|  |  | 1 ml/l| 1 ml/l| 1 ml/l|  | 0,3 g/l| 2,67 ml/l| 2,67 ml/l|  |  | 5 ml/l| 3 ml/l|
+| 5 |  | 0,13 ml/l| 0,4 g/l|  | 0,4 g/l|  |  | 1,33 ml/l| 1,33 ml/l| 1,33 ml/l|  | 0,4 g/l| 3,33 ml/l| 3,33 ml/l|  |  | 6,67 ml/l| 4 ml/l|
+| 6 | 5 ml/l| 0,17 ml/l| 0,5 g/l|  | 0,5 g/l|  |  | 1,67 ml/l| 1,67 ml/l| 1,67 ml/l|  |  | 4 ml/l| 4 ml/l|  |  | 8,33 ml/l|  |
+| 7 | 6 ml/l| 0,2 ml/l| 0,6 g/l|  | 0,6 g/l|  |  | 2 ml/l| 2 ml/l| 2 ml/l|  |  | 3,6 ml/l| 3,6 ml/l|  |  | 10 ml/l|  |
+| 8 | 5,4 ml/l| 0,18 ml/l|  |  | 0,54 g/l|  |  | 1,8 ml/l| 1,8 ml/l| 1,8 ml/l| 3,6 ml/l|  | 3,2 ml/l| 3,2 ml/l|  |  | 9 ml/l|  |
+| 9 | 4,8 ml/l| 0,16 ml/l|  |  | 0,48 g/l|  |  | 1,6 ml/l| 1,6 ml/l| 1,6 ml/l| 3,2 ml/l|  | 3,2 ml/l| 3,2 ml/l|  |  | 8 ml/l|  |
+| 10 | 4,8 ml/l| 0,16 ml/l|  |  | 0,48 g/l| 1 |  | 1,6 ml/l| 1,6 ml/l| 1,6 ml/l| 3,2 ml/l|  | 3,2 ml/l| 3,2 ml/l|  |  | 8 ml/l|  |
+| 11 | 4,8 ml/l| 0,16 ml/l|  |  | 0,48 g/l| 1 |  | 1,6 ml/l| 1,6 ml/l| 1,6 ml/l| 3,2 ml/l|  |  |  |  |  | 8 ml/l|  |
+| 12 |  |  |  |  |  |  | 2,5 ml/l|  |  |  |  |  |  |  |  |  |  |  |
+
+## Sensi Grow Heavy Feed - Hydro ##
+
+| **Semaine** | **B-52** | **Barricade** | **Big Bud** | **Bud Blood** | **Carboload** | **Falc** | **Final Phase** | **Fulvic Acid** | **Humic Acid** | **Mother Earth Tea** | **Overdrive** | **Piranha** | **Sensi Grow A** | **Sensi Grow B** | **SensiZym** | **Voodoo Juice** |
+|:------------|:---------|:--------------|:------------|:--------------|:--------------|:---------|:----------------|:----------------|:---------------|:---------------------|:--------------|:------------|:-----------------|:-----------------|:-------------|:-----------------|
+| 1 | 2,5 ml/l| 0,15 ml/l|  |  |  |  |  | 1 ml/l| 1 ml/l| 2 ml/l|  | 0,3 g/l| 4 ml/l| 4 ml/l| 5 ml/l| 1,5 ml/l|
+| 2 | 2,5 ml/l| 0,15 ml/l|  |  |  |  |  | 1 ml/l| 1 ml/l| 2 ml/l|  | 0,3 g/l| 4 ml/l| 4 ml/l| 5 ml/l| 1,5 ml/l|
+| 3 | 2,5 ml/l| 0,15 ml/l|  |  |  |  |  | 1 ml/l| 1 ml/l| 2 ml/l|  | 0,3 g/l| 4 ml/l| 4 ml/l| 5 ml/l| 1,5 ml/l|
+| 4 |  | 0,1 ml/l|  | 0,5 g/l| 0,3 g/l|  |  | 1 ml/l| 1 ml/l| 1 ml/l|  | 0,3 g/l|  |  | 5 ml/l| 3 ml/l|
+| 5 |  | 0,13 ml/l| 0,4 g/l|  | 0,4 g/l|  |  | 1,33 ml/l| 1,33 ml/l| 1,33 ml/l|  | 0,4 g/l|  |  | 6,67 ml/l| 4 ml/l|
+| 6 | 5 ml/l| 0,17 ml/l| 0,5 g/l|  | 0,5 g/l|  |  | 1,67 ml/l| 1,67 ml/l| 1,67 ml/l|  |  |  |  | 8,33 ml/l|  |
+| 7 | 6 ml/l| 0,2 ml/l| 0,6 g/l|  | 0,6 g/l|  |  | 2 ml/l| 2 ml/l| 2 ml/l|  |  |  |  | 10 ml/l|  |
+| 8 | 5,4 ml/l| 0,18 ml/l|  |  | 0,54 g/l|  |  | 1,8 ml/l| 1,8 ml/l| 1,8 ml/l| 3,6 ml/l|  |  |  | 9 ml/l|  |
+| 9 | 4,8 ml/l| 0,16 ml/l|  |  | 0,48 g/l|  |  | 1,6 ml/l| 1,6 ml/l| 1,6 ml/l| 3,2 ml/l|  |  |  | 8 ml/l|  |
+| 10 | 4,8 ml/l| 0,16 ml/l|  |  | 0,48 g/l| 1 |  | 1,6 ml/l| 1,6 ml/l| 1,6 ml/l| 3,2 ml/l|  |  |  | 8 ml/l|  |
+| 11 | 4,8 ml/l| 0,16 ml/l|  |  | 0,48 g/l| 1 |  | 1,6 ml/l| 1,6 ml/l| 1,6 ml/l| 3,2 ml/l|  |  |  | 8 ml/l|  |
+| 12 |  |  |  |  |  |  | 2,5 ml/l|  |  |  |  |  |  |  |  |  |
+
+# Canna #
+
+Source : [Schéma de culture](http://www.canna.com/)
+
+## Aqua - Hydro ##
+
+| **Semaine** | **EC** | **Aqua Flores** | **Aqua Vega** | **CannaBoost** | **CannaZym** | **PK 13/14** | **Rhizotonic** |
+|:------------|:-------|:----------------|:--------------|:---------------|:-------------|:-------------|:---------------|
+| 1 | 1,1 |  | 2 ml/l|  |  |  | 4 ml/l|
+| 2 | 1,6 |  | 2,5 ml/l|  | 2,5 ml/l|  | 1 ml/l|
+| 3 | 1,6 |  | 2,5 ml/l|  | 2,5 ml/l|  | 1 ml/l|
+| 4 | 1,3 | 3,5 ml/l|  | 2 ml/l| 2,5 ml/l|  | 0,5 ml/l|
+| 5 | 1,42 | 3,5 ml/l|  | 2,25 ml/l| 2,5 ml/l|  | 0,5 ml/l|
+| 6 | 1,54 | 3 ml/l|  | 2,5 ml/l| 2,5 ml/l| 1,5 ml/l| 0,5 ml/l|
+| 7 | 1,66 | 3 ml/l|  | 2,75 ml/l| 2,5 ml/l|  | 0,5 ml/l|
+| 8 | 1,78 | 3 ml/l|  | 3,25 ml/l| 2,5 ml/l|  | 0,5 ml/l|
+| 9 | 1,9 | 3 ml/l|  | 3,5 ml/l| 2,5 ml/l|  | 0,5 ml/l|
+| 10 | 0 | 2,5 ml/l|  | 3,75 ml/l| 2,5 ml/l|  |  |
+| 11 | 0 | 2,5 ml/l|  | 4 ml/l| 2,5 ml/l|  |  |
+
+## Hydro - Hydro ##
+
+| **Semaine** | **EC** | **Aqua Flores** | **CannaBoost** | **CannaZym** | **Hydro Flores** | **Hydro Vega** | **PK 13/14** | **Rhizotonic** |
+|:------------|:-------|:----------------|:---------------|:-------------|:-----------------|:---------------|:-------------|:---------------|
+| 1 | 1,1 |  |  |  |  | 2 ml/l|  | 4 ml/l|
+| 2 | 1,6 |  |  | 2,5 ml/l|  | 3 ml/l|  | 1 ml/l|
+| 3 | 1,6 |  |  | 2,5 ml/l|  | 3 ml/l|  | 1 ml/l|
+| 4 | 1,3 |  | 2 ml/l| 2,5 ml/l| 3,5 ml/l|  |  | 0,5 ml/l|
+| 5 | 1,42 |  | 2,25 ml/l| 2,5 ml/l| 3,5 ml/l|  |  | 0,5 ml/l|
+| 6 | 1,7 | 3 ml/l| 2,5 ml/l| 2,5 ml/l|  |  | 1,5 ml/l| 0,5 ml/l|
+| 7 | 1,4 | 3 ml/l| 2,75 ml/l| 2,5 ml/l|  |  |  | 0,5 ml/l|
+| 8 | 1,5 | 3 ml/l| 3,25 ml/l| 2,5 ml/l|  |  |  | 0,5 ml/l|
+| 9 | 1,6 | 3 ml/l| 3,5 ml/l| 2,5 ml/l|  |  |  | 0,5 ml/l|
+| 10 | 0 |  | 3,75 ml/l| 2,5 ml/l|  |  |  |  |
+| 11 | 0 |  | 4 ml/l| 2,5 ml/l|  |  |  |  |
+
+# Genesis #
+
+Source : [Schéma de culture](http://www.premiergrow.com)
+
+## Normal - Terre ##
+
+| **Semaine** | **EC** | **Bloom** | **Grow** | **Microbase** |
+|:------------|:-------|:----------|:---------|:--------------|
+| 1 | 0,6 | 4 ml/l| 4 ml/l| 4 ml/l|
+| 2 | 0,9 | 8 ml/l| 8 ml/l| 8 ml/l|
+| 3 | 1,2 | 11 ml/l| 11 ml/l| 11 ml/l|
+| 4 | 1,4 | 15 ml/l| 15 ml/l| 15 ml/l|
+| 5 | 1,6 | 16 ml/l| 16 ml/l| 16 ml/l|
+| 6 | 1,6 | 16 ml/l| 16 ml/l| 16 ml/l|
+| 7 | 1,8 | 20 ml/l| 10 ml/l| 20 ml/l|
+| 8 | 1,8 | 20 ml/l| 10 ml/l| 20 ml/l|
+| 9 | 1,8 | 25 ml/l|  | 25 ml/l|
+| 10 | 1,6 | 25 ml/l|  | 25 ml/l|
+| 11 | 1,2 | 15 ml/l|  | 15 ml/l|
+
+## Normal - Hydro ##
+
+| **Semaine** | **EC** | **Bloom** | **Grow** | **Microbase** |
+|:------------|:-------|:----------|:---------|:--------------|
+| 1 | 0,6 | 4 ml/l| 4 ml/l| 4 ml/l|
+| 2 | 0,9 | 8 ml/l| 8 ml/l| 8 ml/l|
+| 3 | 1,2 | 11 ml/l| 11 ml/l| 11 ml/l|
+| 4 | 1,4 | 15 ml/l| 15 ml/l| 15 ml/l|
+| 5 | 1,6 | 16 ml/l| 16 ml/l| 16 ml/l|
+| 6 | 1,6 | 16 ml/l| 16 ml/l| 16 ml/l|
+| 7 | 1,8 | 20 ml/l| 10 ml/l| 20 ml/l|
+| 8 | 1,8 | 20 ml/l| 10 ml/l| 20 ml/l|
+| 9 | 1,8 | 25 ml/l|  | 25 ml/l|
+| 10 | 1,6 | 25 ml/l|  | 25 ml/l|
+| 11 | 1,2 | 15 ml/l|  | 15 ml/l|
+
+## Normal - Aero ##
+
+| **Semaine** | **EC** | **Bloom** | **Grow** | **Microbase** |
+|:------------|:-------|:----------|:---------|:--------------|
+| 1 | 0,6 | 4 ml/l| 4 ml/l| 4 ml/l|
+| 2 | 0,9 | 8 ml/l| 8 ml/l| 8 ml/l|
+| 3 | 1,2 | 11 ml/l| 11 ml/l| 11 ml/l|
+| 4 | 1,4 | 15 ml/l| 15 ml/l| 15 ml/l|
+| 5 | 1,6 | 16 ml/l| 16 ml/l| 16 ml/l|
+| 6 | 1,6 | 16 ml/l| 16 ml/l| 16 ml/l|
+| 7 | 1,8 | 20 ml/l| 10 ml/l| 20 ml/l|
+| 8 | 1,8 | 20 ml/l| 10 ml/l| 20 ml/l|
+| 9 | 1,8 | 25 ml/l|  | 25 ml/l|
+| 10 | 1,6 | 25 ml/l|  | 25 ml/l|
+| 11 | 1,2 | 15 ml/l|  | 15 ml/l|
+
+# Platinium #
+
+Source : [Schéma de culture](http://www.platiniumhydroponics.com/)
+
+## Organic - Terre ##
+
+| **Semaine** | **Bubble ZYM** | **Energy MAX** | **Humic FULVIC** | **Organic Bloom** | **Organic Grow** | **Resine PLUS** | **Rhizoponics** | **Seaweed XTRACT** | **Super BOOST** | **Sweet CANDY** |
+|:------------|:---------------|:---------------|:-----------------|:------------------|:-----------------|:----------------|:----------------|:-------------------|:----------------|:----------------|
+| 1 | 1-2 ml/l|  | 1 ml/l|  | 1-2 ml/l|  | 0,5 ml/l| 1-3 ml/l|  |  |
+| 2 | 1-2 ml/l| 0,5 ml/l| 1 ml/l|  | 2 ml/l| 0,5 ml/l| 0,5 ml/l| 1-3 ml/l|  |  |
+| 3 | 1-2 ml/l| 0,5 ml/l| 1,5 ml/l|  | 3 ml/l| 0,5 ml/l| 0,5 ml/l| 1-3 ml/l|  | 1-2 ml/l|
+| 4 | 1-2 ml/l| 0,5 ml/l| 1,5 ml/l| 1 ml/l| 2 ml/l| 1 ml/l| 0,5 ml/l| 1-3 ml/l|  | 1-2 ml/l|
+| 5 | 1-2 ml/l| 0,5 ml/l| 1,5 ml/l| 2 ml/l| 1 ml/l| 1 ml/l| 0,5 ml/l| 1-3 ml/l|  | 1-2 ml/l|
+| 6 | 1-2 ml/l| 0,5 ml/l| 1 ml/l| 3 ml/l|  | 1 ml/l| 0,5 ml/l| 1-3 ml/l|  | 1-2 ml/l|
+| 7 | 1-2 ml/l| 0,5 ml/l| 1 ml/l| 3 ml/l|  | 1,5 ml/l| 0,5 ml/l| 1-3 ml/l| 1,5 ml/l| 1-2 ml/l|
+| 8 | 1-2 ml/l| 0,5 ml/l|  | 3 ml/l|  | 1,5 ml/l|  |  | 1,5 ml/l| 1-2 ml/l|
+| 9 | 1-2 ml/l| 0,5 ml/l|  | 3 ml/l|  | 1,5 ml/l|  |  | 1,5 ml/l| 1-2 ml/l|
+
+## Organic - Coco ##
+
+| **Semaine** | **Bubble ZYM** | **Energy MAX** | **Humic FULVIC** | **Organic Bloom** | **Organic Grow** | **Resine PLUS** | **Rhizoponics** | **Seaweed XTRACT** | **Super BOOST** | **Sweet CANDY** |
+|:------------|:---------------|:---------------|:-----------------|:------------------|:-----------------|:----------------|:----------------|:-------------------|:----------------|:----------------|
+| 1 | 1-2 ml/l|  | 1 ml/l|  | 1-2 ml/l|  | 0,5 ml/l| 1-3 ml/l|  |  |
+| 2 | 1-2 ml/l| 0,5 ml/l| 1 ml/l|  | 2 ml/l| 0,5 ml/l| 0,5 ml/l| 1-3 ml/l|  |  |
+| 3 | 1-2 ml/l| 0,5 ml/l| 1,5 ml/l|  | 3 ml/l| 0,5 ml/l| 0,5 ml/l| 1-3 ml/l|  | 1-2 ml/l|
+| 4 | 1-2 ml/l| 0,5 ml/l| 1,5 ml/l| 1 ml/l| 2 ml/l| 1 ml/l| 0,5 ml/l| 1-3 ml/l|  | 1-2 ml/l|
+| 5 | 1-2 ml/l| 0,5 ml/l| 1,5 ml/l| 2 ml/l| 1 ml/l| 1 ml/l| 0,5 ml/l| 1-3 ml/l|  | 1-2 ml/l|
+| 6 | 1-2 ml/l| 0,5 ml/l| 1 ml/l| 3 ml/l|  | 1 ml/l| 0,5 ml/l| 1-3 ml/l|  | 1-2 ml/l|
+| 7 | 1-2 ml/l| 0,5 ml/l| 1 ml/l| 3 ml/l|  | 1,5 ml/l| 0,5 ml/l| 1-3 ml/l| 1,5 ml/l| 1-2 ml/l|
+| 8 | 1-2 ml/l| 0,5 ml/l|  | 3 ml/l|  | 1,5 ml/l|  |  | 1,5 ml/l| 1-2 ml/l|
+| 9 | 1-2 ml/l| 0,5 ml/l|  | 3 ml/l|  | 1,5 ml/l|  |  | 1,5 ml/l| 1-2 ml/l|
+
+## Hydroponic - Aero ##
+
+| **Semaine** | **Bubble ZYM** | **Energy MAX** | **Humic FULVIC** | **Hydroponic Bloom** | **Hydroponic Grow** | **Resine PLUS** | **Rhizoponics** | **Seaweed XTRACT** | **Super BOOST** | **Sweet CANDY** |
+|:------------|:---------------|:---------------|:-----------------|:---------------------|:--------------------|:----------------|:----------------|:-------------------|:----------------|:----------------|
+| 1 | 1-2 ml/l|  | 1 ml/l| 0,2 ml/l| 0,2 ml/l|  | 0,5 ml/l| 1-3 ml/l|  |  |
+| 2 | 1-2 ml/l| 0,5 ml/l| 1 ml/l| 0,4 ml/l| 1 ml/l| 0,5 ml/l| 0,5 ml/l| 1-3 ml/l|  |  |
+| 3 | 1-2 ml/l| 0,5 ml/l| 1,5 ml/l| 0,9 ml/l| 1,5 ml/l| 0,5 ml/l| 0,5 ml/l| 1-3 ml/l|  | 1-2 ml/l|
+| 4 | 1-2 ml/l| 0,5 ml/l| 1,5 ml/l| 1 ml/l| 1 ml/l| 1 ml/l| 0,5 ml/l| 1-3 ml/l|  | 1-2 ml/l|
+| 5 | 1-2 ml/l| 0,5 ml/l| 1,5 ml/l| 1 ml/l| 1 ml/l| 1 ml/l| 0,5 ml/l| 1-3 ml/l|  | 1-2 ml/l|
+| 6 | 1-2 ml/l| 0,5 ml/l| 1 ml/l| 1,5 ml/l| 0,4 ml/l| 1 ml/l| 0,5 ml/l| 1-3 ml/l|  | 1-2 ml/l|
+| 7 | 1-2 ml/l| 0,5 ml/l| 1 ml/l| 1 ml/l| 0,4 ml/l| 1,5 ml/l| 0,5 ml/l| 1-3 ml/l| 1,5 ml/l| 1-2 ml/l|
+| 8 | 1-2 ml/l| 0,5 ml/l|  | 1 ml/l| 0,4 ml/l| 1,5 ml/l|  |  | 1,5 ml/l| 1-2 ml/l|
+| 9 | 1-2 ml/l| 0,5 ml/l|  | 1 ml/l| 0,4 ml/l| 1,5 ml/l|  |  | 1,5 ml/l| 1-2 ml/l|
+| 10 |  |  |  | 1 ml/l| 0,4 ml/l|  |  |  |  |  |
+
+## Hydroponic - Hydro ##
+
+| **Semaine** | **Bubble ZYM** | **Energy MAX** | **Humic FULVIC** | **Hydroponic Bloom** | **Hydroponic Grow** | **Resine PLUS** | **Rhizoponics** | **Seaweed XTRACT** | **Super BOOST** | **Sweet CANDY** |
+|:------------|:---------------|:---------------|:-----------------|:---------------------|:--------------------|:----------------|:----------------|:-------------------|:----------------|:----------------|
+| 1 | 1-2 ml/l|  | 1 ml/l| 0,2 ml/l| 0,2 ml/l|  | 0,5 ml/l| 1-3 ml/l|  |  |
+| 2 | 1-2 ml/l| 0,5 ml/l| 1 ml/l| 0,4 ml/l| 1 ml/l| 0,5 ml/l| 0,5 ml/l| 1-3 ml/l|  |  |
+| 3 | 1-2 ml/l| 0,5 ml/l| 1,5 ml/l| 0,9 ml/l| 1,5 ml/l| 0,5 ml/l| 0,5 ml/l| 1-3 ml/l|  | 1-2 ml/l|
+| 4 | 1-2 ml/l| 0,5 ml/l| 1,5 ml/l| 1 ml/l| 1 ml/l| 1 ml/l| 0,5 ml/l| 1-3 ml/l|  | 1-2 ml/l|
+| 5 | 1-2 ml/l| 0,5 ml/l| 1,5 ml/l| 1 ml/l| 1 ml/l| 1 ml/l| 0,5 ml/l| 1-3 ml/l|  | 1-2 ml/l|
+| 6 | 1-2 ml/l| 0,5 ml/l| 1 ml/l| 1,5 ml/l| 0,4 ml/l| 1 ml/l| 0,5 ml/l| 1-3 ml/l|  | 1-2 ml/l|
+| 7 | 1-2 ml/l| 0,5 ml/l| 1 ml/l| 1 ml/l| 0,4 ml/l| 1,5 ml/l| 0,5 ml/l| 1-3 ml/l| 1,5 ml/l| 1-2 ml/l|
+| 8 | 1-2 ml/l| 0,5 ml/l|  | 1 ml/l| 0,4 ml/l| 1,5 ml/l|  |  | 1,5 ml/l| 1-2 ml/l|
+| 9 | 1-2 ml/l| 0,5 ml/l|  | 1 ml/l| 0,4 ml/l| 1,5 ml/l|  |  | 1,5 ml/l| 1-2 ml/l|
+| 10 |  |  |  | 1 ml/l| 0,4 ml/l|  |  |  |  |  |
+
+## Hydroponic - Coco ##
+
+| **Semaine** | **Bubble ZYM** | **Energy MAX** | **Humic FULVIC** | **Hydroponic Bloom** | **Hydroponic Grow** | **Resine PLUS** | **Rhizoponics** | **Seaweed XTRACT** | **Super BOOST** | **Sweet CANDY** |
+|:------------|:---------------|:---------------|:-----------------|:---------------------|:--------------------|:----------------|:----------------|:-------------------|:----------------|:----------------|
+| 1 | 1-2 ml/l|  | 1 ml/l| 0,2 ml/l| 0,2 ml/l|  | 0,5 ml/l| 1-3 ml/l|  |  |
+| 2 | 1-2 ml/l| 0,5 ml/l| 1 ml/l| 0,4 ml/l| 1 ml/l| 0,5 ml/l| 0,5 ml/l| 1-3 ml/l|  |  |
+| 3 | 1-2 ml/l| 0,5 ml/l| 1,5 ml/l| 0,9 ml/l| 1,5 ml/l| 0,5 ml/l| 0,5 ml/l| 1-3 ml/l|  | 1-2 ml/l|
+| 4 | 1-2 ml/l| 0,5 ml/l| 1,5 ml/l| 1 ml/l| 1 ml/l| 1 ml/l| 0,5 ml/l| 1-3 ml/l|  | 1-2 ml/l|
+| 5 | 1-2 ml/l| 0,5 ml/l| 1,5 ml/l| 1 ml/l| 1 ml/l| 1 ml/l| 0,5 ml/l| 1-3 ml/l|  | 1-2 ml/l|
+| 6 | 1-2 ml/l| 0,5 ml/l| 1 ml/l| 1,5 ml/l| 0,4 ml/l| 1 ml/l| 0,5 ml/l| 1-3 ml/l|  | 1-2 ml/l|
+| 7 | 1-2 ml/l| 0,5 ml/l| 1 ml/l| 1 ml/l| 0,4 ml/l| 1,5 ml/l| 0,5 ml/l| 1-3 ml/l| 1,5 ml/l| 1-2 ml/l|
+| 8 | 1-2 ml/l| 0,5 ml/l|  | 1 ml/l| 0,4 ml/l| 1,5 ml/l|  |  | 1,5 ml/l| 1-2 ml/l|
+| 9 | 1-2 ml/l| 0,5 ml/l|  | 1 ml/l| 0,4 ml/l| 1,5 ml/l|  |  | 1,5 ml/l| 1-2 ml/l|
+| 10 |  |  |  | 1 ml/l| 0,4 ml/l|  |  |  |  |  |
+
+## Hydroponic - Terre ##
+
+| **Semaine** | **Bubble ZYM** | **Energy MAX** | **Humic FULVIC** | **Hydroponic Bloom** | **Hydroponic Grow** | **Resine PLUS** | **Rhizoponics** | **Seaweed XTRACT** | **Super BOOST** | **Sweet CANDY** |
+|:------------|:---------------|:---------------|:-----------------|:---------------------|:--------------------|:----------------|:----------------|:-------------------|:----------------|:----------------|
+| 1 | 0,5-1 ml/l|  | 0,5 ml/l| 0,1 ml/l| 0,1 ml/l|  | 0,25 ml/l| 0,5-1,5 ml/l|  |  |
+| 2 | 0,5-1 ml/l| 0,25 ml/l| 0,5 ml/l| 0,2 ml/l| 0,5 ml/l| 0,25 ml/l| 0,25 ml/l| 0,5-1,5 ml/l|  |  |
+| 3 | 0,5-1 ml/l| 0,25 ml/l| 0,75 ml/l| 0,45 ml/l| 0,75 ml/l| 0,25 ml/l| 0,25 ml/l| 0,5-1,5 ml/l|  | 0,5-1 ml/l|
+| 4 | 0,5-1 ml/l| 0,25 ml/l| 0,75 ml/l| 0,5 ml/l| 0,5 ml/l| 0,5 ml/l| 0,25 ml/l| 0,5-1,5 ml/l|  | 0,5-1 ml/l|
+| 5 | 0,5-1 ml/l| 0,25 ml/l| 0,75 ml/l| 0,5 ml/l| 0,5 ml/l| 0,5 ml/l| 0,25 ml/l| 0,5-1,5 ml/l|  | 0,5-1 ml/l|
+| 6 | 0,5-1 ml/l| 0,25 ml/l| 0,5 ml/l| 0,75 ml/l| 0,2 ml/l| 0,5 ml/l| 0,25 ml/l| 0,5-1,5 ml/l|  | 0,5-1 ml/l|
+| 7 | 0,5-1 ml/l| 0,25 ml/l| 0,5 ml/l| 0,5 ml/l| 0,2 ml/l| 0,75 ml/l| 0,25 ml/l| 0,5-1,5 ml/l| 0,75 ml/l| 0,5-1 ml/l|
+| 8 | 0,5-1 ml/l| 0,25 ml/l|  | 0,5 ml/l| 0,2 ml/l| 0,75 ml/l|  |  | 0,75 ml/l| 0,5-1 ml/l|
+| 9 | 0,5-1 ml/l| 0,25 ml/l|  | 0,5 ml/l| 0,2 ml/l| 0,75 ml/l|  |  | 0,75 ml/l| 0,5-1 ml/l|
+| 10 |  |  |  | 0,5 ml/l| 0,2 ml/l|  |  |  |  |  |
+
+## Grow Bloom - Aero ##
+
+| **Semaine** | **Bubble ZYM** | **Energy MAX** | **Grow Bloom Powder** | **Humic FULVIC** | **Monster PK** | **Resine PLUS** | **Rhizoponics** | **Seaweed XTRACT** | **Super Grow** | **Sweet CANDY** |
+|:------------|:---------------|:---------------|:----------------------|:-----------------|:---------------|:----------------|:----------------|:-------------------|:---------------|:----------------|
+| 1 | 1-2 ml/l|  | 0,5 g/L| 1 ml/l|  |  |  | 1-3 ml/l|  |  |
+| 2 | 1-2 ml/l| 0,5 ml/l| 1 g/L| 1 ml/l|  | 0,5 ml/l|  | 1-3 ml/l| 0,3 g/L|  |
+| 3 | 1-2 ml/l| 0,5 ml/l| 1,5 g/L| 1,5 ml/l|  | 0,5 ml/l|  | 1-3 ml/l|  | 1-2 ml/l|
+| 4 | 1-2 ml/l| 0,5 ml/l| 1,5 g/L| 1,5 ml/l|  | 1 ml/l|  | 1-3 ml/l|  | 1-2 ml/l|
+| 5 | 1-2 ml/l| 0,5 ml/l| 1,5 g/L| 1,5 ml/l|  | 1 ml/l|  | 1-3 ml/l|  | 1-2 ml/l|
+| 6 | 1-2 ml/l| 0,5 ml/l| 1,5 g/L| 1 ml/l|  | 1 ml/l|  | 1-3 ml/l|  | 1-2 ml/l|
+| 7 | 1-2 ml/l| 0,5 ml/l| 1 g/L| 1 ml/l| 0,2 g/L| 1,5 ml/l| 0,2 ml/l| 1-3 ml/l|  | 1-2 ml/l|
+| 8 | 1-2 ml/l| 0,5 ml/l| 1 g/L|  | 0,3 g/L| 1,5 ml/l|  |  |  | 1-2 ml/l|
+| 9 | 1-2 ml/l| 0,5 ml/l| 1 g/L|  | 0,3 g/L| 1,5 ml/l|  |  |  | 1-2 ml/l|
+| 10 |  | 0,5 ml/l| 1 g/L|  | 0,3 g/L| 1,5 ml/l|  |  |  | 1-2 ml/l|
+
+## Grow Bloom - Hydro ##
+
+| **Semaine** | **Bubble ZYM** | **Energy MAX** | **Grow Bloom Powder** | **Humic FULVIC** | **Monster PK** | **Resine PLUS** | **Rhizoponics** | **Seaweed XTRACT** | **Super Grow** | **Sweet CANDY** |
+|:------------|:---------------|:---------------|:----------------------|:-----------------|:---------------|:----------------|:----------------|:-------------------|:---------------|:----------------|
+| 1 | 1-2 ml/l|  | 0,5 g/L| 1 ml/l|  |  |  | 1-3 ml/l|  |  |
+| 2 | 1-2 ml/l| 0,5 ml/l| 1 g/L| 1 ml/l|  | 0,5 ml/l|  | 1-3 ml/l| 0,3 g/L|  |
+| 3 | 1-2 ml/l| 0,5 ml/l| 1,5 g/L| 1,5 ml/l|  | 0,5 ml/l|  | 1-3 ml/l|  | 1-2 ml/l|
+| 4 | 1-2 ml/l| 0,5 ml/l| 1,5 g/L| 1,5 ml/l|  | 1 ml/l|  | 1-3 ml/l|  | 1-2 ml/l|
+| 5 | 1-2 ml/l| 0,5 ml/l| 1,5 g/L| 1,5 ml/l|  | 1 ml/l|  | 1-3 ml/l|  | 1-2 ml/l|
+| 6 | 1-2 ml/l| 0,5 ml/l| 1,5 g/L| 1 ml/l|  | 1 ml/l|  | 1-3 ml/l|  | 1-2 ml/l|
+| 7 | 1-2 ml/l| 0,5 ml/l| 1 g/L| 1 ml/l| 0,2 g/L| 1,5 ml/l| 0,2 ml/l| 1-3 ml/l|  | 1-2 ml/l|
+| 8 | 1-2 ml/l| 0,5 ml/l| 1 g/L|  | 0,3 g/L| 1,5 ml/l|  |  |  | 1-2 ml/l|
+| 9 | 1-2 ml/l| 0,5 ml/l| 1 g/L|  | 0,3 g/L| 1,5 ml/l|  |  |  | 1-2 ml/l|
+| 10 |  | 0,5 ml/l| 1 g/L|  | 0,3 g/L| 1,5 ml/l|  |  |  | 1-2 ml/l|
+
+## Grow Bloom - Coco ##
+
+| **Semaine** | **Bubble ZYM** | **Energy MAX** | **Grow Bloom Powder** | **Humic FULVIC** | **Monster PK** | **Resine PLUS** | **Rhizoponics** | **Seaweed XTRACT** | **Super Grow** | **Sweet CANDY** |
+|:------------|:---------------|:---------------|:----------------------|:-----------------|:---------------|:----------------|:----------------|:-------------------|:---------------|:----------------|
+| 1 | 1-2 ml/l|  | 0,5 g/L| 1 ml/l|  |  |  | 1-3 ml/l|  |  |
+| 2 | 1-2 ml/l| 0,5 ml/l| 1 g/L| 1 ml/l|  | 0,5 ml/l|  | 1-3 ml/l| 0,3 g/L|  |
+| 3 | 1-2 ml/l| 0,5 ml/l| 1,5 g/L| 1,5 ml/l|  | 0,5 ml/l|  | 1-3 ml/l|  | 1-2 ml/l|
+| 4 | 1-2 ml/l| 0,5 ml/l| 1,5 g/L| 1,5 ml/l|  | 1 ml/l|  | 1-3 ml/l|  | 1-2 ml/l|
+| 5 | 1-2 ml/l| 0,5 ml/l| 1,5 g/L| 1,5 ml/l|  | 1 ml/l|  | 1-3 ml/l|  | 1-2 ml/l|
+| 6 | 1-2 ml/l| 0,5 ml/l| 1,5 g/L| 1 ml/l|  | 1 ml/l|  | 1-3 ml/l|  | 1-2 ml/l|
+| 7 | 1-2 ml/l| 0,5 ml/l| 1 g/L| 1 ml/l| 0,2 g/L| 1,5 ml/l| 0,2 ml/l| 1-3 ml/l|  | 1-2 ml/l|
+| 8 | 1-2 ml/l| 0,5 ml/l| 1 g/L|  | 0,3 g/L| 1,5 ml/l|  |  |  | 1-2 ml/l|
+| 9 | 1-2 ml/l| 0,5 ml/l| 1 g/L|  | 0,3 g/L| 1,5 ml/l|  |  |  | 1-2 ml/l|
+| 10 |  | 0,5 ml/l| 1 g/L|  | 0,3 g/L| 1,5 ml/l|  |  |  | 1-2 ml/l|
+
+## Grow Bloom - Terre ##
+
+| **Semaine** | **Bubble ZYM** | **Energy MAX** | **Grow Bloom Powder** | **Humic FULVIC** | **Monster PK** | **Resine PLUS** | **Rhizoponics** | **Seaweed XTRACT** | **Super Grow** | **Sweet CANDY** |
+|:------------|:---------------|:---------------|:----------------------|:-----------------|:---------------|:----------------|:----------------|:-------------------|:---------------|:----------------|
+| 1 | 0,5-1 ml/l|  | 0,25 g/L| 0,5 ml/l|  |  |  | 0,5-1,5 ml/l|  |  |
+| 2 | 0,5-1 ml/l| 0,25 ml/l| 0,5 g/L| 0,5 ml/l|  | 0,25 ml/l|  | 0,5-1,5 ml/l| 0,15 g/L|  |
+| 3 | 0,5-1 ml/l| 0,25 ml/l| 0,75 g/L| 0,75 ml/l|  | 0,25 ml/l|  | 0,5-1,5 ml/l|  | 0,5-1 ml/l|
+| 4 | 0,5-1 ml/l| 0,25 ml/l| 0,75 g/L| 0,75 ml/l|  | 0,5 ml/l|  | 0,5-1,5 ml/l|  | 0,5-1 ml/l|
+| 5 | 0,5-1 ml/l| 0,25 ml/l| 0,75 g/L| 0,75 ml/l|  | 0,5 ml/l|  | 0,5-1,5 ml/l|  | 0,5-1 ml/l|
+| 6 | 0,5-1 ml/l| 0,25 ml/l| 0,75 g/L| 0,5 ml/l|  | 0,5 ml/l|  | 0,5-1,5 ml/l|  | 0,5-1 ml/l|
+| 7 | 0,5-1 ml/l| 0,25 ml/l| 0,5 g/L| 0,5 ml/l| 0,1 g/L| 0,75 ml/l| 0,1 ml/l| 0,5-1,5 ml/l|  | 0,5-1 ml/l|
+| 8 | 0,5-1 ml/l| 0,25 ml/l| 0,5 g/L|  | 0,15 g/L| 0,75 ml/l|  |  |  | 0,5-1 ml/l|
+| 9 | 0,5-1 ml/l| 0,25 ml/l| 0,5 g/L|  | 0,15 g/L| 0,75 ml/l|  |  |  | 0,5-1 ml/l|
+| 10 |  | 0,25 ml/l| 0,5 g/L|  | 0,15 g/L| 0,75 ml/l|  |  |  | 0,5-1 ml/l|
+
+
+
+<a href='Hidden comment: 
+\end{landscape}
+-annexeend-
+'></a>
+

@@ -1,0 +1,39 @@
+# Sommaire #
+
+
+# Introduction #
+L'onglet coût permet d'estimer puis de calculer le coût de reviens de votre installation. Il agit comme un conso-mètre théorique puis pratique.
+Pour calculer le coût de votre installation, cliquez sur l'onglet **Coût** du menu principal:
+
+![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_cost.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_cost.png)
+
+Pour un bon fonctionnement de l'algorithme, il est nécessaire de bien configurer vos prises (notamment de renseigner la puissance de l'équipement branché sur la/les prise(s))
+
+# Paramétrage #
+
+Une fois sur l'onglet de calcul du coût de votre installation, vous arriverez sur une page vous permettant de rentrer de nombreuses informations:
+
+Vous pouvez à partir de cette page:
+  * Déclarer le jour de départ et de fin permettant de calculer le coût sur la période voulue (un jour, trois mois, une année...)
+  * Afficher le prix théorique et réel: pour une prise spécifique, pour toutes les prises confondues afin d'avoir le coût total de l'installation ou encore pour chaque prise
+  * Configurez votre type d'abonnement électrique: Heures creuses/Heures pleines ou Standard
+  * Dans le cas d'un abonnement en Heures creuses/Heures pleines, vous pourrez aussi définir les heures délimitant ces différentes périodes
+  * Configurez le prix du kilowattheure
+
+Une fois cela réalisé, cliquez sur le bouton **Afficher** pour que le logiciel calcul le coût théorique et réel de la consommation de votre installation.
+
+![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cost_param.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cost_param.png)
+
+Il est à noter que la configuration utilisée pour calculer le graphique en cours est visualisable en passant simplement la souris sur le pingouin à côté du graphique:
+
+![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cost_resume.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_cost_resume.png)
+
+# Remarque sur le calcul du coût #
+
+Quelques remarques sur le calcul du coût:
+
+  * Pour calculer le coût réel, la Cultibox enregistre dans un fichier l'état de chacune des prises. La Cultibox ne se base que sur les commandes envoyées aux prises. Il n'y a pas de retour d'information de la part de la prise. Si la prise n'est pas branchée, la Cultibox ne peut pas savoir que la prise ne consomme pas. Dans le diagramme de coût, elle sera considérée comme active et consommant de la puissance.
+
+  * Pour le calcul du coût théorique, le logiciel se base sur la définition des programmes de fonctionnement de vos prises. La régulation étant impossible à calculer dans ce cas de figure, une prise définie avec une régulaion sera considérée comme allumée durant cette période. Le coût théorique sera donc maximal, comme si aucune régulation n'était définie.
+
+  * Dans certain cas le coût réel et théorique diffèrent. Ceci est peut provenir d'une régulation prise en compte dans le calcul réel mais pas dans le calcul théorique ou encore de la précision d'enregistrement des fichiers de puissance (enregistrés toutes les X minutes) comparée à la précision des programmes (précis à une seconde près). Un léger décalage peut donc apparaître entre le calcul réel et théorique.

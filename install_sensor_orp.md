@@ -1,0 +1,53 @@
+# Sommaire #
+
+
+# Introduction #
+
+Vous pouvez compléter votre pack avec une sonde ORP. C'est l’accessoire idéal pour suivre le potentiel d'oxydoréduction (RedOx) de votre eau.
+
+# Spécifications #
+
+| **Spécification** | **Valeur** |
+|:-------------------|:-----------|
+| Plage de mesure | +/- 2000 mV |
+| Temps de réponse | 95% en 1 seconde |
+| Température minimale d'utilisation | 1°C |
+| Température maximal d'utilisation | 35°C |
+
+# Contenu du pack #
+
+![http://cultibox.googlecode.com/svn/wiki/img/orp_kit.png](http://cultibox.googlecode.com/svn/wiki/img/orp_kit.png)
+
+Le kit ORP contient les éléments suivants :
+  * Une sonde de potentiel d'oxydoréduction
+  * Un adaptateur pour la Cultibox
+  * Une solution 225mV (125 mL)
+  * Une solution de stockage (125 mL)
+  * Une notice
+  * Un cordon RJ de 2,2m pour relier l'adaptateur à la Cultibox (Non visible sur la photo)
+
+# Mise en place #
+
+  1. Débranchez la Cultibox
+  1. Connectez le cordon RJ entre la Cultibox et l'adaptateur
+  1. Branchez la sonde sur l'adaptateur
+  1. Plongez la sonde dans le liquide
+  1. Allumez la Cultibox
+
+# Calibration #
+
+La calibration nécessite de se rendre dans les menus de la Cultibox :
+  1. Appuyez sur "Menu"
+  1. Puis déplacez vous dans "Paramètres"
+  1. Puis entrez dans le menu "3. Capteur"
+  1. Sélectionnez enfin le bon numéro de capteur
+Le menu suivant doit s'afficher
+
+![http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_capteur_orp.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_capteur_orp.png)
+
+Attention, la calibration doit absolument être réalisé dans cet ordre :
+
+  1. Trempez la sonde dans le liquide de calibration (225mV)
+  1. L'objectif est maintenant d'ajuster la valeur lue par la sonde par rapport à la valeur du liquide de calibration
+  1. Si la valeur lue par la sonde est inférieure à 225mV, dans le menu du capteur, sélectionnez "cal. +". Chaque clique augmente la valeur lue de 1mV.
+  1. Si la valeur lue par la sonde est supérieure à 225mV, dans le menu du capteur, sélectionnez "cal. -". Chaque clique baisse la valeur lue de 1mV.

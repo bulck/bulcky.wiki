@@ -1,0 +1,37 @@
+# Sommaire #
+
+
+# Introduction #
+Cette page donne les instructions pour ajouter un capteur de niveau d'eau.
+
+# Contenu du pack #
+
+Le pack comprend :
+  * Un capteur de niveau d'eau. La hauteur peut être de 30cm, 60cm ou 80cm.
+  * Un câble permettant de connecter le capteur à la Cultibox
+  * Une notice
+
+![http://cultibox.googlecode.com/svn/wiki/img/capteur_niveau_eau_pack.png](http://cultibox.googlecode.com/svn/wiki/img/capteur_niveau_eau_pack.png)
+
+# Mise en place #
+
+  * Décollez le film plastique présent sous chaque scratch :
+
+![http://cultibox.googlecode.com/svn/wiki/img/capteur_niveau_eau_install_1.png](http://cultibox.googlecode.com/svn/wiki/img/capteur_niveau_eau_install_1.png)
+
+![http://cultibox.googlecode.com/svn/wiki/img/capteur_niveau_eau_install_2.png](http://cultibox.googlecode.com/svn/wiki/img/capteur_niveau_eau_install_2.png)
+
+![http://cultibox.googlecode.com/svn/wiki/img/capteur_niveau_eau_install_3.png](http://cultibox.googlecode.com/svn/wiki/img/capteur_niveau_eau_install_3.png)
+
+  * Installez votre capteur dans la cuve. Seule la partie graduée doit pouvoir être immergée.
+  * Appuyez légèrement à chaque endroit ou est présent le scratch, de façon a bien coller votre capteur:
+
+![http://cultibox.googlecode.com/svn/wiki/img/capteur_niveau_eau_install_4.png](http://cultibox.googlecode.com/svn/wiki/img/capteur_niveau_eau_install_4.png)
+
+![http://cultibox.googlecode.com/svn/wiki/img/capteur_niveau_eau_install_5.png](http://cultibox.googlecode.com/svn/wiki/img/capteur_niveau_eau_install_5.png)
+
+  * Débranchez votre Cultibox
+  * Connectez le câble RJ12 entre le capteur et la Cultibox. En fonction du numéro du capteur, branchez le câble sur le port correspondant.
+  * Branchez votre Cultibox
+
+La mise en place est terminée.

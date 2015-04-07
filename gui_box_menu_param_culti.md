@@ -1,0 +1,185 @@
+# Sommaire #
+
+Le menu paramètre de la Cultibox permet l'accès aux menus suivants:
+
+
+
+![http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox.png)
+
+# Horloge #
+Ce menu permet de changer l'heure de la Cultibox.
+Il est à noter que la Cultibox ne change pas d'heure toute seule pour le passage de l'heure d'été à l'heure d'hiver.
+
+![http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_hour.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_hour.png)
+
+Pour changer un chiffre : appuyez sur haut ou bas.
+Pour changer de chiffre à modifier : appuyez sur gauche ou droite.
+Pour enregistrer l'heure : appuyez sur le bouton central.
+
+Format de la date : Jour / Mois / Année
+Format de l'heure : Heure : Minute
+
+# Registre #
+
+Ce menu permet de consulter et modifier des paramètres de la Cultibox.
+Il est à noter que hormis le "Contraste", la plus part de ces paramètres et informations ne sont pas prévus pour les utilisateurs.
+
+![http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_reg.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_reg.png)
+
+**Attention : Si d'autres paramètres que le contraste sont modifiés, les informations relevées par la Cultibox peuvent être altérées!**
+
+Sauf pour le contraste, l'utilisateur ne peut pas modifier les paramètres.
+
+**Contraste(Pour utilisateur):**
+
+Cette valeur permet de modifier le contraste de l'écran de votre Cultibox. Au premier démarrage de la Cultibox, une valeur par défaut est chargée. Votre écran peut donc être un peu sombre ou un peu trop clair au démarrage.
+Pour modifier le contraste:
+  * Faites défiler l'écran jusqu’à ce que la ligne contraste soit tout en haut.
+  * Appuyez sur gauche ou droite pour changer la valeur.
+La valeur de contraste est enregistrée dans un fichier (/cnf/cnt) sur la carte SD. Durant le chargement de la configuration, la Cultibox charge votre valeur de contraste et l'applique à l'écran.
+
+**Version firm:**
+
+Ce numéro indique la version du firmware de la Cultibox.
+
+**ID Culti:**
+
+Ceci est le numéro d'identité de votre Cultibox. Il nous permet de suivre ce qui la compose et son cycle de vie.
+
+**Freq plug:**
+
+Cette valeur indique, en secondes, la fréquence à laquelle la Cultibox met à jour l'état des prises (0 indique une mise a jours permanente)
+
+**Log freq:**
+
+Cette valeur indique, en secondes, la fréquence à laquelle la Cultibox enregistre les valeurs envoyées par chacune de ses sondes.
+
+**Pwr freq:**
+
+Cette valeur indique, en secondes, la fréquence à laquelle la Cultibox enregistre les valeurs d'état de chaque prise qu'elle contrôle.
+
+**RTC off:**
+
+Cette valeur indique, un décalage "artificiel" créé entre la Cultibox et l'heure "réelle". Cette valeur est à 0 par défaut.
+
+# Alarme #
+
+Cette fenêtre permet de visualiser l'état des paramètres de l'alarme.
+
+![http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_alarme.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_alarme.png)
+
+**Active:**
+
+1 Si l'alarme est activée
+0 Si l'alarme n'est pas activée
+
+**Value:**
+
+Indique la valeur seuil. C'est la valeur qui sera comparée au capteur pour déterminer si l'alarme doit s'enclencher ou non.
+
+**Sensor:**
+
+Indique quel capteur est utilisé pour savoir si la valeur seuil est dépassée.
+
+**Sens:**
+
+Indique dans quel sens le seuil doit être dépassé pour activer l'alarme.
+
+# Prise #
+Cette fenêtre permet de visualiser l'état des paramètres de chaque prise.
+
+![http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_prise.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_prise.png)
+
+En cliquant sur une prise, on atteint un sous menu qui donne le descriptif complet:
+
+![http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_prise_1.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_prise_1.png)
+
+La première série d'informations indique les données utilisées pour la régulation principale.
+
+**Type:**
+
+Indique quel type de régulation est appliqué:
+  * N : aucune
+  * T : régulation en température
+  * H : régulation en humidité
+
+**Sens:**
+
+Indique dans quel sens le seuil doit être dépassé pour activer la prise.
+
+**Tol:**
+
+Indique la tolérance pour cette régulation.
+
+![http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_prise_2.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_prise_2.png)
+
+La deuxième série d'informations indique les données utilisées pour la régulation secondaire.
+
+**Type:**
+
+Indique quel type de régulation est appliquée:
+  * N : aucune
+  * T : régulation en température
+  * H : régulation en humidité
+
+**Sens:**
+
+Indique dans quel sens le seuil doit être dépassé pour activer la prise.
+
+**État Actif:**
+
+  * 1 : si la prise doit être allumée lorsque le seuil est dépassé (ie ventilateur...)
+  * 0 : si la prise doit être éteinte lorsque le seuil est dépassé (ie humidificateur...)
+
+**Valeur:**
+
+Valeur utilisée pour la régulation
+
+![http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_prise_3.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_prise_3.png)
+
+**Tol:**
+
+Indique la tolérance pour cette régulation.
+
+La troisième série d'informations permet de savoir comment est calculée la valeur utilisée pour la régulation.
+
+**Type:**
+
+  * Moyenne : la moyenne des capteurs est utilisée
+  * Min : le minimum des capteurs est utilisé
+  * Max : le maximum des capteurs est utilisé
+
+**Capteur 1:**
+
+Indique si le capteur n°1 est utilisé pour la régulation
+
+**Capteur 2:**
+
+Indique si le capteur n°2 est utilisé pour la régulation
+
+
+**Capteur 3:**
+
+Indique si le capteur n°3 est utilisé pour la régulation
+
+**Capteur 4:**
+
+Indique si le capteur n°4 est utilisé pour la régulation
+
+![http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_prise_5.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_prise_5.png)
+
+**Val Pri:**
+
+Indique la valeur calculée pour la régulation primaire
+
+**Val Sec:**
+
+Indique la valeur calculée pour la régulation secondaire
+
+**Seuil:**
+
+Seuil utilisé pour la régulation
+
+**État Prise:**
+
+État de la prise

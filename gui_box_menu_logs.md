@@ -1,0 +1,26 @@
+# Sommaire #
+
+
+# Introduction #
+Le menu **logs** permet de visualiser l'évolution de la température et de l'humidité de chacun des capteurs.
+Un seul point par tranche de 20 minutes est affiché.
+
+# Calendrier #
+
+Lors de l'entrée dans ce menu, un calendrier s'affiche. Celui-ci permet de choisir le jour duquel on souhaite afficher les logs.
+
+![http://cultibox.googlecode.com/svn/wiki/img/lcd_calendar.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_calendar.png)
+
+Avec les flèches vous pouvez vous déplacer de jour en jour. En cliquant sur une des flèches située en haut à droite ou en haut à gauche, vous pouvez changer de jour.
+
+# Logs #
+
+Une fois le jour sélectionné, la courbe de température du premier capteur s'affiche :
+
+![http://cultibox.googlecode.com/svn/wiki/img/lcd_logs.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_logs.png)
+
+En appuyant sur les flèches gauche et droite, vous pouvez faire défiler un curseur. La valeur des données climatiques à la valeur de ce curseur s'affiche sur le bas de l'écran.
+
+En appuyant sur les touches haut/bas, vous faites défiler les capteurs.
+
+En appuyant sur la touche centrale vous quittez ce menu.

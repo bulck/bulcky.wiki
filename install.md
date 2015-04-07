@@ -1,0 +1,153 @@
+# Sommaire #
+
+
+Quelques étapes suffisent pour se servir pleinement de la Cultibox.
+# Installation du logiciel #
+## Windows ##
+
+Pour une aide plus détaillée, consultez la page suivante : [Windows Installation / Désinstallation du logiciel](install_windows.md)
+
+  * Connectez la carte SD fournie dans l'ordinateur. Si votre ordinateur n'est pas pourvu de lecteur de carte SD, vous pouvez utiliser l'adaptateur fourni.
+  * Lancez le programme d'installation (nommé **cultibox-windows\_X.X.X.exe** où les X représentent le numéro de version du logiciel).
+  * Votre ordinateur peut vous demander l'autorisation d'exécuter les services MySQL et Apache. Autorisez l'exécution de ces services.
+  * Une fois installé, vous pouvez lancer le logiciel de trois façons différentes:
+    * en cliquant sur **Démarrer** puis **Programmes** puis **Cultibox** et enfin sur l'icône **Cultibox**,
+![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_win2.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_win2.png)
+
+  * en cliquant sur l'icône **Cultibox** présente sur le bureau si vous avez accepté d'en créer une lors de l'installation,
+![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_win1.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_win1.png)
+
+  * en ouvrant un navigateur Web (Firefox, Chrome, Safari, Internet Explorer...) et en rentrant l'adresse suivante:
+```
+http://localhost:6891/cultibox/
+```
+
+![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_win3.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_win3.png)
+
+## Linux ##
+
+Pour une aide plus détaillée, consultez la page suivante : [Linux Installation / Désinstallation du logiciel](install_linux.md)
+
+  * Connectez la carte SD fournie dans l'ordinateur. Si votre ordinateur n'est pas pourvu de lecteur de carte SD, vous pouvez utiliser l'adaptateur fourni.
+  * Vous pouvez installer le logiciel de deux manières différentes:
+    * vous pouvez exécuter l'installation graphiquement en cliquant sur le programme (nommé **cultibox-linux\_X.X.X.deb** où les X représentent le numéro de version du logiciel)
+    * vous pouvez exécuter l'installation en mode console en exécutant la commande suivante avec des droits administrateurs:
+```
+dpkg -i cultibox-linux_X.X.X.deb
+```
+  * Une fois installé, vous pouvez lancer le logiciel de deux manières différentes:
+    * en cherchant **Cultibox** dans la barre de recherche des programmes Ubuntu et en cliquant sur le logiciel **Cultibox**
+![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_linux1.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_linux1.png)
+
+  * en ouvrant un navigateur Web (Firefox, Chrome, Safari, Internet Explorer...) et en rentrant l'adresse suivante:
+```
+http://localhost:6891/cultibox/
+```
+
+![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_linux2.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_linux2.png)
+
+
+## Mac ##
+
+Pour une aide plus détaillée, consultez la page suivante : [Mac Installation / Désinstallation du logiciel](install_mac.md)
+
+  * Connectez la carte SD fournie dans l'ordinateur. Si votre ordinateur n'est pas pourvu de lecteur de carte SD, vous pouvez utiliser l'adaptateur fourni.
+  * Lancez le programme d'installation (nommé **cultibox-macosx\_X.X.X.exe** où les X représentent le numéro de version du logiciel).
+  * Une fois installé, vous pouvez lancer le logiciel de deux manières différentes:
+    * en cliquant sur l'application Cultibox présente dans le répertoire: **/Applications**
+![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_mac1.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_mac1.png)
+
+  * en ouvrant un navigateur Web (Safari, Chrome, Firefox...) et en rentrant l'adresse suivante:
+```
+http://localhost:6891/cultibox/
+```
+
+![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_mac2.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_mac2.png)
+
+# Configuration #
+
+Pour une aide plus détaillée, consultez la page suivante : [Assistant de programmation](gui_soft_wizard.md)
+
+  * Insérez la carte SD dans l'ordinateur puis lancez le logiciel.
+  * Sur la page d'accueil, un lien apparaît vous guidant vers l'assistant qui vous permettra de configurer facilement le fonctionnement de vos prises.
+  * La première étape est la configuration de la première prise. Cette prise permet de piloter des éléments dont la puissance peut aller jusqu'à 3500W. C'est la seule prise fournie avec le pack de départ qui permet de piloter une lampe HPS ou MH d'une puissance comprise 400W et 600W.
+  * Sélectionnez l'heure à laquelle la prise doit s'allumer et l'heure à laquelle elle doit s'éteindre.
+  * L'assistant vous propose ensuite de configurer la seconde prise. En fonction du type vous aurez différentes possibilités de régulation.
+  * Faire de même pour la troisième prise.
+
+
+# Installation #
+
+## Préparation et installation de la Cultibox ##
+La Cultibox est prévue pour être installée à l'extérieur de l'environnement de culture.
+
+### Mise en route de la pile ###
+Ôtez le film situé à côté du port USB. Cela permet à la pile de la Cultibox d'entrer en fonction.
+
+![http://cultibox.googlecode.com/svn/wiki/img/assemblage_pile.png](http://cultibox.googlecode.com/svn/wiki/img/assemblage_pile.png)
+
+### Antenne ###
+Connectez l'antenne sur la Cultibox. L’antenne se visse sur le connecteur doré. Vissez l'antenne. En desserrant légèrement vous pouvez changer l'angle de l'antenne pour que celle-ci ne gène pas. Resserrez ensuite en maintenant l'antenne avec le bon angle.
+
+![http://cultibox.googlecode.com/svn/wiki/img/assemblage_antenne.png](http://cultibox.googlecode.com/svn/wiki/img/assemblage_antenne.png)
+
+### Insertion Carte SD ###
+Insérez la Carte SD dans le logement prévu à cet effet.
+
+![http://cultibox.googlecode.com/svn/wiki/img/assemblage_SD.png](http://cultibox.googlecode.com/svn/wiki/img/assemblage_SD.png)
+
+### Fixation ###
+Derrière la Cultibox, un scratch autocollant est disponible. Retirez la moitié du scratch:
+
+![http://cultibox.googlecode.com/svn/wiki/img/assemblage_Scotch_1.png](http://cultibox.googlecode.com/svn/wiki/img/assemblage_Scotch_1.png)
+
+Décollez le film plastique:
+
+![http://cultibox.googlecode.com/svn/wiki/img/assemblage_Scotch_2.png](http://cultibox.googlecode.com/svn/wiki/img/assemblage_Scotch_2.png)
+
+Collez cette moitié de scratch sur votre support (un mur de préférence). L'endroit où vous collez le scratch doit être lisse et propre. De plus il doit être en dehors de votre espace de culture.
+
+![http://cultibox.googlecode.com/svn/wiki/img/assemblage_Scotch_3.png](http://cultibox.googlecode.com/svn/wiki/img/assemblage_Scotch_3.png)
+
+Scratchez la Cultibox dessus:
+
+![http://cultibox.googlecode.com/svn/wiki/img/assemblage_Scotch_4.png](http://cultibox.googlecode.com/svn/wiki/img/assemblage_Scotch_4.png)
+
+**Il est impératif de ne jamais brancher de câble sur la Cultibox tant qu'elle n'est pas solidement fixée. Vous risquez de l'endommager définitivement**
+
+Vous pouvez aussi fixer la Cultibox sur un rail DIN avec l'un dex accessoires suivant :
+[Lien 1](http://fr.farnell.com/jsp/search/productdetail.jsp?SKU=2080711&MER=BN-2080711)
+[Lien 2](http://fr.farnell.com/jsp/search/productdetail.jsp?SKU=4189991&MER=BN-4189991)
+
+## Mise en place du capteur ##
+Installez le capteur dans l'espace de culture. Il ne doit pas être soumis à des projections d'eau.
+Connectez le câble blanc (RJ12) sur le capteur:
+
+![http://cultibox.googlecode.com/svn/wiki/img/assemblage_RJ12_2.png](http://cultibox.googlecode.com/svn/wiki/img/assemblage_RJ12_2.png)
+
+Connectez l'autre partie sur la Cultibox:
+
+![http://cultibox.googlecode.com/svn/wiki/img/assemblage_RJ12.png](http://cultibox.googlecode.com/svn/wiki/img/assemblage_RJ12.png)
+
+
+## Installation des prises ##
+
+Pour une aide plus détaillée, consultez la page suivante : [Ajout d'une nouvelle prise 1000W ou 3500W](install_Plug.md)
+
+  * Connectez la prise 1 (3500W) entre votre lampe et la prise secteur.
+  * Installez les deux autres prise en fonction des choix que vous avez réalisé dans l'étape de configuration.
+
+![http://cultibox.googlecode.com/svn/wiki/img/3500W.png](http://cultibox.googlecode.com/svn/wiki/img/3500W.png)
+
+![http://cultibox.googlecode.com/svn/wiki/img/prise2.png](http://cultibox.googlecode.com/svn/wiki/img/prise2.png)
+
+![http://cultibox.googlecode.com/svn/wiki/img/prise3.png](http://cultibox.googlecode.com/svn/wiki/img/prise3.png)
+
+## Branchement de l'alimentation ##
+Branchez l'adaptateur secteur-USB sur le secteur. Branchez ensuite le câble USB entre la Cultibox et l'adaptateur secteur.
+
+
+# Démarrage #
+Lors du branchement de l’adaptateur secteur, la Cultibox démarre. Elle ne peut pas fonctionner sans carte SD. Si vous n'avez pas inséré de carte SD, il est donc normal qu'elle affiche un message d'erreur.
+
+Un écran s'affiche vous permettant de régler l'heure.

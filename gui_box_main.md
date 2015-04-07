@@ -1,0 +1,44 @@
+# Sommaire #
+
+
+# Introduction #
+Au démarrage, l'interface graphique de la Cultibox affiche les informations permettant de visualiser rapidement l'état de votre espace de culture.
+
+# Description de l'interface graphique #
+L'écran suivant s'affiche au démarrage:
+
+![http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_main.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_main.png)
+
+On retrouve sur cet écran:
+  * En haut à droite: l'heure actuelle en alternance avec le jour actuel
+  * En haut à gauche : Un symbole qui indique la présence ou non de la carte SD. Un petit "i" apparaît si une action du calendrier est prévue pour aujourd'hui.
+  * Au centre: la température actuelle en alternance avec l'humidité actuelle
+
+Deux actions sont possibles à partir de cet écran:
+  * Cliquer sur le bouton central: Affichage du [Menu principal](gui_box_menu.md)
+  * Cliquer sur les boutons de droite / gauche / haut / bas : défilement des informations
+
+## Défilement des informations ##
+
+En cliquant à droite ou a gauche, on fait défiler différentes informations:
+  * Température actuelle
+  * Humidité actuelle
+  * Température Min / Max de la journée
+  * Humidité Min / Max de la journée
+  * Événement du jour
+
+![http://cultibox.googlecode.com/svn/wiki/img/gui_box_main_defil.png](http://cultibox.googlecode.com/svn/wiki/img/gui_box_main_defil.png)
+
+Pour afficher les informations des autres capteurs, vous pouvez appuyer sur le bouton Haut ou le bouton Bas. Vous accédez ainsi aux valeurs remontées par chacun des capteurs.
+
+![http://cultibox.googlecode.com/svn/wiki/img/gui_box_main_defil_large.png](http://cultibox.googlecode.com/svn/wiki/img/gui_box_main_defil_large.png)
+
+# Fonctionnement sans carte SD #
+
+Lors du retrait de la carte SD, la Cultibox est capable de réaliser quelques actions (5). Une fois la carte retirée, l'écran suivant s'affiche :
+
+![http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_mode_degrade.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_mode_degrade.png)
+
+Lorsque la Cultibox n'a plus d'action enregistrée dans son tampon mémoire, elle pilote les prises en suivant la dernière action de son tampon. De plus, elle affiche l'écran suivant :
+
+![http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_mode_survie.png](http://cultibox.googlecode.com/svn/wiki/img/lcd_menu_param_cultibox_mode_survie.png)

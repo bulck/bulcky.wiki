@@ -1,0 +1,71 @@
+# Sommaire #
+
+
+# Introduction #
+
+Afin de compléter votre système, il est possible d'ajouter des prises supplémentaires. La Cultibox peut piloter jusqu'à 10 prises.
+
+# Configuration du logiciel #
+Trois étapes sont nécessaires à la configuration du logiciel:
+  1. Définition du nombre de prise
+  1. Configuration de la nouvelle prise
+  1. Création du programme de la nouvelle prise
+
+Il faut tout d'abord brancher la carte SD dans l'ordinateur et exécuter le programme Cultibox.
+
+## Définition du nombre de prise ##
+Cliquer sur l'onglet "Configuration":
+
+![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_conf.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_conf.png)
+
+Puis sur "Cultibox".
+
+![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_conf_cultibox.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_conf_cultibox.png)
+
+Dans le champ "Nombre de prises de votre système:" sélectionner le nouveau nombre total de prise.
+
+Cliquer sur "Enregistrer la configuration"
+
+## Configuration de la nouvelle prise ##
+Cliquer sur l'onglet "Prises".
+
+![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_plugs.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_plugs.png)
+
+Sélectionner le numéro correspondant à la nouvelle prise.
+
+![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_plugs_main.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_plugs_main.png)
+
+Remplir les différents champs:
+  * État de la prise : Vous pouvez désactiver la prise. Dans ce cas elle n'apparaitra plus dans les programmes ni dans les graphes de puissance.
+  * Nom de la prise : Il est possible de renommer la prise en remplissant le champ.
+  * Type de prise : C'est ici qu'on indique au programme si la prise est une prise 1000W ou une prise 3500W. **Il faut absolument remplir correctement ce champ, sinon la prise ne sera pas correctement pilotée par la Cultibox.**
+  * Type d'élément branché sur la prise : En indiquant le type d'élément branché sur la prise, vous indiquez quelle variable d'environnement (température ou humidité) sera impactée par la mise en route de cette prise. Si l'élément branché n'est pas une lampe ou n'impacte ni la température et l'humidité, veuillez choisir le type "Inconnu".
+  * Puissance consommée : En indiquant la puissance consommée vous permettez au logiciel de calculer correctement le coût de votre installation.
+  * Tolérance de la prise : Indiquer la tolérance acceptée pour la régulation de cette prise. Pour plus d'informations voir [Régulation](gui_soft_prog_regul.md)
+  * Capteur utilisé pour la régulation : La régulation est effectuée en fonction des valeurs données par un capteur. Choisissez dans ce champ le capteur.
+  * Régulation secondaire de la prise : Ce champ ne doit être activé que dans des cas très particuliers. Pour la majorité des utilisateurs, il n'est pas nécéssaire d'activer ce champ. Pour plus d'informations voir [gui\_soft\_prog\_regul#Régulation\_secondaire Régulation].
+
+Pour une aide plus détaillée, consulter la page suivante : [Configuration](gui_soft_conf.md)
+
+Cliquer sur "Enregistrer la configuration".
+
+## Création du programme de la nouvelle prise ##
+Cliquer sur l'onglet "Programme".
+
+![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_programm.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_programm.png)
+
+Indiquer le programme pour votre nouvelle prise.
+
+# Branchement #
+Une fois le logiciel configuré, vous pouvez retirer votre carte SD et la brancher dans la Cultibox.
+Vous pouvez maintenant installer votre nouvelle prise. Il a été remarqué que les prises 3500W peuvent avoir un comportement particulier si elles sont trop proches les unes des autres. Il est conseillé de les séparer de 80cm.
+
+La puissance maximum de l’élément que vous pouvez brancher sur la Cultibox dépend de la nature de cet élément. Pour connaitre la puissance maximum de l'élément en fonction du type de prise, veuillez vous référer au tableau ci-dessous:
+| **Élément** | **Puissance maximum avec une prise 1000W** | **Puissance maximum avec une prise 3500W** |
+|:--------------|:-------------------------------------------|:-------------------------------------------|
+| Lampe HPS | 150W | 600W |
+| Lampe MH | 150W | 600W |
+| Chauffage | 1000W | 3500W |
+| Pompe | 150W | 600W |
+| Élément purement résistif | 1000W | 3500W |
+| Élément inductif ou capacitif | 1000W | 3500W |

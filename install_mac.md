@@ -1,0 +1,73 @@
+# Sommaire #
+
+
+# Introduction #
+Cette page décrit les étapes pour installer/désinstaller le logiciel dans un environnement Mac.
+
+Pour télécharger la dernière version du logiciel:
+  * Suivre le lien qui apparaît en haut de l'interface. Ce lien n'est présent que si une nouvelle version est disponible.
+  * Aller sur http://www.cultibox.fr puis dans l'onglet téléchargement, récupérer la version qui correspond à votre système d'exploitation.
+
+# Installation #
+
+Double-cliquez sur le package que vous venez de télécharger.
+La fenêtre suivante s'ouvre. Cliquez sur **Continuer** :
+
+![http://cultibox.googlecode.com/svn/wiki/img/install_mac_1.png](http://cultibox.googlecode.com/svn/wiki/img/install_mac_1.png)
+
+Lisez attentivement la licence du logiciel puis cliquez sur **Continuer**:
+
+![http://cultibox.googlecode.com/svn/wiki/img/install_mac_2.png](http://cultibox.googlecode.com/svn/wiki/img/install_mac_2.png)
+
+Vous devez accepter la licence du logiciel pour continuer:
+
+![http://cultibox.googlecode.com/svn/wiki/img/install_mac_3.png](http://cultibox.googlecode.com/svn/wiki/img/install_mac_3.png)
+
+Cliquez ensuite sur **Continuer** pour installer le logiciel pour tous les utilisateurs:
+
+![http://cultibox.googlecode.com/svn/wiki/img/install_mac_4.png](http://cultibox.googlecode.com/svn/wiki/img/install_mac_4.png)
+
+Cliquez sur **Installer**. Pour que l'installation démarre:
+
+![http://cultibox.googlecode.com/svn/wiki/img/install_mac_5.png](http://cultibox.googlecode.com/svn/wiki/img/install_mac_5.png)
+
+Une identification est demandée pour installer les services necéssaires au bon fonctionnement du logiciel, rentrez votre nom utilisateur et votre mot de passe:
+
+![http://cultibox.googlecode.com/svn/wiki/img/install_mac_6.png](http://cultibox.googlecode.com/svn/wiki/img/install_mac_6.png)
+
+Le logiciel s'installe:
+
+![http://cultibox.googlecode.com/svn/wiki/img/install_mac_7.png](http://cultibox.googlecode.com/svn/wiki/img/install_mac_7.png)
+
+Une fois l'installation terminée, la fenêtre suivante s'ouvre:
+
+![http://cultibox.googlecode.com/svn/wiki/img/install_mac_8.png](http://cultibox.googlecode.com/svn/wiki/img/install_mac_8.png)
+
+# Lancement du logiciel #
+
+  * Une icône du logiciel est disponible dans le dossier: **/Applications**.
+![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_mac1.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_mac1.png)
+
+  * Vous pouvez aussi entrer l'adresse suivante dans votre navigateur Internet:
+
+```
+http://localhost:6891/cultibox/
+```
+
+![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_mac1.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_start_mac1.png)
+
+# Mise à jour #
+
+Pour mettre à jour votre logiciel, il vous suffira de suicre les mêmes étapes que par la partie Installation. Le programme gérera la mise à jour automatiquement.
+
+# Désinstallation #
+
+Pour désintaller le logiciel de votre ordinateur, il vous suffira de lancer le programme de désinstallation en double-cliquant sur le fichier **/Applications/cultibox/package/cultibox-uninstall.pkg**
+
+Le programme vous demandera un mot de passe afin de réaliser la désintallation, il vous suffira de rentrer votre mot de passe utilisateur.
+Suivez ensuite les étapes de désinstallation permettant de copier le script de désinstallation adapté à votre ordinateur puis à l'éxécuter.
+
+
+**Remarque 1**: Si vous avez rajouté manuellement des fichiers, ces derniers ne seront pas supprimés et seront toujours présents dans le répertoire "/Applications/cultibox". Il vous faudra les supprimer manuellement.
+
+**Remarque 2**: Si vous avez utilisé les outils de sauvegarde ou de restauration de vos données, des fichiers seront toujours présents dans votre répertoire utilisateur dans le dossier "cultibox". Il vous faudra les supprimer manuellement.

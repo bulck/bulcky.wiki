@@ -1,0 +1,56 @@
+# Sommaire #
+
+
+# Introduction #
+
+L'objectif de ce chapitre est d'expliquer comment mettre en place une régulation de niveau d'eau à l'aide d'une pompe et d'un capteur de niveau d'eau.
+
+# Pré-requis #
+
+Pour effectuer une régulation de niveau d'eau, il vous faut :
+  * Une pompe alimentée en 220V
+  * Une prise 1000W
+
+![http://cultibox.googlecode.com/svn/wiki/img/prise2.png](http://cultibox.googlecode.com/svn/wiki/img/prise2.png)
+
+  * Un capteur de niveau d'eau
+
+![http://cultibox.googlecode.com/svn/wiki/img/capteur_niveau_eau_pack.png](http://cultibox.googlecode.com/svn/wiki/img/capteur_niveau_eau_pack.png)
+
+Il faut aussi avoir suivit la procédure de mise en place du capteur : [procédure](install_sensor_water_level.md)
+
+# Configuration du logiciel #
+
+Pour illustrer l'exemple, nous considérons les éléments suivants:
+  * La prise a le numéro 8
+  * Le capteur a le numéro 5
+
+  * Ouvrir le logiciel Cultibox
+  * Cliquer sur l'onglet "Configuration" puis dans la zone "Interface", mettre à "oui" le champs "Autoriser la modification des options avancées de régulation:"
+
+![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programm_water_level_6.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programm_water_level_6.png)
+
+  * Cliquer sur l'onglet prise
+
+![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_plugs.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_menu_plugs.png)
+
+  * Sélectionner le numéro de la prise qui va servir pour piloter la pompe
+
+  * Dans la liste déroulante associée au type d'élément branché, sélectionner "Pompe à eau"
+
+![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programm_water_level_2.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programm_water_level_2.png)
+
+  * Pour les capteurs utilisés, sélectionner à Non tous les capteurs sauf pour le capteur utilisé pour la régulation
+
+![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programm_water_level_3.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programm_water_level_3.png)
+
+  * Cliquer sur le bouton "Sauvegarder les changements et configurer le programme de la prise 8"
+
+![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programm_water_level_4.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programm_water_level_4.png)
+
+  * Vous êtes maintenant dans l'onglet programme
+  * Sélectionner "Régulation"
+  * Indiquer l'heure de début et de fin. En général, pour une régulation de niveau, l'heure de début est 00:00:00 et l'heure de fin est 23:59:59.
+  * Indiquer la hauteur de régulation.
+
+![http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programm_water_level_5.png](http://cultibox.googlecode.com/svn/wiki/img/gui_soft_programm_water_level_5.png)
