@@ -15,7 +15,7 @@ Cette documentation est en constante amélioration. Si vous avez des questions p
   * [Guide rapide](quick_guide.md)
   * [Introduction](Introduction.md)
     * [Règles de sécurité](general_caution.md)
-    * [Contenu du paquet](contents.md)
+    * [Contenu du paquet](contents)
     * [Service après vente](sav.md)
     * [Recyclage](recyclage.md)
     * [Fabrication française](fabrication.md)
