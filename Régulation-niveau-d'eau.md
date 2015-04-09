@@ -1,6 +1,3 @@
-# Sommaire #
-
-
 # Introduction #
 
 L'objectif de ce chapitre est d'expliquer comment mettre en place une régulation de niveau d'eau à l'aide d'une pompe et d'un capteur de niveau d'eau.
