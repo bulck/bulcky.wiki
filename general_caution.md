@@ -19,10 +19,12 @@ Conducteurs dénudés, bornes électriques accessibles et autres appareillages d
 
 # Cultibox #
 Pour l'ensemble du système les règles suivantes doivent être respectées:
+
   * Cet appareil n'est pas destiné à être utilisé par des personnes (notamment des enfants) dont les capacités physiques, sensorielles ou intellectuelles sont réduites, ou par des personnes manquant d'expérience ou de connaissance.
 
 ## Boitier principal ##
 Le boitier principal doit être installé en dehors de l'espace de culture. Les règles suivantes doivent être respectées:
+
   * La température doit être comprise entre 5 et 40°C.
   * L'humidité doit être comprise entre 5 et 90% RH.
   * Aucune projection d'eau ou de vapeur sur le boitier.
@@ -32,6 +34,7 @@ Le boitier principal doit être installé en dehors de l'espace de culture. Les 
 
 ## Capteur ##
 Le capteur doit être situé dans l'espace de culture. Les règles suivantes doivent être respectées:
+
   * La température doit être comprise entre 5 et 40°C.
   * L'humidité doit être comprise entre 5 et 90% RH.
   * Aucune projection d'eau ou de vapeur sur le boitier.
@@ -43,6 +46,7 @@ Le câble ne doit pas être installé à proximité de l’alimentation des lamp
 La prise 3500W permet de piloter des éléments gourmands en énergie. Les 3500W annoncés correspondent à une puissance résistive pure, par exemple un chauffage.
 Si vous branchez une lampe HPS ou MH sur cette prise, la puissance maximale autorisée est de **600W**.
 Les règles suivantes doivent être respectées:
+
   * La tension secteur locale doit être : 230V 50Hz
   * La température doit être comprise entre 0 et 40°C.
   * L'humidité doit être comprise entre 5 et 90% RH.
@@ -54,6 +58,7 @@ Les règles suivantes doivent être respectées:
 La prise 1000W permet de piloter des éléments gourmands en énergie. Les 1000W annoncés correspondent à une puissance résistive pure, par exemple, un chauffage.
 Si vous branchez une lampe HPS ou MH sur cette prise, la puissance maximale autorisée est de **150W**.
 Les règles suivantes doivent être respectées:
+
   * La tension secteur locale doit être : 230V 50Hz
   * La température doit être comprise entre 0 et 40°C.
   * L'humidité doit être comprise entre 5 et 90% RH.
@@ -64,6 +69,7 @@ Les règles suivantes doivent être respectées:
 ## Adaptateur secteur ##
 L'adaptateur secteur permet d'alimenter la Cultibox en électricité.
 Les règles suivantes doivent être respectées:
+
   * La tension secteur locale doit être : 230V 50Hz
   * La température doit être comprise entre 0 et 40°C.
   * L'humidité doit être comprise entre 5 et 90% RH.
@@ -72,6 +78,7 @@ Les règles suivantes doivent être respectées:
 
 # Stockage #
 Lors du stockage, les conditions suivantes doivent être respectées:
+
   * Température : entre 0°C et 60°C
   * Humidité : entre 5% et 95%RH
   * Choque maximum : 30g
@@ -92,6 +99,7 @@ La Cultibox intègre une pile pour conserver l'heure. La pile ne doit pas être 
 
 # Configuration minimale de l'ordinateur #
 Ordinateur Fixe :
+
   * Système d'exploitation : Mac os X (Snow Lepoard ou plus récent) ou Windows Xp/Vista/Seven/Eight (32 ou 6bBits) ou Linux Ubuntu (Saucy Salamander ou plus récent - 32 ou 64bits)
   * Vous devez posséder les droits administrateur
   * Processeur : Intel Pentium IV, 2.8MHz ou équivalent
@@ -101,6 +109,7 @@ Ordinateur Fixe :
   * Clavier et souris
 
 Ordinateur portable :
+
   * Système d'exploitation : Mac os X (Snow Lepoard ou plus récent) ou Windows Xp/Vista/Seven/Eight (32 ou 64Bits) ou Linux Ubuntu (Saucy Salamander ou plus récent - 32 ou 64bits)
   * Vous devez posséder les droits administrateur
   * Processeur : Intel Pentium M, 1.4MHz ou équivalent
