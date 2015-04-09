@@ -6,10 +6,6 @@ Nous vous remercions d'avoir choisi la Cultibox pour contrôler votre environnem
 
 Cette documentation est en constante amélioration. Si vous avez des questions particulières ou si certains points ne sont pas suffisamment clairs, contactez nous.
 
-<a href='Hidden comment: 
-\begin{comment}
-'></a>
-
 # Sommaire de la documentation #
 
   * [Guide rapide](quick_guide)
@@ -76,7 +72,3 @@ Cette documentation est en constante amélioration. Si vous avez des questions p
     * [Futures évolutions](evolution)
     * [Cahier des charges](pts)
     * [Déclaration CE](declaration_ce)
-
-<a href='Hidden comment: 
-\end{comment}
-'></a>
