@@ -479,6 +479,11 @@ general_log_file        = /var/log/mysql/mysql.log
 general_log             = 1
 ```
 
+Modifier aussi la section [mysql] pour rajouter la ligne suivante:
+{{{
+local-infile= 1
+}}}
+
   * Redémarrage du serveur:
 
 ```
