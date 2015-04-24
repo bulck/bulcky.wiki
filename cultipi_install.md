@@ -479,6 +479,11 @@ general_log_file        = /var/log/mysql/mysql.log
 general_log             = 1
 ```
 
+Modifier aussi la section [mysql] pour rajouter la ligne suivante:
+```
+local-infile= 1
+```
+
   * Redémarrage du serveur:
 
 ```
@@ -563,7 +568,7 @@ Editer le fichier **/etc/rc.local** et remplacer le fichier par les lignes suiva
 #!/bin/bash 
 
 #Case of an adHoc network:
-if [ "`/bin/grep cultipi_ /etc/network/interfaces`" != "" ]; then
+if [ "`/bin/grep 10.0.0.100 /etc/network/interfaces`" != "" ] && [ "`/sbin/ifconfig wlan0`" != "" ]; then
     #Configuration of the captiv portal if it's not the case yet:
     if [ "`/sbin/iptables -L -t nat | /bin/grep 10.0.0.100`" == "" ]; then
         /sbin/iptables -t nat -A PREROUTING -i wlan0 -p tcp --dport 80 -j DNAT --to-destination 10.0.0.100:80

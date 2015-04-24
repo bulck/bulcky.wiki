@@ -357,3 +357,15 @@ update-rc.d -f cultipi defaults
 ```
 tclsh /opt/cultipi/cultiPi/cultiPistop.tcl
 ```
+
+  * Pour modifier le niveau de trace de chaque module, créez un fichier php dans le dossier cultibox\main\libs\user_config  et indiquez dedans le niveau de trace désiré pour chaque module : 
+
+```
+<?php
+$GLOBALS['CULTIPI']['TRACE_LEVEL']['cultiPi']          = "warning";
+$GLOBALS['CULTIPI']['TRACE_LEVEL']['serverAcqSensor']  = "warning";
+$GLOBALS['CULTIPI']['TRACE_LEVEL']['serverHisto']      = "warning";
+$GLOBALS['CULTIPI']['TRACE_LEVEL']['serverLog']        = "warning";
+$GLOBALS['CULTIPI']['TRACE_LEVEL']['serverPlugUpdate'] = "info";
+?>
+```
