@@ -734,13 +734,20 @@ en:
 ```
 use-ipv6=no
 ```
-
+ 
 Relancer ensuite **avahi** avec la commande:
 
 ```
 /etc/init.d/avahi-daemon force-reload
 ```
 
+ * Numéro de version de l'image
+
+Pour configurer la version de l'image:
+
+```
+echo "150421" > /VERSION
+```
 
 # Ajout du système Cultipi #
 
