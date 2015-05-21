@@ -378,7 +378,7 @@ upload_max_filesize = 64M
 
 ```
 mkdir -p /etc/lighttpd/ssl
-openssl req -new -x509 -keyout cultipi.pem -out server.pem -days 365 -nodes
+openssl req -new -x509 -keyout cultipi.pem -out server.pem -days 3650 -nodes
 chmod -R 600 /etc/lighttpd/ssl
 ```
 
@@ -493,7 +493,7 @@ include_shell "/usr/share/lighttpd/include-conf-enabled.pl"
 
 $SERVER["socket"] == ":443" {
   ssl.engine = "enable" 
-  ssl.pemfile = "/etc/lighttpd/lighttpd.pem" 
+  ssl.pemfile = "/etc/lighttpd/ssl/cultipi.pem" 
 }
 
 
@@ -516,15 +516,6 @@ auth.require = ( "/cultibox/" =>
     "require" => "valid-user"
     )
 )
-
-```
-Configurez ensuite le certificat:
-
-```
-cd /etc/lighttpd/
-openssl req -new -x509 -keyout lighttpd.pem -out lighttpd.pem -days 3650 -nodes
-chmod 400 lighttpd.pem
-```
 
 Créez le répertoire setup puis relancez le serveur:
 
