@@ -516,6 +516,7 @@ auth.require = ( "/cultibox/" =>
     "require" => "valid-user"
     )
 )
+```
 
 Créez le répertoire setup puis relancez le serveur:
 
