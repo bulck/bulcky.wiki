@@ -561,7 +561,7 @@ local-infile= 1
 
 Exécuter les commandes suivantes dans un terminal:
 
-{{{
+```
 sed -i "s/; thread \/usr\/local\/etc\/thread1.conf/thread \/etc\/culticam\/thread1.conf/g" /etc/motion/motion.conf
 sed -i "s/; thread \/usr\/local\/etc\/thread2.conf/thread \/etc\/culticam\/thread2.conf/g" /etc/motion/motion.conf
 sed -i "s/; thread \/usr\/local\/etc\/thread3.conf/thread \/etc\/culticam\/thread3.conf/g" /etc/motion/motion.conf
@@ -570,7 +570,7 @@ sed -i "s/daemon off/daemon on/g" /etc/motion/motion.conf
 sed -i "s/webcam_localhost on/webcam_localhost off/g" /etc/motion/motion.conf
 sed -i "s/start_motion_daemon=no/start_motion_daemon=yes/g" /etc/default/motion
 update-rc.d -f motion remove
-}}}
+```
 
 # Configuration du réseau du Cultipi #
   * Ajout des firmwares wifi disponibles:
