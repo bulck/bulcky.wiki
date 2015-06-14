@@ -106,7 +106,7 @@ dpkg-reconfigure tzdata
   * Installation des packages utilitaires:
 
 ```
-apt-get install sudo localepurge vim libnss-mdns avahi-daemon tcl ifplugd fswebcam bootlogd zip unzip unrar-free ttf-mscorefonts-installer tcl-tls motion
+apt-get install sudo localepurge vim libnss-mdns avahi-daemon tcl ifplugd fswebcam bootlogd zip unzip unrar-free ttf-mscorefonts-installer tcl-tls 
 ```
 
   * Modification de cron.daily:
@@ -557,7 +557,20 @@ local-infile= 1
 /etc/init.d/mysql force-reload
 ```
 
+## Configuration de motion pour la webcam ##
 
+Exécuter les commandes suivantes dans un terminal:
+
+{{{
+sed -i "s/; thread \/usr\/local\/etc\/thread1.conf/thread \/etc\/culticam\/thread1.conf/g" /etc/motion/motion.conf
+sed -i "s/; thread \/usr\/local\/etc\/thread2.conf/thread \/etc\/culticam\/thread2.conf/g" /etc/motion/motion.conf
+sed -i "s/; thread \/usr\/local\/etc\/thread3.conf/thread \/etc\/culticam\/thread3.conf/g" /etc/motion/motion.conf
+sed -i "s/; thread \/usr\/local\/etc\/thread4.conf/thread \/etc\/culticam\/thread4.conf/g" /etc/motion/motion.conf
+sed -i "s/daemon off/daemon on/g" /etc/motion/motion.conf
+sed -i "s/webcam_localhost on/webcam_localhost off/g" /etc/motion/motion.conf
+sed -i "s/start_motion_daemon=no/start_motion_daemon=yes/g" /etc/default/motion
+update-rc.d -f motion remove
+}}}
 
 # Configuration du réseau du Cultipi #
   * Ajout des firmwares wifi disponibles:
