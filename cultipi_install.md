@@ -103,10 +103,10 @@ dpkg-reconfigure tzdata
 ```
 
 
-  * Installation des packages utiles et utilitaires:
+  * Installation des packages utilitaires:
 
 ```
-apt-get install sudo localepurge vim libnss-mdns avahi-daemon tcl ifplugd fswebcam bootlogd zip unzip unrar-free ttf-mscorefonts-installer tcl-tls
+apt-get install sudo localepurge vim libnss-mdns avahi-daemon tcl ifplugd fswebcam bootlogd zip unzip unrar-free ttf-mscorefonts-installer tcl-tls motion
 ```
 
   * Modification de cron.daily:
