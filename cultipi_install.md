@@ -137,7 +137,7 @@ Relancer le service:
 ```
 service ssh restart
 ```
-Editer le fichier */etc/ssh/ssh_config* et ajouter les lignes suivantes à la fin:
+Editer le fichier **/etc/ssh/ssh_config** et ajouter les lignes suivantes à la fin:
 
 ```
     StrictHostKeyChecking no
