@@ -137,7 +137,13 @@ Relancer le service:
 ```
 service ssh restart
 ```
+Editer le fichier */etc/ssh/ssh_config* et ajouter les lignes suivantes à la fin:
 
+```
+    StrictHostKeyChecking no
+    UserKnownHostsFile /dev/null
+    ServerAliveInterval 60
+```
 
   * Ajout de l'utilisateur Cultipi, suppression de l'utilisateur pi:
 
