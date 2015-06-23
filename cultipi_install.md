@@ -653,14 +653,14 @@ Editer le fichier **/etc/rc.local** et remplacer le fichier par les lignes suiva
 ```
 #!/bin/bash 
 
-#Case of an adHoc network:
+#Case of an Access Point:
 if [ "`/bin/grep 10.0.0.100 /etc/network/interfaces`" != "" ] && [ "`/sbin/ifconfig wlan0`" != "" ]; then
     #Configuration of the captiv portal if it's not the case yet:
     if [ "`/sbin/iptables -L -t nat | /bin/grep 10.0.0.100`" == "" ]; then
         /sbin/iptables -t nat -A PREROUTING -i wlan0 -p tcp --dport 80 -j DNAT --to-destination 10.0.0.100:80
     fi
 else
-    #If it's not an adHoc network, deleteting captiv portal configuration:
+    #If it's not an Acces Point mode , deleteting captiv portal configuration:
     for i in $(/sbin/iptables -t nat --line-numbers -L | /bin/grep ^[0-9] | /usr/bin/awk '{ print $1 }' | /usr/bin/tac ); do /sbin/iptables -t nat -D PREROUTING $i; done
 fi
 
@@ -672,11 +672,26 @@ else
     /sbin/ifdown --force eth0
 fi
 
+default="no"
+if [ "`cat /sys/class/net/eth0/carrier 2>/dev/null`" == "1" ]; then
+    gw="`grep 'post-up /sbin/route add default gw' /etc/network/interfaces|grep eth0|sed -e 's/post-up //g'`"
+    if [ "$gw" != "" ]; then
+        default="yes"
+        eval $gw
+    fi
+fi
+
+if [ "`/sbin/ifconfig wlan0 2>/dev/null`" != "" ] && [ "$default" == "no" ]; then
+    gw="`grep 'post-up /sbin/route add default gw' /etc/network/interfaces|grep wlan0|sed -e 's/post-up //g'`"
+    if [ "$gw" != "" ]; then
+        eval $gw
+    fi
+fi
+
 #Configuration of the keymap in FR:
 /usr/bin/loadkeys fr
 
 exit 0
-
 ```
 
 Ce morceau de code permettra de générer le nom du réseau adHoc de connexion avec l'adresse Mac de votre module Wifi si votre Raspberry démarre avec un module wifi connecté.
