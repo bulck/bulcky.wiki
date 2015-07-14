@@ -372,7 +372,7 @@ $GLOBALS['CULTIPI']['TRACE_LEVEL']['serverPlugUpdate'] = "info";
   * Pour ajouter le dépôt de test : 
 
 ```
-cp /etc/apt/source.list.d/cultibox.list /etc/apt/source.list.d/cultibox-dev.list
+cp /etc/apt/sources.list.d/cultibox.list /etc/apt/sources.list.d/cultibox-dev.list
 ```
 
 Puis éditer le fichier cultibox-dev.list et changer http://www.greenbox-botanic.com/cultibox/repository/armhf/ par http://www.greenbox-botanic.com/cultibox/repository-dev/armhf/

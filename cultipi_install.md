@@ -103,10 +103,10 @@ dpkg-reconfigure tzdata
 ```
 
 
-  * Installation des packages utiles et utilitaires:
+  * Installation des packages utilitaires:
 
 ```
-apt-get install sudo localepurge vim libnss-mdns avahi-daemon tcl ifplugd fswebcam bootlogd zip unzip unrar-free ttf-mscorefonts-installer tcl-tls
+apt-get install sudo localepurge vim libnss-mdns avahi-daemon tcl ifplugd fswebcam bootlogd zip unzip unrar-free ttf-mscorefonts-installer tcl-tls 
 ```
 
   * Modification de cron.daily:
@@ -137,7 +137,13 @@ Relancer le service:
 ```
 service ssh restart
 ```
+Editer le fichier **/etc/ssh/ssh_config** et ajouter les lignes suivantes à la fin:
 
+```
+    StrictHostKeyChecking no
+    UserKnownHostsFile /dev/null
+    ServerAliveInterval 60
+```
 
   * Ajout de l'utilisateur Cultipi, suppression de l'utilisateur pi:
 
@@ -378,7 +384,7 @@ upload_max_filesize = 64M
 
 ```
 mkdir -p /etc/lighttpd/ssl
-openssl req -new -x509 -keyout cultipi.pem -out server.pem -days 365 -nodes
+openssl req -new -x509 -keyout cultipi.pem -out server.pem -days 3650 -nodes
 chmod -R 600 /etc/lighttpd/ssl
 ```
 
@@ -449,7 +455,74 @@ auth.require = ( "/cultibox/" =>
 )
 
 ```
+* Configuration du fichier lighttpd.conf.https:
 
+```
+vi /etc/lighttpd/lighttpd.conf
+```
+
+Le fichier doit ressembler à cela:
+
+```
+server.modules = (
+   "mod_access",
+   "mod_alias",
+   "mod_compress",
+   "mod_redirect",
+   "mod_auth"
+   #"mod_rewrite",
+)
+
+server.document-root        = "/var/www"
+server.upload-dirs          = ( "/var/cache/lighttpd/uploads" )
+server.errorlog             = "/var/log/lighttpd/error.log"
+server.pid-file             = "/var/run/lighttpd.pid"
+server.username             = "www-data"
+server.groupname            = "www-data"
+server.port                 = 80
+
+auth.backend = "htdigest"
+auth.backend.htdigest.userfile = "/etc/lighttpd/.passwd"
+auth.debug = 2
+
+index-file.names            = ( "index.php", "index.html", "index.lighttpd.html" )
+url.access-deny             = ( "~", ".inc" )
+static-file.exclude-extensions = ( ".php", ".pl", ".fcgi" )
+
+compress.cache-dir          = "/var/cache/lighttpd/compress/"
+compress.filetype           = ( "application/javascript", "text/css", "text/html", "text/plain" )
+
+# default listening port for IPv6 falls back to the IPv4 port
+include_shell "/usr/share/lighttpd/use-ipv6.pl " + server.port
+include_shell "/usr/share/lighttpd/create-mime.assign.pl"
+include_shell "/usr/share/lighttpd/include-conf-enabled.pl"
+
+$SERVER["socket"] == ":443" {
+  ssl.engine = "enable" 
+  ssl.pemfile = "/etc/lighttpd/ssl/cultipi.pem" 
+}
+
+
+$HTTP["scheme"] == "http" {
+    # capture vhost name with regex conditiona -> %0 in redirect pattern
+    # must be the most inner block to the redirect rule
+    $HTTP["host"] =~ ".*" {
+        url.redirect = (".*" => "https://%0$0")
+    }
+}
+
+url.redirect = ("^/$" => "/cultibox/")
+
+
+
+auth.require = ( "/cultibox/" =>
+    (
+    "method" => "digest",
+    "realm" => "Identification",
+    "require" => "valid-user"
+    )
+)
+```
 
 Créez le répertoire setup puis relancez le serveur:
 
@@ -490,7 +563,20 @@ local-infile= 1
 /etc/init.d/mysql force-reload
 ```
 
+## Configuration de motion pour la webcam ##
 
+Exécuter les commandes suivantes dans un terminal:
+
+```
+sed -i "s/; thread \/usr\/local\/etc\/thread1.conf/thread \/etc\/culticam\/thread1.conf/g" /etc/motion/motion.conf
+sed -i "s/; thread \/usr\/local\/etc\/thread2.conf/thread \/etc\/culticam\/thread2.conf/g" /etc/motion/motion.conf
+sed -i "s/; thread \/usr\/local\/etc\/thread3.conf/thread \/etc\/culticam\/thread3.conf/g" /etc/motion/motion.conf
+sed -i "s/; thread \/usr\/local\/etc\/thread4.conf/thread \/etc\/culticam\/thread4.conf/g" /etc/motion/motion.conf
+sed -i "s/daemon off/daemon on/g" /etc/motion/motion.conf
+sed -i "s/webcam_localhost on/webcam_localhost off/g" /etc/motion/motion.conf
+sed -i "s/start_motion_daemon=no/start_motion_daemon=yes/g" /etc/default/motion
+update-rc.d -f motion remove
+```
 
 # Configuration du réseau du Cultipi #
   * Ajout des firmwares wifi disponibles:
@@ -567,14 +653,14 @@ Editer le fichier **/etc/rc.local** et remplacer le fichier par les lignes suiva
 ```
 #!/bin/bash 
 
-#Case of an adHoc network:
+#Case of an Access Point:
 if [ "`/bin/grep 10.0.0.100 /etc/network/interfaces`" != "" ] && [ "`/sbin/ifconfig wlan0`" != "" ]; then
     #Configuration of the captiv portal if it's not the case yet:
     if [ "`/sbin/iptables -L -t nat | /bin/grep 10.0.0.100`" == "" ]; then
         /sbin/iptables -t nat -A PREROUTING -i wlan0 -p tcp --dport 80 -j DNAT --to-destination 10.0.0.100:80
     fi
 else
-    #If it's not an adHoc network, deleteting captiv portal configuration:
+    #If it's not an Acces Point mode , deleteting captiv portal configuration:
     for i in $(/sbin/iptables -t nat --line-numbers -L | /bin/grep ^[0-9] | /usr/bin/awk '{ print $1 }' | /usr/bin/tac ); do /sbin/iptables -t nat -D PREROUTING $i; done
 fi
 
@@ -586,11 +672,26 @@ else
     /sbin/ifdown --force eth0
 fi
 
+default="no"
+if [ "`cat /sys/class/net/eth0/carrier 2>/dev/null`" == "1" ]; then
+    gw="`grep 'post-up /sbin/route add default gw' /etc/network/interfaces|grep eth0|sed -e 's/post-up //g'`"
+    if [ "$gw" != "" ]; then
+        default="yes"
+        eval $gw
+    fi
+fi
+
+if [ "`/sbin/ifconfig wlan0 2>/dev/null`" != "" ] && [ "$default" == "no" ]; then
+    gw="`grep 'post-up /sbin/route add default gw' /etc/network/interfaces|grep wlan0|sed -e 's/post-up //g'`"
+    if [ "$gw" != "" ]; then
+        eval $gw
+    fi
+fi
+
 #Configuration of the keymap in FR:
 /usr/bin/loadkeys fr
 
 exit 0
-
 ```
 
 Ce morceau de code permettra de générer le nom du réseau adHoc de connexion avec l'adresse Mac de votre module Wifi si votre Raspberry démarre avec un module wifi connecté.
@@ -616,10 +717,24 @@ Puis éditer le fichier **/etc/ifplugd/action.d/ifupdown** pour qu'il ressemble 
 logger -t IFPLUGD: $1 $2
 
 #For routes, we have to restart network:
+
 route del default
 if [ "$2" == "up" ]; then
+    default="no"
     if [ "`cat /sys/class/net/eth0/carrier 2>/dev/null`" == "1" ]; then
         /sbin/ifup --force eth0
+        gw="`grep 'post-up /sbin/route add default gw' /etc/network/interfaces|grep eth0|sed -e 's/post-up //g'`"
+        if [ "$gw" != "" ]; then
+            default="yes"
+            eval $gw
+        fi
+    fi
+
+    if [ "`/sbin/ifconfig wlan0 2>/dev/null`" != "" ] && [ "$default" == "no" ]; then
+        gw="`grep 'post-up /sbin/route add default gw' /etc/network/interfaces|grep wlan0|sed -e 's/post-up //g'`"
+        if [ "$gw" != "" ]; then
+            eval $gw
+        fi
     fi
 else
     if [ "`/sbin/ifconfig wlan0 2>/dev/null`" != "" ]; then
@@ -629,6 +744,7 @@ else
     fi
     /sbin/ifdown --force eth0
 fi
+
 ```
 
 
@@ -734,13 +850,20 @@ en:
 ```
 use-ipv6=no
 ```
-
+ 
 Relancer ensuite **avahi** avec la commande:
 
 ```
 /etc/init.d/avahi-daemon force-reload
 ```
 
+ * Numéro de version de l'image
+
+Pour configurer la version de l'image:
+
+```
+echo "150421" > /VERSION
+```
 
 # Ajout du système Cultipi #
 
