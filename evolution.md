@@ -19,14 +19,13 @@ Ce paragraphe concerne toutes les futures évolutions.
 
   * Capteur utilisateur : permettre à l'utilisateur d'ajouter un capteur manuel dont il remplira tout seul les valeurs. Ces valeurs doivent pouvoir être affichées dans l'onglet des logs.
   * Application pour smartphone
-  * Comparaison de courbes de capteur relevées
+  * Comparaison de courbes de capteur relevées: ajout d'une courbe de moyenne pour la régulation sur une moyenne de capteur (https://github.com/cultibox/cultibox/issues/)
   * Amélioration de l'interface des programmes : suppression de bout du programme en live, modification des plages en live
   * Ajouter la possibilité de corriger la température en fonction de la pression
   * Traitement automatique des paiements Paypal
   * Configuration évoluée des prises dans le wizard
   * Création d'outils de niveau 2 dans un nouveau logiciel (Comparaison de logs / jour ou par saison, création des programmes d'engrais, optimisation par rapport à la puissance consommée)
-  * Calcul de la durée de vie d'une lampe HPS
-  * Calcul du temps de chargement des logs
+  * Affichage des logs sur plusieurs mois (https://github.com/cultibox/cultibox/issues/1121)
 
 # Évolution : conception #
 
