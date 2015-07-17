@@ -19,7 +19,7 @@ Ce paragraphe concerne toutes les futures évolutions.
 
   * Capteur utilisateur : permettre à l'utilisateur d'ajouter un capteur manuel dont il remplira tout seul les valeurs. Ces valeurs doivent pouvoir être affichées dans l'onglet des logs.
   * Application pour smartphone
-  * Comparaison de courbes de capteur relevées: ajout d'une courbe de moyenne pour la régulation sur une moyenne de capteur (https://github.com/cultibox/cultibox/issues/)
+  * Comparaison de courbes de capteur relevées: ajout d'une courbe de moyenne pour la régulation sur une moyenne de capteur (https://github.com/cultibox/cultibox/issues/1160)
   * Amélioration de l'interface des programmes : suppression de bout du programme en live, modification des plages en live
   * Ajouter la possibilité de corriger la température en fonction de la pression
   * Traitement automatique des paiements Paypal
