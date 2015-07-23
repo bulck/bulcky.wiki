@@ -18,6 +18,7 @@
     * [Sonde d’Électro Conductivité (EC)](install_sensor_ec)
     * [Sonde d'Oxygène Dissous (OD)](install_sensor_od)
     * [Sonde de Potentiel d’oxydoréduction (ORP)](install_sensor_orp)
+    * [Capteur de CO²](install_sensor_co2)
     * [Module WiFi](cultipi)
       * [Ouverture de la connexion vers l'exterieur](cultipi_ouverture_port)
       * [Connexion en Ad'Hoc avec Windows XP](cultipi_adhoc_win_xp)
