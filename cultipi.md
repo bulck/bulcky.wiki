@@ -4,7 +4,6 @@
 # Introduction #
 
 Cette section de l'aide décrit le fonctionnement du  module WiFi.
-
 Ce module permet de connecter à la Cultibox et ses accessoires en WiFi ou RJ45.
 
 ## Contenu du pack ##
