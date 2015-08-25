@@ -55,7 +55,7 @@ Une fois la migration terminée, ne vous connectez plus sur la version installé
 
 ![img/cultipi_plug_power.JPG](img/cultipi_plug_power.JPG)
 
-  * Au bout de 3 minutes (grand maximum, c'est plutôt de l'ordre de 50 secondes) la Cultibox doit démarrer et une LED orange doit clignoter sur le dessus du module WiFi
+  * Au bout d'une minute la Cultibox doit démarrer et une LED orange doit clignoter sur le dessus du module WiFi
 
 Attention : ne pas brancher la Cultibox au module WiFi tant que la configuration n'a pas été transférée (cf Transférer sa configuration)
 
