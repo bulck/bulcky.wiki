@@ -7,10 +7,10 @@ Le module réseau permet de connecter la Cultibox et ses accessoires en WiFi ou 
 
 ## Contenu du pack ##
 
-  * Un module réseau
-  * Un câble RJ12
-  * Un adaptateur secteur
-  * Un dongle WiFi
+  * Un module réseau (en haut sur l'image)
+  * Un câble RJ12 (à droite sur l'image)
+  * Un adaptateur secteur (à gauche sur l'image)
+  * Un dongle WiFi (en bas sur l'image)
 
 ![img/cultipi_pack_contents.JPG](img/cultipi_pack_contents.JPG)
 
