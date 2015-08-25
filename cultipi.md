@@ -61,17 +61,33 @@ Attention : ne pas brancher la Cultibox au module WiFi tant que la configuration
 
 ## Connexion et paramétrage du module WiFi ##
 
-### Fonctionnement général ###
-
-  * Avec votre ordinateur, scannez la liste des réseau WiFi disponible
-  * Un réseau nommé "cultipi_network" est disponible
+  * Avec votre ordinateur, scannez la liste des réseaux WiFi disponibles
+  * Un réseau nommé *cultipi_network* est disponible
   * Connecter votre ordinateur sur ce réseau
-  * Ouvrez un navigateur web. Dans la barre d'adresse entrez l'adresse suivante : http://10.0.0.100/cultibox
-  * L'interface qui s'ouvre est celle présente dans le module WiFi. Les identtifiant par défaut pour se connecter sans les suivants:
+  * Ouvrir un navigateur web. Une fenêtre d'authentification s'ouvre. Si ce n'est pas le cas, entrer dans le navigateur l'adresse web suivante :
+ 
+    http://10.0.0.100/cultibox
 
-Identifiant: cultipi
-Mot de passe: cultipi
-  * Vous pouvez maintenant configurer la connexion de votre module WiFi (dans l'onglet configuration puis le sous onglet Réseau). Pour ce faire : scannez la liste des réseau et sélectionnez le réseau sur lequel vous souhaitez vous connecter. Ensuite entrer le mot de passe du réseau (deux fois) puis cliquer sur connecter.
+
+  * L'interface qui s'ouvre est celle présente dans le module WiFi. Les identtifiants par défaut pour se connecter sont les suivants:
+
+    Utilisateur: cultipi
+    Mot de passe: cultipi
+ 
+![img/cultipi_wifi_common_1.PNG](img/cultipi_wifi_common_1.PNG)
+
+ 
+  * Une fenêtre de configuration du réseau s'affiche (sinon rendez-vous dans l'onglet *configuration* puis le sous onglet *Réseau*). 
+
+ * Cliquer sur le bouton "Réseaux disponible" : 
+
+![img/cultipi_wifi_common_2.PNG](img/cultipi_wifi_common_2.PNG)
+
+  * Une fenêtre s'affiche, sélectionnez votre réseau WiFi. S'il n'apparaît pas cliquer sur "Re-scanner les réseaux" :
+
+![img/cultipi_wifi_common_3.PNG](img/cultipi_wifi_common_3.PNG)
+
+  * Entrer le mot de passe du réseau puis cliquer sur "Enregistrer la configuration"
   * L'interface se fige le temps de la mise en place de la connexion
   * Lorsque tout est configuré, la clé WiFi doit devenir bleu
   * Reconnecter votre ordinateur sur votre réseau
@@ -83,27 +99,6 @@ Détails des manipulations en fonction de votre système d'exploitation :
   * Linux : (TODO : A créer)
   * Mac : (TODO : A créer)
 
-### Configurer le réseau WiFi ###
-
-Ouvrir un navigateur web. Une fenêtre d'authentification s'ouvre. Si ce n'est pas le cas, entrer dans le navigateur l'adresse web suivante : http://10.0.0.100/cultibox . Entrer les informations suivantes :
-  * Utilisateur : cultipi
-  * Mot de passe : cultipi
-
-![img/cultipi_wifi_common_1.PNG](img/cultipi_wifi_common_1.PNG)
-
-Une fenêtre de configuration du réseau s'affiche. Cliquer sur le bouton "Réseaux disponible" :
-
-![img/cultipi_wifi_common_2.PNG](img/cultipi_wifi_common_2.PNG)
-
-Une fenêtre s'affiche, sélectionnez votre réseau WiFi. S'il n'apparaît pas cliquer sur "Re-scanner les réseaux" :
-
-![img/cultipi_wifi_common_3.PNG](img/cultipi_wifi_common_3.PNG)
-
-Entrer le mot de passe du réseau puis cliquer sur "Enregistrer la configuration"
-
-Attendre que la page Web vous indique que la configuration est enregistrée :
-
-Vous devez maintenant vous reconnecter sur votre propre réseau.
 
 ### Transférer sa configuration ###
 
