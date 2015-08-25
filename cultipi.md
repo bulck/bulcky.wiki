@@ -15,10 +15,7 @@ Le module réseau permet de connecter la Cultibox et ses accessoires en WiFi ou 
 ![img/cultipi_pack_contents.JPG](img/cultipi_pack_contents.JPG)
 
 ## Spécifications ##
-
-(en cours de rédaction)
-
-  * Temps de démarrage : < 1 minute (actuel 40s)
+  * Temps de démarrage : < 1 minute (actuelement 40s)
   * Alimentation électrique 5V 2A (consommation actuelle, WiFi + Webcam + Cultibox + 1 capteur : 460mA , [ISSUE 1044](https://code.google.com/p/cultibox/issues/detail?id=1044))
 
 # Installation #
