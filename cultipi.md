@@ -3,12 +3,11 @@
 
 # Introduction #
 
-Cette section de l'aide décrit le fonctionnement du  module WiFi.
-Ce module permet de connecter à la Cultibox et ses accessoires en WiFi ou RJ45.
+Le module réseau permet de connecter la Cultibox et ses accessoires en WiFi ou RJ45 à votre réseau domestique.
 
 ## Contenu du pack ##
 
-  * Un module WiFi
+  * Un module réseau
   * Un câble RJ12
   * Un adaptateur secteur
   * Un dongle WiFi
