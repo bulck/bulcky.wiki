@@ -133,9 +133,9 @@ Le module Réseau est maintenant prêt à être utilisé.
 
 ![img/cultipi_plug_power.JPG](img/cultipi_plug_power.JPG)
 
-### Utilisation ###
+# Utilisation #
 
-# Connexion #
+## Connexion ##
 Pour utiliser votre nouveau logiciel, entrer dans la barre d'adresse http://cultipi.local
 
 Les identifiants sont:
@@ -144,14 +144,15 @@ Nom d'utilisateur : cultipi
 Mot de passe :  cultipi.
 
 
-# Autoriser l'accès à votre Module WiFi depuis le web #
+## Autoriser l'accès à votre Module depuis le web ##
 
 Vous pouvez autoriser l'accès au logiciel depuis le web . Pour cela suivre la procédure suivante : [lien](cultipi_ouverture_port)
 
 ## Réinitialiser la configuration réseau ##
 
 Pour réinitialiser complètement la configuration réseau :
-  * Le module WiFi doit être alimenté depuis plus de 5 minutes
+  * Le module Réseau doit être alimenté depuis plus de 2 minutes
   * La LED sur le dessus doit changer d'état toutes les deux secondes
   * Appuyer pendant 5 secondes sur le bouton du dessus
   * La LED clignote alors rapidement 10 fois
+
