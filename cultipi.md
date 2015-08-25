@@ -35,6 +35,7 @@ Une fois la migration terminée, ne vous connectez plus sur la version installé
 ## Etape 1 - Préparation à la migration ##
 
   * Télécharger et installer la dernière version du logiciel Cultibox : [lien](http://www.cultibox.fr/telechargement.html)
+  * Pour les utilisateurs de Windows, télécharger et installer le logiciel d'Apple **Bonjour** permettant de se connecter au module: [lien](https://support.apple.com/downloads/DL999/fr_FR/BonjourPSSetup.exe)
   * Brancher la carte SD de votre Cultibox sur votre ordinateur
   * Copier à la racine de la carte SD le fichier firm.exe présent en téléchargement avec le lien suivant (clique droit sur le lien suivant, puis cliquer sur "enregistrer sous") : [Lien](http://greenbox-botanic.com/cultibox/download/software/firm.hex)
   * Rebrancher la carte SD sur votre Cultibox. Le nouveau firmware s'installe. Une fois le nouveau firmware installé, **mode WiFi** apparaît sur l'écran.
