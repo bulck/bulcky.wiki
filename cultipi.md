@@ -64,14 +64,11 @@ En fonction du type de connexion à réaliser:
   * Avec votre ordinateur, scannez la liste des réseaux WiFi disponibles
   * Un réseau nommé **cultipi_network** doit apparaitre
   * Connecter votre ordinateur sur ce réseau
-
-Détails des manipulations en fonction de votre système d'exploitation :
- * Windows XP : [lien](cultipi_adhoc_win_xp)
- * Windows 7 : (TODO : A créer)
- * Linux : (TODO : A créer)
- * Mac : (TODO : A créer)
-
-
+  * Détails des manipulations en fonction de votre système d'exploitation :
+     * Windows XP : [lien](cultipi_adhoc_win_xp)
+     * Windows 7 : (TODO : A créer)
+     * Linux : (TODO : A créer)
+     * Mac : (TODO : A créer)
   * Ouvrir un navigateur web. Une fenêtre d'authentification s'ouvre. Si ce n'est pas le cas, entrer dans le navigateur l'adresse web suivante :
  
     http://10.0.0.100/cultibox
