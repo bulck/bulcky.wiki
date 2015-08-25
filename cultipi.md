@@ -24,7 +24,7 @@ Le module réseau permet de connecter la Cultibox et ses accessoires en WiFi ou 
 
 L'installation se déroule en 4 étapes :
   * Préparation à la migration
-  * Installation du module WiFi
+  * Installation du module Réseau
   * Configuration du réseau du module WiFi
   * Transfért de son ancienne configuration dans le module
 
