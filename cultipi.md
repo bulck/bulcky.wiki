@@ -82,7 +82,7 @@ En fonction du type de connexion à réaliser:
  
 ![img/cultipi_wifi_common_1.PNG](img/cultipi_wifi_common_1.PNG)
  
-  * Une fenêtre de configuration du réseau s'affiche (sinon se rendre dans l'onglet **Configuration** puis le sous-onglet **Réseau**). 
+  * Une fenêtre de configuration du réseau s'affiche (sinon se rendre dans l'onglet **Configuration** puis le sous-onglet **Configuration Réseau**). 
   * Cliquer sur le bouton **Réseaux disponibles** : 
 
 ![img/cultipi_wifi_common_2.PNG](img/cultipi_wifi_common_2.PNG)
