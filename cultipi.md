@@ -22,11 +22,12 @@ Le module réseau permet de connecter la Cultibox et ses accessoires en WiFi ou 
 
 ## Introduction ##
 
-L'installation se déroule en 4 étapes :
+L'installation se déroule en 5 étapes :
   * Préparation à la migration
   * Installation du module Réseau
   * Configuration du réseau du module WiFi
   * Transfért de son ancienne configuration dans le module
+  * Branchement de la Cultibox
 
 **Très important :** le module réseau embarque sa propre version du logiciel. Durant la migration, vous aurez deux logiciels disponibles : un sur votre ordinateur et un sur le module.
 Une fois la migration terminée, ne vous connectez plus sur la version installée sur votre ordinateur.
@@ -117,7 +118,9 @@ http://cultipi.local
 
 ![img/cultipi_wifi_configuration_2.PNG](img/cultipi_wifi_configuration_2.PNG)
 
+Le module Réseau est maintenant prêt à être utilisé.
 
+### Etape 5 - Branchement de la Cultibox ###
   * Débrancher l'alimentation du module Réseau, puis brancher la Cultibox au module avec le câble fourni :
 
 ![img/cultipi_plug_rj12.JPG](img/cultipi_plug_rj12.JPG)
@@ -126,16 +129,20 @@ http://cultipi.local
 
   * Rebrancher l'alimentation du module 
 
-** Faire bien attention a ce que la Cultibox n'ai pas d'alimentation branché, sinon vous risquez de détruire votre module WiFi.**
+** Faire bien attention à ce que la Cultibox n'ai pas d'alimentation branchée, sinon vous risquez de détruire votre module Réseau.**
 
 ![img/cultipi_plug_power.JPG](img/cultipi_plug_power.JPG)
 
-# Utilisation #
+### Utilisation ###
 
-## Connexion ##
-Pour utiliser votre nouveau logiciel, entrer dans la barre d'adresse http://cultipi.local/cultibox
+# Connexion #
+Pour utiliser votre nouveau logiciel, entrer dans la barre d'adresse http://cultipi.local
 
-Le nom d'utilisateur est cultipi et le mot de passe par défaut est cultipi.
+Les identifiants sont:
+
+Nom d'utilisateur : cultipi
+Mot de passe :  cultipi.
+
 
 # Autoriser l'accès à votre Module WiFi depuis le web #
 
