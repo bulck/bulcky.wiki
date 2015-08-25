@@ -3,146 +3,156 @@
 
 # Introduction #
 
-Cette section de l'aide décrit le fonctionnement du  module WiFi.
-
-Ce module permet de connecter à la Cultibox et ses accessoires en WiFi ou RJ45.
+Le module réseau permet de connecter la Cultibox et ses accessoires en WiFi ou RJ45 à votre réseau domestique.
 
 ## Contenu du pack ##
 
-  * Un module WiFi
-  * Un câble RJ12
-  * Un adaptateur secteur
-  * Un dongle WiFi
+  * Un module réseau (en haut sur l'image)
+  * Un câble RJ12 (à droite sur l'image)
+  * Un adaptateur secteur (à gauche sur l'image)
+  * Un dongle WiFi (en bas sur l'image)
 
 ![img/cultipi_pack_contents.JPG](img/cultipi_pack_contents.JPG)
 
 ## Spécifications ##
-
-(en cours de rédaction)
-
-  * Temps de démarrage : < 1 minute (actuel 40s)
+  * Temps de démarrage : < 1 minute (actuelement 40s)
   * Alimentation électrique 5V 2A (consommation actuelle, WiFi + Webcam + Cultibox + 1 capteur : 460mA , [ISSUE 1044](https://code.google.com/p/cultibox/issues/detail?id=1044))
 
 # Installation #
 
 ## Introduction ##
 
-L'installation se déroule en plusieurs étapes :
+L'installation se déroule en 5 étapes :
   * Préparation à la migration
-  * Installation du module WiFi
-  * Se connecter et paramétrer le réseau du module WiFi
-  * Transférer sa configuration
+  * Installation du module Réseau
+  * Configuration du réseau du module WiFi
+  * Transfért de son ancienne configuration dans le module
+  * Branchement de la Cultibox
 
-Très important : le module WiFi embarque sa propre version du logiciel. Durant la migration, vous allez vous retrouver avec deux logiciels : un sur votre ordinateur et un sur le module WiFi.
-Une fois la migration terminée, ne vous connectez plus sur la version installée sur votre ordinateur. Utilisez toujours l'adresse suivante : http://cultipi.local
+**Très important :** le module réseau embarque sa propre version du logiciel. Durant la migration, vous aurez deux logiciels disponibles : un sur votre ordinateur et un sur le module.
+Une fois la migration terminée, ne vous connectez plus sur la version installée sur votre ordinateur.
 
 
-## Préparation à la migration ##
+## Etape 1 - Préparation à la migration ##
 
   * Télécharger et installer la dernière version du logiciel Cultibox : [lien](http://www.cultibox.fr/telechargement.html)
+  * Pour les utilisateurs de Windows, télécharger et installer le logiciel d'Apple **Bonjour** permettant de se connecter au module: [lien](https://support.apple.com/downloads/DL999/fr_FR/BonjourPSSetup.exe)
   * Brancher la carte SD de votre Cultibox sur votre ordinateur
-  * Copier à la racine de la carte SD le fichier firm.exe présent en téléchargement avec le lien suivant (clique droit sur le lien suivant, puis cliquer sur "enregistrer sous") : [Lien](http://www.cultibox.fr/download/software/firm.hex)
-  * Rebrancher la carte SD sur votre Cultibox. Le nouveau firmware s'installe. Une fois le nouveau firmware installé, "mode WiFi" apparaît sur l'écran.
-  * Débrancher l'alimentation électrique de la Cultibox. C'est le module WiFi qui va s'occuper de l'alimenter.
+  * Copier à la racine de la carte SD le fichier firm.exe présent en téléchargement avec le lien suivant (clique droit sur le lien suivant, puis cliquer sur "enregistrer sous") : [Lien](http://greenbox-botanic.com/cultibox/download/software/firm.hex)
+  * Rebrancher la carte SD sur votre Cultibox. Le nouveau firmware s'installe. Une fois le nouveau firmware installé, **mode WiFi** apparaît sur l'écran.
+  * Débrancher l'alimentation électrique de la Cultibox. C'est le module Réseau qui va s'occuper de l'alimenter.
 
-## Installation ##
-
-  * Brancher sur le module WiFi la clé WiFi fournie
+## Etape 2 - Installation du module WiFi ##
+En fonction du type de connexion à réaliser: 
+  * Brancher sur le module Réseau la clé WiFi fournie pour une connexion sans fil
 
 ![img/cultipi_plug_wifi.JPG](img/cultipi_plug_wifi.JPG)
 
-  * Brancher l'alimentation du module WiFi (veuillez faire bien attention à ce que la Cultibox ne soit plus branchée à son alimentation).
+  * Ou brancher un câble réseau à votre box ADSL pour une connexion avec fil
+  * Brancher l'alimentation du module Réseau 
+  * **Veuillez bien faire attention à ce que la Cultibox ne soit plus branchée à son alimentation**
 
 ![img/cultipi_plug_power.JPG](img/cultipi_plug_power.JPG)
 
-  * Au bout de 3 minutes (grand maximum, c'est plutôt de l'ordre de 50 secondes) la Cultibox doit démarrer et une LED orange doit clignoter sur le dessus du module WiFi
+  * Au bout d'une minute la Cultibox doit démarrer et une LED orange doit clignoter sur le dessus du module WiFi
 
-Attention : ne pas brancher la Cultibox au module WiFi tant que la configuration n'a pas été transférée (cf Transférer sa configuration)
+**Attention :** ne pas brancher la Cultibox au module WiFi tant que la configuration n'a pas été transférée (cf. Transférer sa configuration)
 
-## Connexion et paramétrage du module WiFi ##
+## Etape 3 - Configuration du réseau du module WiFi ##
 
-### Fonctionnement général ###
+**Note :** Cette étape est inutile si vous branchez le module Réseau avec un câble.
 
-  * Avec votre ordinateur, scannez la liste des réseau WiFi disponible
-  * Un réseau "Ad'Hoc" doit apparaître avec comme nom "Cultipi\_XX" avec XX qui varie en fonction de votre module.
+  * Avec votre ordinateur, scannez la liste des réseaux WiFi disponibles
+  * Un réseau nommé **cultipi_network** doit apparaitre
   * Connecter votre ordinateur sur ce réseau
-  * Ouvrez un navigateur web. Dans la barre d'adresse entrez l'adresse suivante : http://10.0.0.100/cultibox
-  * L'interface qui s'ouvre est celle présente dans le module WiFi. Si vous êtes sous Windows, télécharger puis installer le programme appelé "Bonjour". Il y a un bouton en haut pour le télécharger.
-  * Vous pouvez maintenant configurer la connexion de votre module WiFi. Pour ce faire : scannez la liste des réseau et sélectionnez le réseau sur lequel vous souhaitez vous connecter. Ensuite entrer le mot de passe du réseau (deux fois) puis cliquer sur connecter.
+  * Détails des manipulations en fonction de votre système d'exploitation :
+     * Windows XP : [lien](cultipi_adhoc_win_xp)
+     * Windows 7 : (TODO : A créer)
+     * Linux : (TODO : A créer)
+     * Mac : (TODO : A créer)
+  * Ouvrir un navigateur web. Une fenêtre d'authentification s'ouvre. Si ce n'est pas le cas, entrer dans le navigateur l'adresse web suivante :
+ 
+    http://10.0.0.100/cultibox
+
+
+  * L'interface qui s'ouvre est celle présente dans le module WiFi. Les identtifiants par défaut pour se connecter sont les suivants:
+
+    Utilisateur: cultipi
+    Mot de passe: cultipi
+ 
+![img/cultipi_wifi_common_1.PNG](img/cultipi_wifi_common_1.PNG)
+ 
+  * Une fenêtre de configuration du réseau s'affiche (sinon se rendre dans l'onglet **Configuration** puis le sous-onglet **Configuration Réseau**). 
+  * Cliquer sur le bouton **Réseaux disponibles** : 
+
+![img/cultipi_wifi_common_2.PNG](img/cultipi_wifi_common_2.PNG)
+
+  * Une fenêtre s'affiche, sélectionnez votre réseau WiFi. S'il n'apparaît pas cliquer sur **Re-scanner les réseaux** :
+
+![img/cultipi_wifi_common_3.PNG](img/cultipi_wifi_common_3.PNG)
+
+  * Entrer le mot de passe du réseau puis cliquer sur **Enregistrer la configuration**
   * L'interface se fige le temps de la mise en place de la connexion
   * Lorsque tout est configuré, la clé WiFi doit devenir bleu
   * Reconnecter votre ordinateur sur votre réseau
   * Le module WiFi est maintenant sur votre réseau
 
-Détails des manipulations en fonction de votre système d'exploitation :
-  * Windows XP : [lien](cultipi_adhoc_win_xp)
-  * Windows 7 : (TODO : A créer)
-  * Linux : (TODO : A créer)
-  * Mac : (TODO : A créer)
 
-### Configurer le réseau WiFi ###
+### Etape 4 - Transfert de sa configuration ###
 
-Ouvrir un navigateur web. Une fenêtre d'authentification s'ouvre. Si ce n'est pas le cas, entrer dans le navigateur l'adresse web suivante : http://10.0.0.100/cultibox . Entrer les informations suivantes :
-  * Utilisateur : cultipi
-  * Mot de passe : cultipi
+Le module Réseau embarque un logiciel à part entière, il va donc falloir transférer l'ancienne configuration sur le module.
 
-![img/cultipi_wifi_common_1.PNG](img/cultipi_wifi_common_1.PNG)
+  * Se connecter sur le logiciel installé sur votre ordinateur : 
 
-Une fenêtre de configuration du réseau s'affiche. Cliquer sur le bouton "Réseaux disponible" :
+    [http://localhost:6891/cultibox/index.php?menu=configuration](http://localhost:6891/cultibox/index.php?menu=configuration)
 
-![img/cultipi_wifi_common_2.PNG](img/cultipi_wifi_common_2.PNG)
-
-Une fenêtre s'affiche, sélectionnez votre réseau WiFi. S'il n'apparaît pas cliquer sur "Re-scanner les réseaux" :
-
-![img/cultipi_wifi_common_3.PNG](img/cultipi_wifi_common_3.PNG)
-
-Entrer le mot de passe du réseau puis cliquer sur "Enregistrer la configuration"
-
-Attendre que la page Web vous indique que la configuration est enregistrée :
-
-Vous devez maintenant vous reconnecter sur votre propre réseau.
-
-### Transférer sa configuration ###
-
-Le module WiFi embarque tout le logiciel. Il va donc falloir transférer votre configuration sur le module WiFi.
-
-  * Connectez vous sur le logiciel installé sur votre ordinateur : http://localhost:6891/cultibox/index.php?menu=configuration
-
-  * Exportez la configuration de votre ordinateur :
+  * Exportez la configuration :
 
 ![img/cultipi_wifi_configuration_1.PNG](img/cultipi_wifi_configuration_1.PNG)
 
-  * Connectez vous sur le module WiFi : http://cultipi.local , puis importez la configuration :
+  * Se connecter sur le module Réseau : 
+
+http://cultipi.local 
+
+  * Importer la configuration :
 
 ![img/cultipi_wifi_configuration_2.PNG](img/cultipi_wifi_configuration_2.PNG)
 
-Votre module est maintenant prêt à être utilisé.
+Le module Réseau est maintenant prêt à être utilisé.
 
-  * Débrancher l'alimentation du module WiFi, puis brancher la Cultibox au module WiFi avec le câble fourni :
+### Etape 5 - Branchement de la Cultibox ###
+  * Débrancher l'alimentation du module Réseau, puis brancher la Cultibox au module avec le câble fourni :
 
 ![img/cultipi_plug_rj12.JPG](img/cultipi_plug_rj12.JPG)
 
 ![img/cultipi_plug_rj12_cultibox.JPG](img/cultipi_plug_rj12_cultibox.JPG)
 
-  * Rebrancher l'alimentation du module WiFi (faire bien attention a ce que la Cultibox n'ai pas d'alimentation branché, sinon vous risquez de détruire votre module WiFi).
+  * Rebrancher l'alimentation du module 
+
+**Faire bien attention à ce que la Cultibox n'ai pas d'alimentation branchée, sinon vous risquez de détruire votre module Réseau.**
 
 ![img/cultipi_plug_power.JPG](img/cultipi_plug_power.JPG)
 
 # Utilisation #
 
 ## Connexion ##
-Pour utiliser votre nouveau logiciel, entrer dans la barre d'adresse http://cultipi.local/cultibox
+Pour utiliser votre nouveau logiciel, entrer dans la barre d'adresse http://cultipi.local
 
-Le nom d'utilisateur est cultipi et le mot de passe par défaut est cultipi.
+Les identifiants sont:
 
-# Autoriser l'accès à votre Module WiFi depuis le web #
+Nom d'utilisateur : cultipi
+Mot de passe :  cultipi.
+
+
+## Autoriser l'accès à votre Module depuis le web ##
 
 Vous pouvez autoriser l'accès au logiciel depuis le web . Pour cela suivre la procédure suivante : [lien](cultipi_ouverture_port)
 
 ## Réinitialiser la configuration réseau ##
 
 Pour réinitialiser complètement la configuration réseau :
-  * Le module WiFi doit être alimenté depuis plus de 5 minutes
+  * Le module Réseau doit être alimenté depuis plus de 2 minutes
   * La LED sur le dessus doit changer d'état toutes les deux secondes
   * Appuyer pendant 5 secondes sur le bouton du dessus
   * La LED clignote alors rapidement 10 fois
+
