@@ -109,11 +109,14 @@ Le module Réseau embarque un logiciel à part entière, il va donc falloir tran
 
 ![img/cultipi_wifi_configuration_1.PNG](img/cultipi_wifi_configuration_1.PNG)
 
-  * Se Connecter sur le module Réseau : http://cultipi.local , puis importer la configuration :
+  * Se connecter sur le module Réseau : 
+
+http://cultipi.local 
+
+  * Importer la configuration :
 
 ![img/cultipi_wifi_configuration_2.PNG](img/cultipi_wifi_configuration_2.PNG)
 
-Le module est maintenant prêt à être utilisé.
 
   * Débrancher l'alimentation du module Réseau, puis brancher la Cultibox au module avec le câble fourni :
 
