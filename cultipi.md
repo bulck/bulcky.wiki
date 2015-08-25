@@ -129,7 +129,7 @@ Le module Réseau est maintenant prêt à être utilisé.
 
   * Rebrancher l'alimentation du module 
 
-** Faire bien attention à ce que la Cultibox n'ai pas d'alimentation branchée, sinon vous risquez de détruire votre module Réseau.**
+**Faire bien attention à ce que la Cultibox n'ai pas d'alimentation branchée, sinon vous risquez de détruire votre module Réseau.**
 
 ![img/cultipi_plug_power.JPG](img/cultipi_plug_power.JPG)
 
