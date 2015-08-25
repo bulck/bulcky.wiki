@@ -64,11 +64,14 @@ Attention : ne pas brancher la Cultibox au module WiFi tant que la configuration
 ### Fonctionnement général ###
 
   * Avec votre ordinateur, scannez la liste des réseau WiFi disponible
-  * Un réseau "Ad'Hoc" doit apparaître avec comme nom "Cultipi\_XX" avec XX qui varie en fonction de votre module.
+  * Un réseau nommé "cultipi_network" est disponible
   * Connecter votre ordinateur sur ce réseau
   * Ouvrez un navigateur web. Dans la barre d'adresse entrez l'adresse suivante : http://10.0.0.100/cultibox
-  * L'interface qui s'ouvre est celle présente dans le module WiFi. Si vous êtes sous Windows, télécharger puis installer le programme appelé "Bonjour". Il y a un bouton en haut pour le télécharger.
-  * Vous pouvez maintenant configurer la connexion de votre module WiFi. Pour ce faire : scannez la liste des réseau et sélectionnez le réseau sur lequel vous souhaitez vous connecter. Ensuite entrer le mot de passe du réseau (deux fois) puis cliquer sur connecter.
+  * L'interface qui s'ouvre est celle présente dans le module WiFi. Les identtifiant par défaut pour se connecter sans les suivants:
+
+Identifiant: cultipi
+Mot de passe: cultipi
+  * Vous pouvez maintenant configurer la connexion de votre module WiFi (dans l'onglet configuration puis le sous onglet Réseau). Pour ce faire : scannez la liste des réseau et sélectionnez le réseau sur lequel vous souhaitez vous connecter. Ensuite entrer le mot de passe du réseau (deux fois) puis cliquer sur connecter.
   * L'interface se fige le temps de la mise en place de la connexion
   * Lorsque tout est configuré, la clé WiFi doit devenir bleu
   * Reconnecter votre ordinateur sur votre réseau
