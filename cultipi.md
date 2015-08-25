@@ -103,7 +103,7 @@ Le module Réseau embarque un logiciel à part entière, il va donc falloir tran
 
   * Se connecter sur le logiciel installé sur votre ordinateur : 
 
-    http://localhost:6891/cultibox/index.php?menu=configuration
+    [http://localhost:6891/cultibox/index.php?menu=configuration](http://localhost:6891/cultibox/index.php?menu=configuration)
 
   * Exportez la configuration :
 
