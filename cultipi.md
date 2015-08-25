@@ -34,14 +34,14 @@ L'installation se déroule en plusieurs étapes :
   * Transférer sa configuration
 
 Très important : le module WiFi embarque sa propre version du logiciel. Durant la migration, vous allez vous retrouver avec deux logiciels : un sur votre ordinateur et un sur le module WiFi.
-Une fois la migration terminée, ne vous connectez plus sur la version installée sur votre ordinateur. Utilisez toujours l'adresse suivante : http://cultipi.local
+Une fois la migration terminée, ne vous connectez plus sur la version installée sur votre ordinateur.
 
 
 ## Préparation à la migration ##
 
   * Télécharger et installer la dernière version du logiciel Cultibox : [lien](http://www.cultibox.fr/telechargement.html)
   * Brancher la carte SD de votre Cultibox sur votre ordinateur
-  * Copier à la racine de la carte SD le fichier firm.exe présent en téléchargement avec le lien suivant (clique droit sur le lien suivant, puis cliquer sur "enregistrer sous") : [Lien](http://www.cultibox.fr/download/software/firm.hex)
+  * Copier à la racine de la carte SD le fichier firm.exe présent en téléchargement avec le lien suivant (clique droit sur le lien suivant, puis cliquer sur "enregistrer sous") : [Lien](http://greenbox-botanic.com/cultibox/download/software/firm.hex)
   * Rebrancher la carte SD sur votre Cultibox. Le nouveau firmware s'installe. Une fois le nouveau firmware installé, "mode WiFi" apparaît sur l'écran.
   * Débrancher l'alimentation électrique de la Cultibox. C'est le module WiFi qui va s'occuper de l'alimenter.
 
