@@ -58,7 +58,8 @@ En fonction du type de connexion à réaliser:
 **Attention :** ne pas brancher la Cultibox au module WiFi tant que la configuration n'a pas été transférée (cf. Transférer sa configuration)
 
 ## Etape 3 - Configuration du réseau du module WiFi ##
-**Note : ** Cette étape est inutile si vous branchez le module Réseau avec un câble.
+
+** Note : ** Cette étape est inutile si vous branchez le module Réseau avec un câble.
 
   * Avec votre ordinateur, scannez la liste des réseaux WiFi disponibles
   * Un réseau nommé **cultipi_network** doit apparaitre
