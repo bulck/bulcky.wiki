@@ -49,7 +49,7 @@ En fonction du type de connexion à réaliser:
 
   * Ou brancher un câble réseau à votre box ADSL pour une connexion avec fil
   * Brancher l'alimentation du module Réseau 
-  * Veuillez faire bien attention à ce que la Cultibox ne soit plus branchée à son alimentation).
+  * **Veuillez bien faire attention à ce que la Cultibox ne soit plus branchée à son alimentation**
 
 ![img/cultipi_plug_power.JPG](img/cultipi_plug_power.JPG)
 
