@@ -12,7 +12,7 @@ Une fenêtre s'affiche. Cliquer la connexion sans fils puis dans la partie gauch
 
 ![img/cultipi_wifi_windowsXP_connexion_2.PNG](img/cultipi_wifi_windowsXP_connexion_2.PNG)
 
-Sélectionner le réseau qui s'appel "Cultipi\_XXXX", les quatre dernière lettre changent en fonction du module. Puis cliquer sur connecter :
+Sélectionner le réseau qui s'appelle "Cultipi\_XXXX", les quatre dernière lettre changent en fonction du module. Puis cliquer sur connecter :
 
 ![img/cultipi_wifi_windowsXP_connexion_3.PNG](img/cultipi_wifi_windowsXP_connexion_3.PNG)
 

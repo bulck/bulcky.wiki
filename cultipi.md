@@ -16,28 +16,21 @@ Ce module permet de connecter à la Cultibox et ses accessoires en WiFi ou RJ45.
 
 ![img/cultipi_pack_contents.JPG](img/cultipi_pack_contents.JPG)
 
-## Spécifications ##
-
-(en cours de rédaction)
-
-  * Temps de démarrage : < 1 minute (actuel 40s)
-  * Alimentation électrique 5V 2A (consommation actuelle, WiFi + Webcam + Cultibox + 1 capteur : 460mA , [ISSUE 1044](https://code.google.com/p/cultibox/issues/detail?id=1044))
-
 # Installation #
 
 ## Introduction ##
 
 L'installation se déroule en plusieurs étapes :
-  * Préparation à la migration
+  * Préparation à la migration (seulement pour les utilisateurs qui possédaient une Cultibox avant)
   * Installation du module WiFi
   * Se connecter et paramétrer le réseau du module WiFi
-  * Transférer sa configuration
+  * Transférer sa configuration (seulement pour les utilisateurs qui possédaient une Cultibox avant)
 
-Très important : le module WiFi embarque sa propre version du logiciel. Durant la migration, vous allez vous retrouver avec deux logiciels : un sur votre ordinateur et un sur le module WiFi.
+Pour ceux qui possédaient une Cultibox avant l'achat du module WIFi : Très important : le module WiFi embarque sa propre version du logiciel. Durant la migration, vous allez vous retrouver avec deux logiciels : un sur votre ordinateur et un sur le module WiFi.
 Une fois la migration terminée, ne vous connectez plus sur la version installée sur votre ordinateur. Utilisez toujours l'adresse suivante : http://cultipi.local
 
 
-## Préparation à la migration ##
+## Préparation à la migration (seulement pour les utilisateurs qui possédaient une Cultibox avant) ##
 
   * Télécharger et installer la dernière version du logiciel Cultibox : [lien](http://www.cultibox.fr/telechargement.html)
   * Brancher la carte SD de votre Cultibox sur votre ordinateur
@@ -64,7 +57,7 @@ Attention : ne pas brancher la Cultibox au module WiFi tant que la configuration
 ### Fonctionnement général ###
 
   * Avec votre ordinateur, scannez la liste des réseau WiFi disponible
-  * Un réseau "Ad'Hoc" doit apparaître avec comme nom "Cultipi\_XX" avec XX qui varie en fonction de votre module.
+  * Un réseau "WiFi" doit apparaître avec comme nom "cultipi\_XXXX" avec XX qui varie en fonction de votre module.
   * Connecter votre ordinateur sur ce réseau
   * Ouvrez un navigateur web. Dans la barre d'adresse entrez l'adresse suivante : http://10.0.0.100/cultibox
   * L'interface qui s'ouvre est celle présente dans le module WiFi. Si vous êtes sous Windows, télécharger puis installer le programme appelé "Bonjour". Il y a un bouton en haut pour le télécharger.
@@ -76,6 +69,7 @@ Attention : ne pas brancher la Cultibox au module WiFi tant que la configuration
 
 Détails des manipulations en fonction de votre système d'exploitation :
   * Windows XP : [lien](cultipi_adhoc_win_xp)
+  * iPhone : [lien](cultipi_adhoc_iphone)
   * Windows 7 : (TODO : A créer)
   * Linux : (TODO : A créer)
   * Mac : (TODO : A créer)
