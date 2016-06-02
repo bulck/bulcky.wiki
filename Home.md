@@ -10,15 +10,8 @@ Cette documentation est en constante amélioration. Si vous avez des questions p
 
   * [Guide rapide](quick_guide)
   * [Introduction](Home)
-    * [Règles de sécurité](general_caution)
-    * [Contenu du paquet](contents)
-    * [Service après vente](sav)
-    * [Recyclage](recyclage)
+    * [Règles de sécurité](general_caution
     * [Fabrication française](fabrication)
-  * [Mise en place](install)
-    * [Windows Installation / Désinstallation du logiciel](install_windows)
-    * [Mac Installation / Désinstallation du logiciel](install_mac)
-    * [Linux Installation / Désinstallation du logiciel](install_linux)
   * [Accessoires](accessoire)
     * [Prise 1000W et 3500W](install_Plug)
     * [Capteur température et humidité](install_sensor_t_rh)
