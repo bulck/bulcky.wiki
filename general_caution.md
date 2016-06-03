@@ -14,21 +14,6 @@ Conducteurs dénudés, bornes électriques accessibles et autres appareillages d
   * Aucune partie conductrice ne doit pouvoir être mise en contact avec de l'eau. Assurer vous que les prises sont suffisamment en hauteur et hors de portée de l'eau. Pour être le plus en sécurité possible, on peut considérer l'espace de culture comme une baignoire: la norme NFC 15-100, impose qu'aucune prise ne soit présente à moins de 2,60m de la baignoire.
   * Chaque prise vendue avec la Cultibox est faite pour ne piloter qu'un seul élément. Ne pas mettre de multiprise dessus.
 
-# Cultibox #
-Pour l'ensemble du système les règles suivantes doivent être respectées:
-
-  * Cet appareil n'est pas destiné à être utilisé par des personnes (notamment des enfants) dont les capacités physiques, sensorielles ou intellectuelles sont réduites, ou par des personnes manquant d'expérience ou de connaissance.
-
-## Boitier principal ##
-Le boitier principal doit être installé en dehors de l'espace de culture. Les règles suivantes doivent être respectées:
-
-  * La température doit être comprise entre 5 et 40°C.
-  * L'humidité doit être comprise entre 5 et 90% RH.
-  * Aucune projection d'eau ou de vapeur sur le boitier.
-  * Ne jamais brancher de câble sur la Cultibox tant qu'elle n'est pas solidement fixée à un support. Risque de destruction de la Cultibox.
-  * Ne pas faire tomber la Cultibox
-  * Une pile de remplacement inappropriée peut exploser. Ne remplacer la pile qu'avec une pile identique (CR2032).
-
 ## Capteur ##
 Le capteur doit être situé dans l'espace de culture. Les règles suivantes doivent être respectées:
 
