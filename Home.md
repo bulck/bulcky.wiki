@@ -1,14 +1,8 @@
 # Introduction #
 
-Bienvenue dans la documentation de la Cultibox.
-
-Nous vous remercions d'avoir choisi la Cultibox pour contrôler votre environnement de culture. Veuillez lire attentivement ce manuel et le conserver à portée de main pour vous y référer chaque fois que vous en aurez besoin.
-
-Cette documentation est en constante amélioration. Si vous avez des questions particulières ou si certains points ne sont pas suffisamment clairs, contactez nous.
+La documentation Bulck est en constante amélioration. Si vous avez des questions particulières ou si certains points ne sont pas suffisamment clairs, contactez nous.
 
 # Sommaire de la documentation #
-
-  * [Guide rapide](quick_guide)
   * [Introduction](Home)
     * [Règles de sécurité](general_caution
     * [Fabrication française](fabrication)
