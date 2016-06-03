@@ -1,6 +1,5 @@
 2. [Introduction](Home)
     * [Règles de sécurité](general_caution)
-    * [Fabrication française](fabrication)
 4. [Accessoires](accessoire)
     * [Prise 1000W et 3500W](install_Plug)
     * [Capteur température et humidité](install_sensor_t_rh)
