@@ -1,6 +1,3 @@
-# Sommaire #
-
-
 # Introduction #
 Ce chapitre présente les différentes règles de sécurité.
 
