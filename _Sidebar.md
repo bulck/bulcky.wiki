@@ -1,8 +1,5 @@
 2. [Introduction](Home)
     * [Règles de sécurité](general_caution)
-    * [Contenu du paquet](contents)
-    * [Service après vente](sav)
-    * [Recyclage](recyclage)
     * [Fabrication française](fabrication)
 4. [Accessoires](accessoire)
     * [Prise 1000W et 3500W](install_Plug)
