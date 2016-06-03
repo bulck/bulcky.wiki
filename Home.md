@@ -1,6 +1,6 @@
 # Introduction #
 
-La documentation Bulck est en constante amélioration. Si vous avez des questions particulières ou si certains points ne sont pas suffisamment clairs, contactez nous.
+La documentation du **Bulcky** est en constante amélioration. Si vous avez des questions particulières ou si certains points ne sont pas suffisamment clairs, contactez nous.
 
 # Sommaire de la documentation #
   * [Introduction](Home)
