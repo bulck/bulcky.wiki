@@ -5,9 +5,7 @@ La documentation du **Bulcky** est en constante amélioration. Si vous avez des 
 # Sommaire de la documentation #
   * [Introduction](Home)
     * [Règles de sécurité](general_caution)
-    * [Fabrication française](fabrication)
   * [Accessoires](accessoire)
-    * [Prise 1000W et 3500W](install_Plug)
     * [Capteur température et humidité](install_sensor_t_rh)
     * [Capteur température étanche](install_sensor_t_water)
     * [Capteur niveau d'eau](install_sensor_water_level)
