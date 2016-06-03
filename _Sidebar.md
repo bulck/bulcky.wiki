@@ -1,4 +1,3 @@
-1. [Guide rapide](quick_guide)
 2. [Introduction](Home)
     * [Règles de sécurité](general_caution)
     * [Contenu du paquet](contents)
