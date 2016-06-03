@@ -4,7 +4,7 @@ La documentation Bulck est en constante amélioration. Si vous avez des question
 
 # Sommaire de la documentation #
   * [Introduction](Home)
-    * [Règles de sécurité](general_caution
+    * [Règles de sécurité](general_caution)
     * [Fabrication française](fabrication)
   * [Accessoires](accessoire)
     * [Prise 1000W et 3500W](install_Plug)
